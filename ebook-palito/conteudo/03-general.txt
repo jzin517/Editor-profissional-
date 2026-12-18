@@ -18,15 +18,20 @@ eu_crianca: roupa=moletom camisa=#22c55e cor2=#fff calca=#334155 expr=feliz
 eu_jovem: roupa=militar camisa=#6b7c45 cor2=#ffffff calca=#5b6b3a sapato=#3f3a24 cabelo=careca expr=neutro
 eu_idoso: roupa=terno camisa=#3f6212 cor2=#facc15 calca=#365314 acessorio=medalha
 elenco_pai: pele=media cabelo=curto cor_cabelo=cinza roupa=macacao camisa=#64748b cor2=#1d4ed8 calca=#1d4ed8 expr=feliz
-elenco_sargento: pele=escura cabelo=careca roupa=militar camisa=#6b7c45 calca=#5b6b3a sapato=#3f3a24 chapeu=boina cor_chapeu=#14532d expr=bravo bracos=aponta
-elenco_soldado: pele=clara cabelo=curto cor_cabelo=loiro roupa=militar camisa=#6b7c45 calca=#5b6b3a sapato=#3f3a24 chapeu=capacete_militar expr=surpreso
+elenco_pai_idoso: pele=media cabelo=curto cor_cabelo=cinza fase=idoso roupa=macacao camisa=#64748b cor2=#1d4ed8 calca=#1d4ed8 expr=triste
+elenco_sargento: pele=escura cabelo=careca roupa=militar camisa=#6b7c45 cor2=#ffffff calca=#5b6b3a sapato=#3f3a24 chapeu=boina cor_chapeu=#14532d expr=bravo bracos=aponta
+elenco_bruno: pele=clara cabelo=curto cor_cabelo=ruivo roupa=militar camisa=#6b7c45 cor2=#ffffff calca=#5b6b3a sapato=#3f3a24 chapeu=capacete_militar expr=feliz
+elenco_soldado: pele=clara cabelo=curto cor_cabelo=loiro roupa=militar camisa=#6b7c45 cor2=#ffffff calca=#5b6b3a sapato=#3f3a24 chapeu=capacete_militar expr=surpreso
 elenco_morador: pele=morena cabelo=longo cor_cabelo=preto camisa=#f472b6 calca=#334155 expr=triste
+elenco_renata: pele=escura cabelo=coque cor_cabelo=preto roupa=jaleco camisa=#16a34a calca=#334155 expr=feliz
+elenco_menino: pele=escura cabelo=curto cor_cabelo=preto fase=crianca roupa=moletom camisa=#38bdf8 cor2=#fff calca=#334155 expr=feliz
+elenco_filha: pele=media cabelo=rabo cor_cabelo=castanho fase=crianca roupa=moletom camisa=#f472b6 cor2=#fff calca=#334155 expr=feliz
 stats_fim: 86 72 90 68
 morte: 92
 causa: Velhice, às 5h da manhã, acordado
 profissao: General de Exército (reformado)
 patrimonio: R$ 2,4 milhões
-familia: Casado, 2 filhas
+familia: Casado com a Renata, 2 filhas
 titulo_final: General
 resultado: ok
 ---
@@ -35,43 +40,76 @@ Esse é o Diego. Ele vai comandar milhares de soldados. Mas agora, com 7 anos, e
 @0 Nasci em Resende, no Rio de Janeiro. Sou um menino chamado Diego.
 @0 Meu pai é mecânico de caminhão. Minha mãe é professora.
 @7 Perdi a excursão da escola porque não acordei. O ônibus buzinou na porta. Dormi mesmo assim.
+@8 Cheguei atrasado em 61 das 200 aulas do ano. A diretora passou a me chamar de "Senhor Bom Dia".
 @10 Da janela de casa, eu via os cadetes marchando. Decidi que ia ser um deles.
 & quartel 5 | eu_crianca x=34 bracos=vitoria diz="Vou ser general!" | pai x=70 | hud: IDADE 10 ; 🎖️ NENHUMA | card: RESENDE ; cidade de cadetes
+- Pai: General acorda às 5h, filho.
+- Diego: Então eu vou ser o primeiro general que acorda às 10h.
 % A academia | Em Resende fica a AMAN, a Academia Militar das Agulhas Negras, onde são formados os oficiais combatentes do Exército Brasileiro.
 @12 Comprei um despertador de quartel, com sirene. Acordei o prédio inteiro. Eu continuei dormindo.
+@13 Meu pai começou a me levar para a oficina aos sábados. Aprendi a desmontar um motor inteiro. Às 14h, porque de manhã eu não acordava.
 # ADOLESCÊNCIA
-@15 Estudei todas as noites para a prova da escola preparatória de cadetes.
+@15 Estudei todas as noites para a prova da escola preparatória de cadetes. Até as 2h da manhã. O que explicava muita coisa.
 @17 Passei! Fui para a escola preparatória.
 !! Primeira semana | Perdi a formação das 5h da manhã duas vezes. O sargento quase me mandou de volta para casa.
-& quartel 8 | sargento x=64 diz="Monteiro! São 5h!" | eu_jovem x=30 expr=surpreso | hud: IDADE 17 ; 🎖️ ALUNO ; ⏰ 2 ATRASOS
+& quartel 8 | sargento x=64 diz="Monteiro! São 5h!" | eu_jovem x=30 expr=surpreso | hud: IDADE 17 ; 🎖️ ALUNO ; ⏰ 2 ATRASOS | card: SARGENTO ROCHA ; nunca dormiu depois das 4h
 ? Como resolver o problema do sono? | Desistir do Exército | *Dormir às 21h todos os dias, sem celular | Pedir para um colega me acordar
 @17 Nunca mais me atrasei. Descobri que eu não era preguiçoso: só dormia tarde demais.
+@17 Fiz amizade com o Bruno, um ruivo do Paraná que roncava tão alto que acordava o alojamento inteiro. Menos eu, que já estava acordado.
+- Bruno: Monteiro, você é o único que acorda antes do meu ronco.
+- Diego: Eu durmo às 21h. Seu ronco começa às 21h05.
 @18 Entrei na Academia Militar. Quatro anos de estudo, treino e marcha.
 $ Status aos 20 anos | 78 94 84 64
+@19 Numa marcha de 30 quilômetros, o Bruno torceu o tornozelo. Carreguei a mochila dele por 12 quilômetros.
+@21 Eu e o Bruno disputamos o primeiro lugar da turma até o último dia. Ele ganhou por 0,03 ponto. Comemoramos juntos.
 # OFICIAL
 @22 Me formei aspirante a oficial. Meu pai veio de macacão de mecânico e chorou na arquibancada.
 @24 Virei tenente.
+@25 Fiz o curso de guerra na selva, em Manaus.
+% Guerreiros de selva | O Exército Brasileiro tem em Manaus um centro de instrução que treina militares para atuar na floresta amazônica. Os formados recebem o título de "guerreiro de selva".
+@25 Dormir na rede, no meio da floresta, com barulho de bicho a noite inteira. Pela primeira vez, acordei antes do sol sem esforço.
+& quartel 15 | bruno x=68 expr=feliz diz="Monteiro acordado antes de mim?!" | eu_jovem x=32 bracos=cintura | hud: IDADE 25 ; 🎖️ TENENTE ; 🌳 60 DIAS NA SELVA | card: CURSO DE SELVA ; Manaus, Amazônia
 @27 Promovido a capitão. Comandei uma companhia com 120 soldados.
-@30 Casei com a Renata, uma médica do hospital militar.
+@29 Conheci a Renata, uma médica do hospital militar, quando levei um soldado para o pronto-socorro às 3h da manhã.
+- Renata: O senhor não dorme, capitão?
+- Diego: Durmo. Às 21h. O soldado é que não.
+@30 Casei com a Renata.
 ! Enchente | Uma enchente gigante cobriu cidades inteiras no Sul. Minha unidade foi chamada para os resgates.
 @32 Passei 3 dias sem dormir resgatando famílias de barco. O menino que não acordava virou o oficial que não dormia.
 & rua 3 | eu x=36 bracos=acena | morador x=70 diz="Obrigada!" | hud: IDADE 32 ; 🎖️ CAPITÃO ; 🚤 300 RESGATES | card: ENCHENTE ; missão de resgate
 + Medalha de mérito | Recebi uma medalha pelos resgates. Quem entregou foi o mesmo sargento que gritava comigo às 5h da manhã.
+- Sargento Rocha: Nunca achei que você fosse acordar para a vida, Monteiro.
+@33 Nasceu minha primeira filha, a Clara. Ela não dormia à noite. Finalmente alguém na família que entendia o meu antigo problema.
+# MISSÃO NO EXTERIOR
+@35 Fui escolhido para uma missão de paz da ONU num país devastado por um terremoto.
+@35 Seis meses distribuindo comida, reconstruindo escolas e ajudando a reabrir um hospital.
+!! Saudade | A Renata me mandava vídeos da Clara aprendendo a andar. Assisti a cada um umas cem vezes.
+@35 Um menino de 10 anos me seguia todos os dias. Ele queria ser médico. Ensinei o que sabia de primeiros socorros.
+& rua 18 | eu x=36 bracos=acena roupa=militar chapeu=boina cor_chapeu=#38bdf8 | menino x=66 diz="Obrigado, capitão!" | hud: IDADE 35 ; 🎖️ CAPITÃO ; 🌍 MISSÃO DE PAZ | card: BOINA AZUL ; capacetes azuis da ONU
+? Antes de voltar, o que deixar para o menino? | Minha medalha | *Meu kit de primeiros socorros e meu endereço | Nada, é melhor não criar laços
+@36 Voltei para casa. A Clara correu até mim no aeroporto. Ela andava rápido.
 # A SUBIDA
 @36 Promovido a major.
+@39 Meu pai ficou doente. Passei as madrugadas no hospital com ele.
+& hospital 7 | pai_idoso x=66 diz="Vai ser general, filho." | eu x=32 expr=triste chapeu=none | hud: IDADE 39 ; 🎖️ MAJOR | card: SEU ANTÔNIO ; mecânico, pai, fã nº 1
+@39 Meu pai morreu numa manhã de domingo. Às 5h. Eu estava acordado, segurando a mão dele.
 @41 Tenente-coronel.
 @46 Coronel. Voltei para Resende como comandante na academia onde estudei.
 @47 No primeiro dia, um cadete se atrasou para a formação. Chamei ele na minha sala.
 - Coronel Diego: Você dorme a que horas?
 - Cadete: Umas duas da manhã, coronel…
 - Coronel Diego: Eu também dormia. Hoje, às 21h, celular desligado. É uma ordem.
+@48 Recebi uma carta do exterior. Era o menino da missão de paz, agora com 23 anos. Tinha se formado em medicina.
++ A carta | "Capitão, ainda tenho o kit de primeiros socorros. Usei ele no meu primeiro plantão."
 % As patentes | No Exército Brasileiro, os oficiais sobem de aspirante a tenente, capitão, major, tenente-coronel e coronel. Acima vêm os generais: de brigada, de divisão e de Exército.
-@52 Promovido a general de brigada.
+@52 Promovido a general de brigada. O Bruno foi promovido no mesmo dia. Ele disse que dessa vez empatamos.
 @56 General de divisão.
 @59 General de Exército, o posto mais alto em tempo de paz.
 & quartel 12 | soldado x=22 s=.85 | eu x=52 s=1.05 bracos=cintura | soldado x=82 s=.85 virar=1 | hud: IDADE 59 ; 🎖️ GENERAL ★★★★ | card: COMANDANTE ; milhares de soldados
 + Topo da carreira | O menino que dormia com três despertadores comandava agora milhares de militares.
+@60 Na cerimônia, usei por baixo da farda o macacão de mecânico do meu pai. Ninguém viu. Eu sabia.
 ~ Os anos passam
-@66 Fui para a reserva. Voltei a ajudar meu pai na oficina.
+@66 Fui para a reserva. Abri uma oficina com o nome do meu pai e passei a ensinar mecânica para jovens.
+& rua 21 | renata x=30 | eu_idoso x=66 expr=feliz | hud: IDADE 66 ; 🔧 OFICINA SEU ANTÔNIO | card: RESERVA ; de volta ao macacão
 @92 Morri às 5h da manhã, acordado, olhando o nascer do sol pela janela.
 = O maior inimigo do Diego nunca foi um adversário: foi o próprio sono. Quando ele mudou um hábito pequeno (dormir cedo), a vida inteira mudou. Qual hábito pequeno mudaria a sua?

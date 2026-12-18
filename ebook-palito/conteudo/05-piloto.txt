@@ -18,53 +18,83 @@ eu_crianca: roupa=macacao camisa=#facc15 cor2=#2563eb calca=#2563eb expr=feliz
 eu_jovem: roupa=piloto camisa=#2563eb cor2=#facc15 calca=#2563eb expr=feliz
 eu_idoso: roupa=terno camisa=#1f2937 cor2=#dc2626 calca=#1f2937 acessorio=trofeu
 elenco_pai: pele=clara cabelo=careca roupa=moletom camisa=#64748b cor2=#fff calca=#1e293b olhos=oculos expr=feliz
+elenco_pai_triste: pele=clara cabelo=careca roupa=moletom camisa=#64748b cor2=#fff calca=#1e293b olhos=oculos expr=triste
 elenco_rival: pele=media cabelo=lateral cor_cabelo=loiro roupa=piloto camisa=#16a34a cor2=#fff calca=#16a34a expr=bravo bracos=cruza
+elenco_rival_amigo: pele=media cabelo=lateral cor_cabelo=loiro roupa=piloto camisa=#16a34a cor2=#fff calca=#16a34a expr=feliz bracos=acena
 elenco_mecanica: pele=escura cabelo=rabo cor_cabelo=preto roupa=macacao camisa=#dc2626 cor2=#111827 calca=#111827 chapeu=bone cor_chapeu=#111827 expr=feliz
+elenco_medica: pele=clara cabelo=coque cor_cabelo=castanho roupa=jaleco camisa=#0ea5e9 calca=#334155 expr=serio
+elenco_piloto_nova: pele=morena cabelo=trancas cor_cabelo=preto roupa=piloto camisa=#facc15 cor2=#16a34a calca=#facc15 expr=feliz bracos=vitoria
 stats_fim: 90 72 86 76
 morte: 84
 causa: Velhice, ouvindo uma corrida pelo rádio
 profissao: Dono de equipe de Fórmula 1
 patrimonio: R$ 900 milhões
-familia: Casado, 3 filhos
+familia: Casado com a Duda, 3 filhos
 titulo_final: Tetracampeão
 resultado: ok
 ---
 # INFÂNCIA
 Esse é o Enzo. Um dia ele vai passar dos 300 km/h numa reta. Hoje, com 5 anos, ele está vomitando no banco de trás do carro do pai, a 40 km/h.
 @0 Nasci em São Paulo. Sou um menino chamado Enzo.
+@0 Meu pai é taxista. Minha mãe trabalha num banco.
 @5 Toda viagem de carro terminava igual: o carro parado no acostamento e eu passando mal.
+@6 Meu pai forrou o banco de trás do táxi com jornal. Os passageiros achavam que era uma decoração moderna.
 @7 Meu pai me levou numa pista de kart. Entrei no carrinho com medo de enjoar.
 & autodromo 9 | eu_crianca x=36 bracos=vitoria diz="Não enjoei!" | pai x=72 expr=surpreso | hud: IDADE 7 ; 🏁 0 VITÓRIAS | card: KART ; a primeira volta
 @7 Não passei mal. Descobri que eu só enjoo quando **outra pessoa** está dirigindo. Guarda essa informação.
 @8 Ganhei a primeira corrida de kart. Meu pai vendeu a moto dele para comprar um kart usado.
+@9 Meu pai passou a trabalhar no táxi até meia-noite para pagar os pneus. Os pneus de kart custavam mais que os do táxi.
+& rua 16 | pai x=66 diz="Hoje rodei 300 km de táxi." | eu_crianca x=32 expr=feliz | hud: IDADE 9 ; 🏁 14 VITÓRIAS | card: O TÁXI ; que pagava os pneus
 # ADOLESCÊNCIA
 @12 Campeão brasileiro de kart.
+@13 Vice-campeão mundial de kart, na Itália. Na volta, enjoei no avião. Pilotos de avião também são "outra pessoa dirigindo".
 @15 Fui correr na Europa, numa categoria de base. Morava sozinho e estudava pela internet.
 ? Sem dinheiro para a próxima temporada. O que fazer? | Desistir e voltar para o Brasil | *Procurar patrocinadores, um por um | Pedir para o meu pai vender a casa
 @16 Mandei 340 e-mails. Recebi 3 respostas. Uma disse sim: uma fábrica de pão de queijo de Minas Gerais.
 @17 Corri o ano inteiro com um pão de queijo gigante pintado no carro. Fui campeão.
 & autodromo 3 | eu_jovem x=34 bracos=vitoria | mecanica x=70 diz="Campeão do pão de queijo!" | hud: IDADE 17 ; 🏁 11 VITÓRIAS | card: PATROCÍNIO ; pão de queijo mineiro
 $ Status aos 18 anos | 88 90 82 70
+@18 Conheci a Tati, minha mecânica, a única pessoa que sabia ajustar o carro do jeito que eu gostava. Ela não falava muito. O carro falava por ela.
 # FÓRMULA 1
 @19 Fui contratado por uma equipe pequena da Fórmula 1. O carro era lento. Muito lento.
 @20 Primeiro pódio da carreira, numa corrida com chuva, largando em 17º.
 % Os recordes | O piloto mais jovem a vencer uma corrida de Fórmula 1 tinha 18 anos. O Brasil tem três campeões mundiais da categoria, e Ayrton Senna ganhou três títulos.
+@21 Numa corrida com chuva forte, perdi o controle a 260 km/h.
+!! Acidente | Bati no muro e o carro capotou. Fiquei de cabeça para baixo, preso no cockpit.
+@21 A estrutura de proteção acima da minha cabeça segurou o carro. Saí andando. Mas o medo não saiu.
+% Proteção de verdade | Desde 2018, os carros de Fórmula 1 usam uma barra de proteção acima da cabeça do piloto. Ela já evitou ferimentos graves em vários acidentes.
+& hospital 12 | medica x=66 diz="Você teve muita sorte." | eu_jovem x=32 expr=triste | hud: IDADE 21 ; 🏁 0 VITÓRIAS ; 🩹 1 ACIDENTE | card: O MEDO ; chegou depois da batida
+? Depois do acidente, o que fazer? | Parar de correr | Voltar na corrida seguinte, fingindo que está tudo bem | *Conversar com uma psicóloga do esporte e voltar com calma
+@21 Fiquei duas corridas fora. Na primeira volta do retorno, minhas mãos tremiam. Na segunda, passaram.
 @22 Uma equipe grande me contratou. Meu companheiro de equipe era o atual campeão, o Kurt, que não falava comigo.
 !! Batida na largada | Na terceira corrida, o Kurt me fechou na primeira curva. Abandonei a prova. Fiquei 3 corridas sem pontuar.
 ? Como responder ao rival? | Bater nele de propósito | *Ficar quieto e ser mais rápido | Trocar de equipe
+@23 Venci em Mônaco, a corrida mais difícil do campeonato, sem cometer um erro em 78 voltas.
 @23 Venci 7 corridas na temporada. O Kurt venceu 6.
 + Campeão mundial | Fui campeão mundial de Fórmula 1 na última volta da última corrida, em Interlagos, com meu pai na arquibancada.
 & autodromo 12 | eu x=40 bracos=vitoria acessorio=trofeu | rival x=76 expr=triste | hud: IDADE 23 ; 🏁 21 VITÓRIAS ; 🏆 1 TÍTULO | card: INTERLAGOS ; a última volta
+@23 No pódio, entreguei o troféu para o meu pai segurar. Ele tremia mais do que eu depois do acidente.
 # A CARONA
 @24 Depois da festa, o Kurt me ofereceu uma carona até o hotel. Aceitei, para fazer as pazes.
 @24 Vomitei no carro novo dele em 6 minutos. Ele riu pela primeira vez na vida. Viramos amigos.
 - Kurt: Você passa de 300 km/h sem piscar e não aguenta uma carona?
 - Enzo: Eu só enjoo quando não sou eu que estou dirigindo.
+@25 O Kurt me contou que, depois de um acidente na juventude, também tinha tido medo de voltar. Por isso era tão frio na pista.
 @27 Bicampeão.
+@28 Meu pai se aposentou do táxi. Dei para ele um táxi novo de presente. Ele continuou trabalhando "só aos sábados, para conversar".
 @29 Casei com a Duda, engenheira de aerodinâmica da equipe.
-@31 Tricampeão. Igualei o número de títulos do meu ídolo.
+& festa 7 | eu x=36 expr=feliz roupa=terno camisa=#111827 cor2=#dc2626 chapeu=none | rival_amigo x=70 diz="Eu dirijo o carro dos noivos!" | hud: IDADE 29 ; 🏁 40 VITÓRIAS ; 🏆 2 TÍTULOS | card: CASAMENTO ; padrinho: o ex-rival
+@29 O Kurt foi padrinho. Ele dirigiu o carro dos noivos. Passei mal no caminho da igreja.
+# O TÍTULO DECIDIDO NA AMIZADE
+@31 Última corrida do ano. Eu e o Kurt chegamos empatados em pontos. Quem vencesse, era campeão.
+@31 Na última volta, o carro do Kurt começou a soltar fumaça. Ele podia ter batido em mim para os dois saírem. Não bateu. Abriu espaço.
+- Kurt: Vai, Enzo. Esse é seu.
++ Tricampeão | Ganhei a corrida e o título. Igualei o número de títulos do meu ídolo. No pódio, chamei o Kurt para subir comigo.
+@32 O Kurt se aposentou. Na despedida dele, fui eu que dirigi o carro dele para o hotel. Ele passou mal. Ficamos quites.
 @34 Tetracampeão.
 ~ Os anos passam
 @40 Me aposentei e comprei a equipe pequena onde estreei. Contratei uma piloto de 17 anos que apareceu com um patrocínio de tapioca.
+& autodromo 18 | piloto_nova x=34 diz="Patrocínio de tapioca!" | eu_idoso x=68 expr=feliz | hud: IDADE 45 ; 🏁 58 VITÓRIAS ; 🏆 4 TÍTULOS | card: A NOVATA ; patrocínio de tapioca
+@50 A minha piloto ganhou o título mundial. Chorei mais do que no meu primeiro.
 @84 Morri ouvindo uma corrida pelo rádio. Do banco do passageiro? Nunca.
-= O Enzo passava mal em qualquer carro, menos quando estava no controle. Às vezes, o que parece um defeito é só um sinal de onde você funciona melhor. Onde você "não enjoa"?
+= O Enzo passava mal em qualquer carro, menos quando estava no controle. E o maior título dele veio de um rival que virou amigo. Às vezes, o que parece um defeito é só um sinal de onde você funciona melhor. Onde você "não enjoa"?

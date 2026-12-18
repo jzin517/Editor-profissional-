@@ -17,55 +17,105 @@ eu: pele=clara cabelo=lateral cor_cabelo=preto roupa=preto camisa=#111827 calca=
 eu_crianca: roupa=moletom camisa=#60a5fa cor2=#fff calca=#334155 expr=feliz
 eu_jovem: roupa=moletom camisa=#475569 cor2=#fff calca=#1f2937 expr=neutro
 eu_idoso: roupa=terno camisa=#334155 cor2=#7f1d1d calca=#334155 acessorio=bengala
-elenco_mae: pele=clara cabelo=longo cor_cabelo=castanho camisa=#f472b6 calca=#334155 expr=surpreso
+elenco_mae: pele=clara cabelo=longo cor_cabelo=castanho roupa=jaleco camisa=#f472b6 calca=#334155 expr=surpreso
+elenco_mae_idosa: pele=clara cabelo=longo cor_cabelo=branco fase=idoso camisa=#f472b6 calca=#334155 expr=triste
+elenco_teco: pele=escura cabelo=crespo cor_cabelo=preto fase=crianca roupa=moletom camisa=#f97316 cor2=#fff calca=#1e3a8a expr=feliz
 elenco_chefe: pele=media cabelo=careca roupa=terno camisa=#4c1d95 cor2=#facc15 calca=#2e1065 chapeu=fedora cor_chapeu=#2e1065 cor_chapeu2=#facc15 expr=serio bracos=cintura
+elenco_corvo: pele=clara cabelo=moicano cor_cabelo=preto roupa=preto camisa=#1f2937 calca=#111827 olhos=escuros expr=bravo bracos=cruza
 elenco_padeiro: pele=morena cabelo=careca roupa=chef camisa=#ffffff cor2=#ef4444 calca=#94a3b8 chapeu=chef expr=surpreso
+elenco_jornalista: pele=media cabelo=franja cor_cabelo=castanho roupa=terno camisa=#0ea5e9 cor2=#ffffff calca=#1e3a8a acessorio=microfone expr=surpreso
 elenco_delegada: pele=escura cabelo=rabo cor_cabelo=preto roupa=policia camisa=#1e40af calca=#1e3a8a chapeu=quepe cor_chapeu=#1e3a8a expr=serio
+elenco_lena: pele=media cabelo=longo cor_cabelo=ruivo roupa=moletom camisa=#a855f7 cor2=#fff calca=#1f2937 expr=feliz
 elenco_diretora: pele=clara cabelo=espetado cor_cabelo=ruivo roupa=moletom camisa=#f59e0b cor2=#ffffff chapeu=bone cor_chapeu=#111827 expr=feliz
 stats_fim: 82 70 88 74
 morte: 81
 causa: Velhice, rindo de um filme de terror
 profissao: Maquiador de cinema e consultor da polícia
 patrimonio: R$ 3 milhões
-familia: Casado, 2 filhos
+familia: Casado com a Lena, 2 filhos
 titulo_final: O matador que nunca matou
 resultado: parcial
 ---
 # INFÂNCIA
 Esse é o Rui. Daqui a 30 anos, ele vai ser o matador de aluguel mais temido do planeta. Agora ele tem 6 anos e está chorando numa fila de vacina.
 @0 Nasci em Porto Alegre. Sou um menino chamado Rui.
-@6 Fui tomar vacina. Vi uma gotinha de sangue no algodão. Desmaiei.
+@0 Minha mãe é enfermeira. Meu pai foi embora antes de eu aprender a falar.
+@6 Fui tomar vacina no posto onde minha mãe trabalha. Vi uma gotinha de sangue no algodão. Desmaiei.
 & hospital 3 | eu_crianca x=38 expr=surpreso diz="Isso é… sangue?" | mae x=70 | hud: IDADE 6 ; 🎯 0 CONTRATOS | card: VACINA ; uma gotinha de sangue
-Detalhe importante: o Rui desmaia quando vê sangue. Qualquer quantidade. Guarda essa informação.
-@9 Assisti a todos os filmes de espião da locadora. Decorei as falas.
-@12 Fiz o papel de vilão na peça da escola. Pintei uma cicatriz falsa no rosto com a maquiagem da minha mãe. A professora achou que era de verdade.
+Detalhe importante: o Rui desmaia quando vê sangue. Qualquer quantidade. Até em desenho animado. Guarda essa informação.
+- Mãe: Filho de enfermeira que desmaia com sangue. Só pode ser piada.
+@7 Fiz meu primeiro amigo, o Teco. Ele falava pelos dois. Eu não precisava falar nada.
+@9 Assisti a todos os filmes de espião da locadora com o Teco. Decorei as falas. Ele decorou os nomes dos atores.
+& sala 5 | eu_crianca x=34 expr=feliz | teco x=68 diz="Toca de novo a parte do disfarce!" | hud: IDADE 9 ; 🎯 0 CONTRATOS | card: LOCADORA ; 214 filmes de espião
+@11 Tinha prova de matemática e eu não tinha estudado. Pintei manchas vermelhas no rosto com a maquiagem da minha mãe e disse que era catapora.
+@11 Funcionou. Minha mãe, a enfermeira, foi a única pessoa que não acreditou.
+? Minha mãe descobriu a catapora falsa. O que fazer? | Inventar outra doença | *Contar a verdade e fazer a prova | Fugir para a casa do Teco
+@11 Fiz a prova. Tirei 4. Mas minha mãe ficou orgulhosa da maquiagem.
+@12 Fiz o papel de vilão na peça da escola. Pintei uma cicatriz falsa no rosto. A professora achou que era de verdade e chamou minha mãe.
 # ADOLESCÊNCIA
 @15 Descobri que eu era muito bom com maquiagem de efeitos especiais. Sangue falso não me faz desmaiar. Só o de verdade.
+@16 O Teco se mudou para outro estado. A gente prometeu se falar toda semana. Falamos por um mês.
 @17 Ganhei um campeonato de xadrez sem falar uma palavra. Os colegas me deram o apelido de **Silêncio**.
 $ Status aos 18 anos | 70 88 82 66
+@18 Fiz um curso de maquiagem artística. Era o único homem da turma e o melhor aluno.
 @20 Comecei a trabalhar como maquiador num estúdio que faz filmes de terror.
 & escritorio 2 | eu_jovem x=34 expr=feliz | diretora x=70 diz="Esse ferimento parece de verdade!" | hud: IDADE 20 ; 🎯 0 CONTRATOS | card: ESTÚDIO ; filmes de terror
+@21 Conheci a Lena, a figurinista do estúdio. Ela ria das minhas piadas sem graça. Começamos a namorar.
+@22 Fiz um zumbi tão realista que o ator principal se recusou a gravar perto dele.
 @23 O estúdio faliu. Fiquei desempregado, com o aluguel atrasado e a geladeira vazia.
+!! Mãe doente | Minha mãe precisou fazer uma cirurgia cara. O plano de saúde não cobria.
+$ Status aos 24 anos | 30 84 82 66
 # O CONVITE
 @24 Num bar da cidade, um homem de terno roxo sentou na minha mesa. Ele já sabia o meu nome.
 & cidade_noite 3 | eu_jovem x=32 expr=surpreso | chefe x=68 diz="Tenho um trabalho pra você." | hud: IDADE 24 ; 🎯 0 CONTRATOS | card: DOM LAURO ; chefe da máfia da cidade
 - Dom Lauro: Um padeiro me deve dinheiro. Quero que ele desapareça. Pago 50 mil.
-O Rui precisava de 50 mil. O Rui também desmaia quando vê sangue. Faz a conta.
+- Rui: Por que eu?
+- Dom Lauro: Porque ninguém desconfia de um rapaz que não fala.
+O Rui precisava de 50 mil para a cirurgia da mãe. O Rui também desmaia quando vê sangue. Faz a conta.
 ? O que fazer com a proposta? | Recusar e chamar a polícia | Aceitar de verdade | *Aceitar… com um plano secreto
 @24 Fui até a padaria. O padeiro, seu Abel, estava fazendo pão de queijo e tirando selfie com a fornada.
 & rua 5 | eu x=30 expr=serio | padeiro x=70 diz="Vai levar quantos?" | hud: IDADE 24 ; 🎯 CONTRATO 1 | card: SEU ABEL ; adora tirar selfie
 @24 Contei tudo para ele. Ele quase desmaiou. Eu também.
 @24 Então fiz o que sei fazer de melhor: uma maquiagem perfeita de "fim trágico", com sangue falso e tudo. Tirei uma foto. Seu Abel mudou de estado com um nome novo.
+- Seu Abel: E a minha padaria?
+- Rui: O senhor abre outra. Só não tira selfie.
+Repara nessa última frase. Guarda essa informação também.
 + Contrato concluído | Dom Lauro olhou a foto, sorriu e me pagou. Ninguém nunca mais viu o seu Abel por aqui.
+@24 Paguei a cirurgia da minha mãe. Ela perguntou de onde veio o dinheiro. Eu disse que era de um filme.
 > No simulador, cada contrato aumenta a reputação. O Rui descobriu um jeito de subir a reputação sem fazer mal a ninguém. Arriscado? Muito.
+# OS CONTRATOS
+@25 Contrato 2: um vereador que não aceitou dinheiro de Dom Lauro. Contei tudo para ele, fiz a maquiagem e ele foi morar no interior, onde virou professor de história.
+@25 Contrato 3: uma dona de restaurante que não quis pagar "proteção". Hoje ela tem um restaurante em Portugal.
+@26 Contrato 5: uma jornalista que estava investigando a máfia. Essa foi a mais difícil.
+& escritorio 11 | jornalista x=68 expr=surpreso diz="Você veio me eliminar?!" | eu x=32 expr=serio | hud: IDADE 26 ; 🎯 CONTRATO 5 | card: MARTA SOUZA ; jornalista investigativa
+- Marta: Se eu sumir, a investigação morre comigo.
+- Rui: Então a senhora some. E a investigação continua.
+@26 Fiz a maquiagem, tirei a foto e a ajudei a sair do país. De lá, ela continuou investigando a máfia em segredo. Com as informações que eu mandava.
+? Mandar informações da máfia para a jornalista? | Não, é perigoso demais | *Sim, toda semana, por cartas sem remetente | Só quando eu tiver certeza
+# O CORVO
+@27 Dom Lauro tinha outro matador, o **Corvo**. Ele não acreditava em mim.
+- Corvo: Ninguém é tão perfeito. Ninguém deixa zero rastro.
+@27 Dom Lauro mandou o Corvo me acompanhar no contrato 7, para ver o meu trabalho de perto.
+!! Testemunha | Pela primeira vez, alguém da máfia ia assistir a um "contrato". Se eu fingisse, ele ia perceber.
+@27 Preparei tudo na noite anterior com o alvo, um mecânico chamado Seu Dito: bolsa de sangue falso escondida, maquiagem pronta, roteiro decorado.
+@27 Na hora, o sangue falso espirrou longe. Bem no rosto do Corvo.
+& telhado 6 | corvo x=68 expr=surpreso diz="Isso é… sangue?" | eu x=32 bracos=cruza | hud: IDADE 27 ; 🎯 CONTRATO 7 | card: O CORVO ; o matador que desconfiava
+@27 O Corvo, o matador mais frio da cidade, desmaiou na hora.
++ Segredo salvo | Quando acordou, morrendo de vergonha, o Corvo me fez jurar que eu nunca contaria para ninguém. Nunca mais duvidou de mim.
 # A LENDA
-@25 Três contratos novos. Três maquiagens. Três pessoas recomeçando a vida em outras cidades.
-@27 Na máfia, começou a correr uma história: "O Silêncio nunca erra. E nunca deixa rastro."
+@28 Na máfia, começou a correr uma história: "O Silêncio nunca erra. E nunca deixa rastro."
 @29 Doze contratos. Zero vítimas. A fama chegou a outros países.
 & telhado 4 | eu x=50 s=1.15 bracos=cruza | hud: IDADE 29 ; 🎯 12 CONTRATOS ; ☠️ 0 VÍTIMAS | card: LISTA DA INTERPOL ; "O Silêncio"
 !! Lista dos mais procurados | Meu apelido entrou na lista dos mais procurados do mundo. Por crimes que eu nunca cometi.
+@29 A Lena terminou comigo. Disse que eu escondia alguma coisa. Ela tinha razão.
 @30 Não podia mais ver minha mãe. Ligava de orelhões diferentes toda semana.
-$ Status aos 30 anos | 28 74 90 70
+@31 Minha mãe foi internada. Eu não podia aparecer no hospital: estava cheio de câmeras.
+? Visitar a mãe no hospital? | Não ir, é perigoso demais | *Ir disfarçado | Mandar flores sem cartão
+@31 Fiz a maquiagem mais difícil da minha vida: virei um médico de 60 anos, de bigode branco. Entrei pela porta da frente.
+& hospital 9 | eu x=32 olhos=oculos roupa=jaleco camisa=#ffffff cor_cabelo=branco chapeu=none expr=feliz | mae_idosa x=70 diz="Rui?" | hud: IDADE 31 ; 🎯 12 CONTRATOS | card: DISFARCE ; médico de 60 anos
+- Mãe: Eu sei que é você. Ninguém mais tem esse jeito de não falar nada.
+@31 Ela segurou a minha mão e não perguntou mais nada. Ficou boa em duas semanas.
+$ Status aos 32 anos | 28 74 90 70
 # A SELFIE
 @33 O seu Abel abriu uma padaria nova, em outro estado. E fez o que sempre fez: tirou uma selfie com a fornada e postou.
 @33 Alguém da máfia viu. O "padeiro desaparecido" estava vivo, sorrindo, com pão de queijo na mão.
@@ -73,19 +123,37 @@ $ Status aos 30 anos | 28 74 90 70
 ? O plano foi descoberto. E agora? | Fugir do país | Enfrentar a máfia sozinho | *Procurar a polícia e contar tudo
 @33 Entrei numa delegacia de cabeça baixa e pedi para falar com a delegada.
 & delegacia 2 | eu x=34 expr=triste | delegada x=70 diz="Você é o Silêncio?!" | hud: IDADE 33 ; 🎯 12 CONTRATOS ; ☠️ 0 VÍTIMAS
+- Delegada Helena: Doze pessoas. Onde estão os corpos?
+- Rui: Em Portugal, no interior, numa padaria, numa oficina…
+- Delegada Helena: Como assim?
+- Rui: Estão todas vivas, delegada.
 % Proteção a testemunhas | No Brasil existe um programa de proteção para testemunhas que ajudam a Justiça e correm risco por isso. Ele está previsto em lei desde 1999.
-@34 Virei testemunha. Contei cada contrato, cada nome e cada endereço.
+@34 Virei testemunha. Contei cada contrato, cada nome e cada endereço. A jornalista Marta voltou ao Brasil com dez anos de investigação pronta.
+@34 Morei um ano numa casa sem nome na porta, com dois policiais na sala. Joguei xadrez com eles todos os dias. Ganhei todas.
 # O JULGAMENTO
 @35 No dia do julgamento, Dom Lauro jurou que o Silêncio tinha eliminado 12 pessoas.
 @35 Então o juiz chamou as 12 pessoas. Todas entraram, uma por uma. Vivas. O seu Abel trouxe pão de queijo.
 & tribunal 2 | padeiro x=22 s=.8 expr=feliz bracos=acena | eu x=50 s=.9 expr=feliz | chefe x=80 s=.9 expr=bravo | hud: IDADE 35 ; ☠️ 0 VÍTIMAS
-+ Máfia condenada | Dom Lauro e mais 30 pessoas da organização foram condenados.
+- Dom Lauro: Eu paguei por doze contratos!
+- Juiz: E acabou de confessar isso no tribunal.
++ Máfia condenada | Dom Lauro, o Corvo e mais 30 pessoas da organização foram condenados.
 @35 Eu também fui condenado, por fraude e por enganar a Justiça. A pena foi reduzida porque colaborei.
-@38 Saí da prisão. Minha mãe me esperava com um bolo.
+# PRISÃO
+@35 Primeiro dia na prisão. Os outros presos sabiam quem eu era. Ninguém chegava perto.
+& prisao 4 | eu x=36 expr=neutro roupa=macacao camisa=#f97316 cor2=#f97316 calca=#f97316 olhos=none chapeu=none | hud: IDADE 35 ; ⏳ 3 ANOS | card: CELA 12 ; o preso mais temido (e mais quieto)
+@36 Montei um grupo de teatro na prisão. Fiz a maquiagem de todos. A peça foi apresentada para as famílias no Natal.
+@38 Saí da prisão. Minha mãe me esperava no portão com um bolo. A Lena estava do lado dela.
+- Lena: Agora você vai me contar tudo?
+- Rui: Tudo. Tenho muita coisa para falar.
+@38 Foi a conversa mais longa da minha vida. Durou quatro horas.
 # A SEGUNDA VIDA
 @40 Voltei a fazer maquiagem para o cinema. Um filme de terror com meus efeitos virou sucesso mundial.
+@42 Casei com a Lena. O seu Abel fez o bolo. Ele não tirou selfie. Pela primeira vez na vida.
+& festa 3 | lena x=36 expr=feliz | eu x=64 expr=feliz roupa=terno camisa=#111827 cor2=#7f1d1d olhos=none chapeu=none | hud: IDADE 42 ; 💍 CASADO | card: O BOLO ; feito pelo contrato nº 1
 @45 A polícia me contratou para ensinar agentes a reconhecer disfarces.
-@50 Casei com a Lena, uma figurinista do estúdio.
+@48 Nasceu minha filha. Desmaiei na sala de parto. A Lena diz que foi o momento mais engraçado do casamento.
+@52 Reencontrei o Teco, meu amigo de infância. Ele tinha virado roteirista. Escreveu um filme sobre a minha vida. Ele falou pelos dois, como sempre.
 ~ Os anos passam
-@81 Morri rindo de um filme de terror. Desmaiei uma única vez na vida adulta: quando o meu filho nasceu.
-= O Rui virou o matador mais temido do mundo sem nunca ter feito mal a ninguém. Mas a mentira cobrou caro: anos longe da mãe, a vida em perigo e uma condenação. Se você estivesse no lugar dele, teria aceitado o primeiro contrato?
+@80 No meu aniversário de 80 anos, as 12 pessoas dos contratos vieram à festa, com filhos e netos. Eram mais de cem pessoas vivas por causa de uma maquiagem.
+@81 Morri rindo de um filme de terror. Sem desmaiar.
+= O Rui virou o matador mais temido do mundo sem nunca ter feito mal a ninguém. Mas a mentira cobrou caro: anos longe da mãe, longe da Lena, a vida em perigo e uma condenação. Se você estivesse no lugar dele, teria aceitado o primeiro contrato?

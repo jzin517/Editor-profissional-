@@ -18,49 +18,82 @@ eu_crianca: roupa=moletom camisa=#38bdf8 cor2=#fff calca=#1e3a8a cabelo=curto
 eu_jovem: roupa=atleta camisa=#ffffff cor2=#2563eb numero=12 calca=#2563eb
 eu_idoso: roupa=moletom camisa=#16a34a cor2=#facc15 calca=#334155 cor_cabelo=branco acessorio=medalha
 elenco_mae: pele=escura cabelo=crespo cor_cabelo=preto camisa=#f472b6 calca=#334155 expr=bravo bracos=cintura
+elenco_mae_feliz: pele=escura cabelo=crespo cor_cabelo=preto camisa=#f472b6 calca=#334155 expr=feliz bracos=vitoria
+elenco_professor: pele=clara cabelo=curto cor_cabelo=castanho roupa=moletom camisa=#22c55e cor2=#fff calca=#1f2937 chapeu=bone cor_chapeu=#16a34a expr=surpreso
 elenco_tecnico: pele=clara cabelo=careca roupa=moletom camisa=#ef4444 cor2=#fff calca=#1f2937 chapeu=bone cor_chapeu=#ef4444 olhos=escuros expr=serio
 elenco_rival: pele=media cabelo=moicano cor_cabelo=ruivo roupa=atleta camisa=#ef4444 cor2=#fff numero=3 calca=#ef4444 expr=bravo
+elenco_estranho: pele=clara cabelo=lateral cor_cabelo=preto roupa=terno camisa=#111827 cor2=#a3e635 calca=#111827 olhos=escuros acessorio=pasta expr=serio
+elenco_amigo: pele=morena cabelo=crespo cor_cabelo=preto roupa=atleta camisa=#facc15 cor2=#16a34a numero=4 calca=#16a34a expr=feliz bracos=vitoria
 stats_fim: 92 74 72 82
 morte: 90
 causa: Velhice, cochilando (pela primeira vez, no horário certo)
 profissao: Técnico de atletismo
 patrimonio: R$ 60 milhões
-familia: Casado, 4 filhos
+familia: Casado com a Bruna, 4 filhos
 titulo_final: Raio do Pantanal
 resultado: ok
 ---
 # INFÂNCIA
 Esse é o Kauê. Ele vai correr 100 metros mais rápido que qualquer pessoa da história. Mas hoje, com 8 anos, ele está correndo atrás do ônibus da escola. De novo.
 @0 Nasci em Campo Grande, Mato Grosso do Sul. Sou um menino chamado Kauê.
+@0 Minha mãe é diarista e trabalha em três casas por dia. Meu pai mora em outro estado.
 @8 Perdi o ônibus da escola 112 vezes no ano. Corria atrás dele até o próximo ponto. Às vezes chegava antes.
 & rua 14 | eu_crianca x=30 bracos=vitoria diz="Espera!" | mae x=78 bracos=cintura expr=bravo | hud: IDADE 8 ; ⏰ 112 ATRASOS | card: O ÔNIBUS ; perdeu, correu, alcançou
+@9 Cheguei atrasado até na foto da turma. Apareço borrado, no canto, correndo para entrar.
 @10 Um professor de educação física cronometrou minha corrida até o ônibus. Ficou olhando o cronômetro por um tempo.
+& escola 18 | professor x=68 expr=surpreso diz="Isso tá certo?!" | eu_crianca x=32 expr=feliz | hud: IDADE 10 ; ⏱️ 100 M EM 13 S | card: PROF. HÉLIO ; o primeiro cronômetro
+- Professor Hélio: Kauê, você quer entrar para a equipe de atletismo?
+- Kauê: Quero. A que horas é o treino?
+- Professor Hélio: Às 7h.
+- Kauê: Ah.
 @12 Entrei para a equipe de atletismo da escola. Cheguei atrasado na primeira competição. Larguei de último. Cheguei em primeiro.
+@13 Meu tênis de corrida era emprestado do meu primo e dois números maior. Corria com algodão na ponta.
 # ADOLESCÊNCIA
 @15 Campeão brasileiro sub-16 nos 100 metros.
+@15 Minha mãe começou a trabalhar também aos sábados para pagar as viagens das competições.
 @16 O técnico Ramires, da seleção de base, me chamou para treinar.
 - Técnico Ramires: Você é o garoto mais rápido que eu já vi. E o mais atrasado.
 !! Desclassificado | Numa competição sul-americana, cheguei 2 minutos depois da chamada para a largada. Fui desclassificado sem correr.
+@16 No hotel, liguei para a minha mãe. Ela tinha trabalhado 14 sábados seguidos para pagar aquela viagem. Ela não brigou. Só ficou em silêncio. Foi pior.
 ? Como resolver os atrasos? | Culpar o despertador | *Colocar todos os relógios 15 minutos adiantados | Desistir do atletismo
 @17 Adiantei todos os relógios de casa em 15 minutos. Minha mãe chegou cedo ao trabalho pela primeira vez em 20 anos.
 & pista 8 | tecnico x=72 diz="Chegou cedo?!" | eu_jovem x=34 bracos=vitoria | hud: IDADE 17 ; 🥇 0 MEDALHAS ; ⏰ 0 ATRASOS | card: TÉCNICO RAMIRES ; não tolera atraso
+@17 Fiz amizade com o Tico, um velocista de Manaus que treinava comigo. Ele era o mais pontual da equipe e o mais lento. Juntos, éramos um atleta perfeito.
 $ Status aos 18 anos | 82 96 66 74
 # O MUNDO
 @20 Fui para o meu primeiro Mundial de atletismo. Fiquei em quinto.
 % O recorde | O recorde mundial dos 100 metros rasos é de 9,58 segundos, desde 2009. Isso dá uma média de quase 38 km/h durante a corrida inteira.
-@22 Medalha de bronze no Mundial.
-@24 Jogos Olímpicos de Los Angeles. Final dos 100 metros.
+@21 Num treino na Europa, um homem de terno se aproximou com uma maleta.
+& pista 17 | estranho x=68 diz="Isso te deixa mais rápido." | eu_jovem x=32 expr=serio | hud: IDADE 21 ; 🥇 0 MEDALHAS | card: O HOMEM DA MALETA ; vendendo atalho
+- Homem da maleta: Ninguém vai descobrir. Um décimo de segundo a menos. É tudo o que você precisa.
+? Aceitar a substância proibida? | Aceitar, ninguém vai saber | Pensar no assunto | *Recusar e avisar a federação
+@21 Recusei e contei tudo para o técnico Ramires. Ele levou o caso à federação de atletismo.
+@22 Medalha de bronze no Mundial. O atleta que ficou com a prata foi pego no exame antidoping meses depois. Tinha aceitado a maleta.
++ Medalha limpa | A prata acabou vindo para mim, numa cerimônia pequena, um ano depois. Valeu mais do que qualquer ouro.
+!! Lesão | Aos 23, rompi a coxa num treino. Seis meses sem correr. Os jornais disseram que eu não ia estar pronto para as Olimpíadas.
+@23 Fiz fisioterapia todos os dias, às 7h. Pontualmente.
+# LOS ANGELES
+@24 Jogos Olímpicos de Los Angeles. Primeiro, o revezamento 4x100. Eu fechava, o Tico abria.
+@24 O Tico fez a melhor largada da vida dele. Eu recebi o bastão em quinto. Cheguei em segundo.
++ Prata no revezamento | A primeira medalha olímpica. O Tico chorou tanto que precisou de ajuda para subir no pódio.
+@24 Três dias depois, a final dos 100 metros.
 @24 Na largada, o juiz demorou para dar o tiro. Todos os outros corredores ficaram tensos, querendo sair antes da hora.
 @24 Eu não. A vida inteira eu larguei depois de todo mundo. Esperar nunca foi problema. Correr atrás, muito menos.
 & pista 13 | rival x=74 expr=bravo | eu x=36 bracos=vitoria | hud: IDADE 24 ; ⏱️ 9,61 s ; 🥇 OURO | card: LOS ANGELES ; final dos 100 m
 + Ouro olímpico | Ganhei a final dos 100 metros. O primeiro ouro do Brasil na prova mais rápida do atletismo.
+@24 Procurei minha mãe na arquibancada. Ela estava lá, com uma faixa escrita: "CHEGOU NA HORA".
+& pista 19 | mae_feliz x=30 | eu x=66 expr=feliz | hud: IDADE 24 ; 🥇 1 OURO ; 🥈 1 PRATA | card: A FAIXA ; "CHEGOU NA HORA"
 @24 Na entrevista, me perguntaram o segredo.
 - Kauê: Passei a infância inteira correndo atrás do ônibus.
+@25 Comprei uma casa para a minha mãe. Ela parou de trabalhar aos sábados. Depois, aos domingos também.
 @26 Bati o recorde mundial: 9,55 segundos.
-@28 Ouro de novo nos Jogos de Brisbane, nos 100 e nos 200 metros.
+@28 Ouro de novo nos Jogos de Brisbane, nos 100 e nos 200 metros. E bronze no revezamento com o Tico.
 @29 Casei com a Bruna, saltadora da seleção. Cheguei 10 minutos adiantado ao meu próprio casamento.
+& festa 13 | amigo x=30 diz="Adiantado?! Milagre!" | eu x=66 expr=feliz roupa=terno camisa=#111827 cor2=#16a34a acessorio=none | hud: IDADE 29 ; 🥇 3 OUROS | card: CASAMENTO ; padrinho: o Tico
+@32 Última Olimpíada. Fiquei em quarto nos 100 metros. Perdi o bronze por um centésimo para um garoto de 19 anos que, na entrevista, disse que eu era o ídolo dele.
 ~ Os anos passam
 @34 Me aposentei com 9 medalhas olímpicas.
 @40 Virei técnico. Regra número 1 da minha equipe: relógios adiantados 15 minutos.
+@50 Abri um projeto de atletismo em Campo Grande com o nome do professor Hélio. Ele ainda cronometra todos os treinos.
 @90 Morri cochilando no sofá. Pela primeira vez na vida, no horário certo.
-= O Kauê vivia atrasado e passou a infância correndo atrás de tudo. Foi isso que fez dele o mais rápido do mundo. Mas ele só chegou ao ouro quando aprendeu a chegar na hora. Talento abre a porta. Hábito te faz entrar.
+= O Kauê vivia atrasado e passou a infância correndo atrás de tudo. Foi isso que fez dele o mais rápido do mundo. Mas ele só chegou ao ouro quando aprendeu a chegar na hora, e quando recusou o atalho da maleta. Talento abre a porta. Hábito e caráter te fazem entrar.

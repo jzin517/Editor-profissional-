@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Gera o e-book de vidas simuladas com personagens "palito".
 
-Uso: python3 ebook-palito/build.py  ->  ebook-palito/dist/E-se-eu-fosse.pdf
+Uso: python3 ebook-palito/build.py  ->  ebook-palito/dist/Tentando-Ter-Vidas-Impossiveis.pdf
 
 Vidas em conteudo/*.txt: cabeçalho "chave: valor", linha "---", corpo:
   # FASE                      divisória
@@ -28,8 +28,8 @@ import cenas  # noqa: E402
 
 CONT = os.path.join(HERE, "conteudo")
 DIST = os.path.join(HERE, "dist")
-PDF_NAME = "E-se-eu-fosse.pdf"
-TITULO = "E se eu fosse…?"
+PDF_NAME = "Tentando-Ter-Vidas-Impossiveis.pdf"
+TITULO = "Tentando Ter Vidas Impossíveis"
 NOSIZE = ' width="100" height="150"'
 STAT = [("😊 Felicidade", "#22c55e"), ("❤️ Saúde", "#ef4444"), ("🧠 Inteligência", "#3b82f6"), ("✨ Aparência", "#f59e0b")]
 
@@ -247,7 +247,7 @@ def capa(vidas):
  <svg class="bg" viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice">{cenas.fundo('palco', 4)}</svg>
  <div class="glow"></div>
  <div class="tag">◆ 10 VIDAS SIMULADAS ◆ DO NASCIMENTO AO FIM ◆</div>
- <div class="t1">E SE EU</div><div class="t2">FOSSE…?</div>
+ <div class="t1">TENTANDO TER</div><div class="t2">VIDAS</div><div class="t3">IMPOSSÍVEIS</div>
  <div class="sub">Tentando me tornar um matador, um super-herói, um general, um rei, a pessoa mais famosa do mundo…</div>
  <div class="lineup">{cells}</div>
  <div class="foot">HISTÓRIAS NO ESTILO SIMULADOR DE VIDA</div>

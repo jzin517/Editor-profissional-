@@ -18,9 +18,12 @@ eu_crianca: roupa=moletom camisa=#f97316 cor2=#fff calca=#1e3a8a expr=feliz
 eu_jovem: roupa=moletom camisa=#475569 cor2=#fff calca=#1f2937 expr=neutro
 eu_idoso: roupa=terno camisa=#1e3a8a cor2=#facc15 calca=#1e3a8a acessorio=medalha
 elenco_mae: pele=escura cabelo=lateral cor_cabelo=preto camisa=#22c55e calca=#334155 expr=bravo
+elenco_avo: pele=escura cabelo=careca fase=idoso camisa=#a16207 calca=#334155 olhos=oculos expr=feliz
 elenco_parceira: pele=clara cabelo=rabo cor_cabelo=loiro roupa=policia camisa=#1e40af calca=#1e3a8a expr=feliz
 elenco_ladrao: pele=media cabelo=careca roupa=preto camisa=#111827 calca=#111827 olhos=escuros chapeu=bone cor_chapeu=#111827 expr=surpreso
 elenco_chefe: pele=clara cabelo=curto cor_cabelo=cinza roupa=terno camisa=#334155 cor2=#1e40af calca=#334155 expr=serio bracos=cruza
+elenco_menina: pele=morena cabelo=trancas cor_cabelo=preto fase=crianca roupa=moletom camisa=#facc15 cor2=#fff calca=#7c3aed expr=triste
+elenco_traidor: pele=clara cabelo=lateral cor_cabelo=castanho roupa=policia camisa=#1e40af calca=#1e3a8a chapeu=quepe cor_chapeu=#1e3a8a expr=surpreso
 stats_fim: 88 68 84 66
 morte: 85
 causa: Velhice, em casa (sem se perder no caminho)
@@ -33,13 +36,28 @@ resultado: ok
 # INFÂNCIA
 Esse é o Josué. Daqui a 30 anos, ele vai achar o esconderijo que a polícia procurou por uma década. Hoje, aos 9 anos, ele se perdeu dentro de um supermercado.
 @0 Nasci em Recife, Pernambuco. Sou um menino chamado Josué.
+@0 Minha mãe é feirante. Meu avô foi carteiro por 40 anos e conhecia cada rua da cidade.
 @9 Me perdi no supermercado. Me perdi no shopping. Me perdi na casa nova do meu tio, que tinha só 4 cômodos.
 & rua 11 | eu_crianca x=40 expr=surpreso diz="Onde eu tô?" | mae x=76 expr=bravo | hud: IDADE 9 ; 🧭 PERDIDO PELA 34ª VEZ | card: RECIFE ; ruas que parecem iguais
-@11 Mas eu tinha uma coisa rara: percebia detalhes que ninguém percebia. Cheiro de tinta fresca, um sapato sujo de barro, uma conta que não fechava. Meu avô me chamava de **Faro**.
+@10 Meu avô, o carteiro, tentou me ensinar a andar pela cidade. Depois de um mês, desistiu.
+- Vovô Severino: Você não tem senso de direção, menino. Mas tem olho.
+- Josué: Olho?
+- Vovô Severino: Você repara em tudo. Isso vale mais que um mapa.
+@11 Eu percebia detalhes que ninguém percebia. Cheiro de tinta fresca, um sapato sujo de barro, uma conta que não fechava. Meu avô me chamava de **Faro**.
+@12 Descobri quem estava roubando o lanche da sala: o único colega com farelo de biscoito de chocolate na manga. O caso do biscoito foi o meu primeiro.
+& escola 16 | eu_crianca x=34 bracos=aponta diz="Farelo na manga!" | hud: IDADE 12 ; 🚔 1 CASO | card: CASO DO BISCOITO ; resolvido em 4 minutos
 # JUVENTUDE
 @19 Passei no concurso da Polícia Militar.
 % As polícias | No Brasil, a Polícia Militar faz o patrulhamento nas ruas, e a Polícia Civil investiga os crimes. São carreiras diferentes, com concursos diferentes.
 @20 Primeira semana patrulhando. Me perdi três vezes com a viatura. A minha parceira, a Carla, ficou responsável pelo mapa.
+- Carla: Josué, a delegacia é para a direita.
+- Josué: Eu sei.
+- Carla: Você virou para a esquerda.
+- Josué: Eu sei que eu devia saber.
+@21 Durante uma festa junina, uma menina de 6 anos se perdeu dos pais no meio da multidão.
+& festa 11 | menina x=66 diz="Cadê minha mãe?" | eu_jovem x=32 roupa=policia camisa=#1e40af calca=#1e3a8a chapeu=quepe cor_chapeu=#1e3a8a expr=feliz | hud: IDADE 21 ; 🚔 38 CASOS | card: FESTA JUNINA ; 20 mil pessoas
+@21 Eu sabia exatamente o que é estar perdido. Perguntei o que ela tinha visto por último: um homem vendendo algodão-doce azul. Só existia um. Os pais estavam do lado dele.
++ Reencontro | A menina me deu o chapéu de palha dela de presente. Pendurei na parede da minha casa.
 @23 Mesmo perdido, resolvia casos. Achei um carro roubado porque reparei que a placa tinha sido pintada com tinta de parede.
 $ Status aos 24 anos | 80 86 84 66
 @26 Estudei Direito à noite e passei no concurso de delegado da Polícia Civil.
@@ -48,7 +66,13 @@ $ Status aos 24 anos | 80 86 84 66
 @30 O maior caso do país chegou à minha mesa: o "Fantasma dos Museus", um ladrão que tinha levado 40 obras de arte em 10 anos sem ser pego.
 @30 Ninguém sabia onde ficava o esconderijo dele.
 ? Por onde começar a investigação? | Esperar o próximo roubo | *Estudar todos os 40 roubos, um por um | Pedir ajuda a um vidente
-@31 Passei um ano inteiro estudando os 40 casos. Nada.
+@31 Passei um ano inteiro estudando os 40 casos. Notei uma coisa estranha: o Fantasma sempre sabia exatamente o horário em que as câmeras eram desligadas para manutenção.
+!! Alguém de dentro | Só policiais e seguranças sabiam esses horários. O Fantasma tinha um informante dentro da polícia.
+@31 Passei a investigar em segredo. Desconfiei de todo mundo, até da Carla. Ela ficou três dias sem falar comigo.
+? Continuar a investigação sozinho? | Desistir, é perigoso demais | *Contar à Carla e investigar junto com ela | Denunciar todo mundo de uma vez
+@31 Contei tudo para a Carla e pedi desculpas por ter desconfiado dela. Juntos, descobrimos o informante: o inspetor Mauro, o mais simpático da delegacia.
+& delegacia 17 | traidor x=68 diz="Não fui eu!" | eu x=32 bracos=aponta | parceira x=12 s=.85 | hud: IDADE 31 ; 🚔 690 CASOS | card: INSPETOR MAURO ; simpático demais
+@31 O inspetor Mauro foi preso. Mas não sabia onde ficava o esconderijo: o Fantasma nunca contou para ninguém.
 !! Perdido de novo | Indo para uma reunião, peguei a rua errada. E depois outra. Fui parar num bairro de galpões abandonados do outro lado da cidade.
 @32 Parei para pedir informação. Senti um cheiro conhecido: o cheiro de verniz de quadro antigo. O mesmo que eu tinha sentido em todos os 40 museus.
 & cidade_noite 15 | eu x=34 expr=surpreso diz="Esse cheiro…" | hud: IDADE 32 ; 🚔 701 CASOS ; 🧭 TOTALMENTE PERDIDO | card: GALPÃO 17 ; cheiro de verniz
@@ -57,11 +81,22 @@ $ Status aos 24 anos | 80 86 84 66
 & delegacia 13 | ladrao x=70 expr=surpreso | eu x=32 bracos=aponta | hud: IDADE 32 ; 🚔 702 CASOS ; 🖼️ 40 OBRAS DE VOLTA | card: O FANTASMA ; preso de pijama
 - Fantasma: Como vocês me acharam? Ninguém vem para este lado da cidade!
 - Delegado Faro: Eu também não queria vir. Me perdi.
-# O RESTO DA VIDA
 @33 As 40 obras voltaram para os museus. Virei notícia no país inteiro.
-@34 Casei com a Carla. Na lua de mel, ela dirigiu o tempo todo.
+# A FUGA
+@34 Dois anos depois, o Fantasma fugiu da prisão por um túnel que tinha cavado com uma colher, durante 18 meses.
+@34 A polícia inteira fechou as estradas. Eu fui direto para o local da fuga, para entender o túnel.
+!! Perdido no túnel | Entrei no túnel para investigar e, claro, me perdi. Ele tinha várias saídas falsas.
+@34 Depois de uma hora rastejando, saí por uma saída que ninguém tinha mapeado: dentro do quintal de uma casa, três ruas depois da prisão. O Fantasma estava lá, trocando de roupa.
+& rua 23 | ladrao x=68 diz="De novo VOCÊ?!" | eu x=32 bracos=aponta expr=feliz | hud: IDADE 34 ; 🚔 799 CASOS | card: A SAÍDA SECRETA ; achada por quem se perdeu
+- Fantasma: Como você sempre me acha?
+- Delegado Faro: Eu não te acho. Eu me perco perto de você.
+# O RESTO DA VIDA
+@35 Casei com a Carla. Na lua de mel, ela dirigiu o tempo todo.
+@38 Meu avô Severino morreu aos 94 anos. No enterro, contei a história do caso do biscoito. Todo mundo riu. Ele teria rido também.
 @40 Virei chefe da divisão de investigações. Passei a ensinar os novatos a "se perder com atenção": andar por lugares novos, observando tudo.
+& delegacia 24 | eu_idoso x=36 expr=feliz | parceira x=70 | hud: IDADE 50 ; 🚔 1.100 CASOS | card: AULA ; como se perder com atenção
+@45 A menina da festa junina, agora com 30 anos, entrou na Polícia Civil. Ela me mostrou o chapéu de palha que eu ainda guardava.
 ~ Os anos passam
 @62 Me aposentei com 1.204 casos resolvidos.
 @85 Morri em casa. A Carla diz que foi a única vez na vida que eu cheguei a algum lugar sem me perder.
-= O Faro passou a vida se perdendo, e foi justamente se perdendo que ele resolveu o maior caso do país. Às vezes o caminho errado leva exatamente aonde ninguém mais tinha olhado.
+= O Faro passou a vida se perdendo, e foi justamente se perdendo que ele resolveu o maior caso do país. Duas vezes. Às vezes o caminho errado leva exatamente aonde ninguém mais tinha olhado.

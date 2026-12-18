@@ -19,30 +19,43 @@ eu_jovem: roupa=chef camisa=#ffffff cor2=#ef4444 calca=#334155 chapeu=chef
 eu_idoso: roupa=real camisa=#4c1d95 calca=#1e3a8a chapeu=coroa acessorio=bengala
 elenco_avo: pele=clara cabelo=coque cor_cabelo=branco fase=idoso camisa=#fda4af calca=#475569 olhos=oculos expr=feliz
 elenco_rainha: pele=clara cabelo=longo cor_cabelo=cinza fase=idoso roupa=real camisa=#be123c calca=#7f1d1d chapeu=coroa expr=serio
+elenco_rainha_feliz: pele=clara cabelo=longo cor_cabelo=cinza fase=idoso roupa=real camisa=#be123c calca=#7f1d1d chapeu=coroa expr=feliz
 elenco_mordomo: pele=clara cabelo=lateral cor_cabelo=castanho roupa=terno camisa=#111827 cor2=#fff calca=#111827 acessorio=gravata_borboleta expr=surpreso
+elenco_duque: pele=clara cabelo=lateral cor_cabelo=loiro roupa=terno camisa=#065f46 cor2=#facc15 calca=#064e3b olhos=oculos expr=bravo bracos=cruza
 elenco_princesa: pele=media cabelo=longo cor_cabelo=loiro roupa=moletom camisa=#38bdf8 cor2=#fff calca=#1e3a8a chapeu=bone cor_chapeu=#0ea5e9 expr=feliz
+elenco_clara: pele=clara cabelo=rabo cor_cabelo=castanho roupa=moletom camisa=#f59e0b cor2=#fff calca=#1f2937 expr=feliz
+elenco_morador: pele=morena cabelo=curto cor_cabelo=castanho camisa=#64748b calca=#334155 expr=triste
 stats_fim: 90 70 82 84
 morte: 89
 causa: Velhice, no jardim do palácio
 profissao: Rei de Valmira
 patrimonio: Um palácio (que é do país)
-familia: Casado, 2 filhos
+familia: Casado com a Clara, 2 filhos
 titulo_final: Rei JP I
 resultado: ok
 ---
 # INFÂNCIA
 Esse é o JP. Ele vai ser coroado rei de um país europeu. Hoje ele tem 8 anos e está comendo macarrão com a mão.
 @0 Nasci em São Luís, no Maranhão. Sou um menino chamado João Pedro, mas todo mundo me chama de JP.
+@0 Moro com a minha avó Célia, que faz o melhor arroz de cuxá da cidade.
 @8 Minha avó tentou me ensinar a usar garfo e faca. Desisti no primeiro bife.
+@10 Na festa de aniversário de um colega rico, havia três garfos na mesa. Comi o bolo com a mão. A mãe dele desmaiou.
 @12 Minha avó contava que a família dela tinha "sangue azul". Eu achava que era doença.
 & sala 4 | eu_crianca x=34 expr=surpreso diz="Sangue azul?!" | avo x=70 | hud: IDADE 12 ; 👑 FORA DA FILA | card: VOVÓ CÉLIA ; jura que é nobre
+- Vovó Célia: Minha bisavó veio da Europa num navio, com um anel de ouro e um segredo.
+- JP: Que segredo?
+- Vovó Célia: Se eu contasse, não era segredo.
 % Reis no Brasil | O Brasil já teve imperadores. A monarquia acabou em 1889, quando foi proclamada a República.
+@14 Aprendi a cozinhar com a minha avó. Arroz de cuxá, peixe frito, torta de camarão. Na cozinha, ninguém liga para talher.
 # JUVENTUDE
-@18 Comecei a trabalhar como cozinheiro num restaurante de frutos do mar. Na cozinha, ninguém liga para talher.
+@18 Comecei a trabalhar como cozinheiro num restaurante de frutos do mar.
+@21 Virei chef do restaurante. Os clientes vinham de outros estados para comer a torta de camarão da minha avó.
 @23 Fiz um teste de DNA de brincadeira, desses de internet.
 ! Resultado do DNA | O teste dizia que eu era parente distante da família real de Valmira, um pequeno reino na Europa. Fila do trono: 34º lugar.
 @23 Ri por uma semana. Trigésimo quarto. Mais fácil ganhar na loteria duas vezes.
 & escritorio 7 | eu_jovem x=40 expr=surpreso diz="34º na fila do trono?!" | hud: IDADE 23 ; 👑 34º NA FILA | card: VALMIRA ; reino pequeno, castelo grande
+@23 Minha avó tirou de uma caixa um anel de ouro com um brasão. O mesmo brasão do site oficial de Valmira.
+- Vovó Célia: Eu te disse. Sangue azul.
 # A FILA ANDA
 Agora, repara no que aconteceu com os 33 primeiros da fila.
 @24 O 1º da fila, um primo, renunciou ao trono para virar surfista profissional na Austrália.
@@ -51,6 +64,7 @@ Agora, repara no que aconteceu com os 33 primeiros da fila.
 @27 Outros vinte desistiram porque não queriam usar coroa em público. Achavam brega.
 @28 Recebi uma carta com o selo real. Eu era o 2º da fila. A rainha Isolda, de 91 anos, queria me conhecer.
 ? Ir até Valmira conhecer a rainha? | Ignorar a carta | *Ir, mesmo sem saber nada de etiqueta | Mandar um vídeo no lugar
+@28 Levei uma mala, o anel da minha avó e um pote de arroz de cuxá congelado.
 # O BANQUETE
 @28 Cheguei ao palácio de tênis. No jantar de boas-vindas havia 11 talheres ao lado do meu prato.
 & palacio 6 | rainha x=74 expr=serio | eu_jovem x=40 expr=surpreso roupa=terno camisa=#111827 cor2=#facc15 chapeu=none | mordomo x=12 s=.85 | hud: IDADE 28 ; 👑 2º NA FILA ; 🍴 11 TALHERES | card: RAINHA ISOLDA ; 91 anos, zero sorrisos
@@ -58,15 +72,35 @@ Agora, repara no que aconteceu com os 33 primeiros da fila.
 @28 Silêncio total no salão. Até que a rainha largou os talheres… e comeu com a mão também.
 - Rainha Isolda: Faz 70 anos que eu quero fazer isso.
 + A rainha riu | Pela primeira vez em décadas, a rainha riu em público. Os jornais de Valmira só falaram disso.
-@29 A rainha me pediu para ficar e aprender sobre o país. Estudei a história, a língua e as leis de Valmira por dois anos.
-@31 Casei com a Clara, guia de turismo do palácio, que me ensinou a língua local.
+@28 Depois do jantar, esquentei o arroz de cuxá na cozinha do palácio. A rainha comeu dois pratos.
+# O DUQUE
+@29 Nem todo mundo gostou de mim. O Duque Otávio, 3º da fila, achava que o trono deveria ser dele.
+& palacio 13 | duque x=68 diz="Um cozinheiro no trono? Jamais!" | eu_jovem x=32 expr=serio roupa=terno camisa=#111827 cor2=#facc15 chapeu=none | hud: IDADE 29 ; 👑 2º NA FILA | card: DUQUE OTÁVIO ; 3º na fila, 1º na inveja
+@29 O Duque disse aos jornais que o meu teste de DNA era falso e exigiu um exame oficial.
+? Como responder ao Duque? | Desistir e voltar para o Brasil | Atacar o Duque nos jornais | *Aceitar o exame oficial e continuar aprendendo
+@29 Aceitei. Enquanto esperava o resultado, estudei a história, a língua e as leis de Valmira, oito horas por dia.
+@30 O resultado do exame oficial saiu: o DNA era verdadeiro. E o anel da minha avó era uma joia desaparecida da família real havia 120 anos.
++ Herdeiro confirmado | O Duque Otávio pediu desculpas em público. Engoliu em seco. Com talher.
+@31 Casei com a Clara, guia de turismo do palácio, que me ensinou a língua local com paciência infinita.
 $ Status aos 31 anos | 86 80 78 82
+# A ENCHENTE
+@32 Um rio transbordou e alagou metade da capital de Valmira. Milhares de famílias ficaram sem casa.
+!! Enchente em Valmira | O governo demorou a agir. As pessoas estavam com fome e com frio nos abrigos.
+& rua 22 | morador x=68 diz="Ninguém veio ajudar…" | eu_jovem x=32 expr=serio | hud: IDADE 32 ; 👑 2º NA FILA ; 🏠 4.000 DESABRIGADOS | card: ENCHENTE ; a capital debaixo d'água
+? O que fazer? | Esperar o governo, não é papel da realeza | *Abrir as cozinhas do palácio e cozinhar para os desabrigados | Doar dinheiro e não aparecer
+@32 Abri as cozinhas do palácio. Cozinhei 3 mil pratos por dia durante um mês, com a ajuda de voluntários. Até o Duque Otávio descascou batata.
++ O príncipe cozinheiro | O povo de Valmira passou a me chamar de "o príncipe da panela". A rainha disse que era o melhor título que um rei poderia ter.
 # REI
 @33 A rainha Isolda morreu aos 96 anos, em paz. O 1º da fila, a princesa Mila, também renunciou: queria ser veterinária.
 @33 Fui coroado rei de Valmira.
 & palacio 11 | princesa x=20 s=.85 | eu x=52 s=1.05 bracos=acena | mordomo x=84 s=.85 virar=1 | hud: IDADE 33 ; 👑 1º · REI | card: COROAÇÃO ; Rei JP I
+@33 Na coroação, usei o anel da minha avó. Minha avó assistiu da primeira fila, de vestido novo, com 95 anos.
+- Vovó Célia: Eu te disse.
 @34 Primeira lei: os banquetes oficiais passaram a ter comida típica do Maranhão uma vez por mês. Arroz de cuxá virou prato nacional.
-@40 Abri o palácio para visitas gratuitas aos domingos.
+@36 Num jantar com presidentes de 20 países, um deles comeu com a mão em minha homenagem. Os outros 19 seguiram.
+@40 Abri o palácio para visitas gratuitas aos domingos, com aula de culinária na cozinha real.
 ~ Os anos passam
+@60 Meus filhos aprenderam a usar talheres. Mas, aos domingos, a família inteira come com a mão.
+& palacio 16 | clara x=30 | eu_idoso x=66 expr=feliz | hud: IDADE 60 ; 👑 REI HÁ 27 ANOS | card: DOMINGO ; almoço sem talheres
 @89 Morri no jardim do palácio. Até o fim, nunca aprendi para que servia o 11º talher.
-= O JP virou rei por uma sequência absurda de sorte. Mas foi o jeito simples dele, comendo com a mão no banquete, que conquistou a rainha e o país. Às vezes, ser você mesmo é a melhor etiqueta.
+= O JP virou rei por uma sequência absurda de sorte. Mas foi o jeito simples dele (comendo com a mão no banquete e cozinhando na enchente) que conquistou a rainha e o país. Às vezes, ser você mesmo é a melhor etiqueta.

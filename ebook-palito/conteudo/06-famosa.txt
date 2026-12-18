@@ -18,8 +18,11 @@ eu_crianca: roupa=moletom camisa=#facc15 cor2=#fff calca=#7c3aed cor_cabelo=pret
 eu_jovem: roupa=moletom camisa=#ec4899 cor2=#fff calca=#1f2937 cor_cabelo=rosa
 eu_idoso: roupa=rock camisa=#4c1d95 cor2=#facc15 calca=#1f2937 cor_cabelo=branco
 elenco_mae: pele=escura cabelo=lateral cor_cabelo=preto camisa=#f59e0b calca=#334155 expr=feliz
+elenco_mae_idosa: pele=escura cabelo=lateral cor_cabelo=branco fase=idoso camisa=#f59e0b calca=#334155 expr=feliz
 elenco_fa: pele=clara cabelo=franja cor_cabelo=azul roupa=moletom camisa=#22c55e cor2=#fff calca=#1f2937 expr=surpreso bracos=vitoria
 elenco_produtor: pele=media cabelo=careca roupa=terno camisa=#111827 cor2=#db2777 calca=#111827 olhos=escuros expr=serio
+elenco_menino: pele=morena cabelo=curto cor_cabelo=preto fase=crianca roupa=moletom camisa=#0ea5e9 cor2=#fff calca=#334155 expr=feliz
+elenco_nana: pele=clara cabelo=coque cor_cabelo=ruivo roupa=moletom camisa=#14b8a6 cor2=#fff calca=#1f2937 expr=feliz
 stats_fim: 88 64 76 92
 morte: 90
 causa: Velhice, cantando no quintal
@@ -32,30 +35,53 @@ resultado: ok
 # INFÂNCIA
 Essa é a Lia. A voz dela vai ser ouvida por todas as pessoas da Terra. Mas, aos 10 anos, ela só canta trancada no banheiro, com o chuveiro ligado para ninguém ouvir.
 @0 Nasci em Salvador, na Bahia. Sou uma menina chamada Lia.
+@0 Minha mãe é cozinheira num restaurante do Pelourinho. Ela canta enquanto cozinha. Muito mal.
+@6 Na apresentação de fim de ano da escola, me colocaram no coral. Mexi a boca sem fazer som nenhum. Ninguém percebeu.
 @10 Minha mãe me ouviu cantando no banheiro e ficou parada atrás da porta, chorando. Ela foi minha primeira fã.
 & quarto 5 | eu_crianca x=36 expr=surpreso diz="Mãe?! Você ouviu?" | mae x=72 | hud: IDADE 10 ; ♥ 1 FÃ | card: E SE…? ; a sua fama dobrasse todo ano
 Agora imagina se o número de fãs da Lia dobrasse todo ano. Um vira dois. Dois viram quatro. Parece pouco. Não é.
 @11 Dois fãs: minha mãe e minha tia.
+@12 Quatro fãs. A tia contou para as duas vizinhas.
+@13 Oito fãs. Conheci a Nana, que se tornou minha melhor amiga e a fã número 8. Ela tocava violão.
+& escola 12 | nana x=68 diz="Canta! Eu toco!" | eu_crianca x=32 expr=surpreso | hud: IDADE 13 ; ♥ 8 FÃS | card: NANA ; violão e paciência
 @14 Dezesseis fãs. Postei um vídeo cantando de costas para a câmera. De costas, a vergonha é menor.
 # ADOLESCÊNCIA
 @16 Sessenta e quatro fãs. Uma menina da escola cantou minha música no recreio.
+@17 Cento e vinte e oito fãs. A Nana e eu escrevemos dez músicas juntas, sentadas na escada do prédio.
 @18 Duzentos e cinquenta e seis fãs. Me chamaram para cantar num aniversário.
 !! Vergonha | Subi no palquinho da festa, olhei para as 40 pessoas e a voz não saiu. Desci correndo.
+& festa 9 | eu_jovem x=40 expr=triste diz="…" | fa x=72 s=.85 expr=surpreso | hud: IDADE 18 ; ♥ 256 FÃS | card: O PALQUINHO ; 40 pessoas, zero voz
+@18 Chorei no banheiro da festa. Lá dentro, sozinha, cantei a música inteira. Do lado de fora, a festa parou para ouvir.
 @20 Mil e vinte e quatro fãs. Gravei um disco inteiro no meu quarto. Sem mostrar o rosto.
 $ Status aos 20 anos | 70 88 72 80
 # A FAMA
 @23 Oito mil fãs. Um produtor me ligou.
 - Produtor: Sua voz é incrível. Mas fã quer ver rosto. Quer ver show.
+- Lia: E se eu cantar atrás de uma cortina?
+- Produtor: Aí não é show. É chamada de vídeo.
 ? Aceitar fazer o primeiro show de verdade? | Recusar e continuar escondida | *Aceitar, mesmo morrendo de medo | Mandar outra pessoa dublar no meu lugar
-@24 Dezesseis mil fãs. Primeiro show, num bar pequeno. Cantei de olhos fechados do começo ao fim.
+@24 Dezesseis mil fãs. Primeiro show, num bar pequeno. Cantei de olhos fechados do começo ao fim. A Nana tocou do meu lado.
+@25 Trinta e duas mil fãs. O produtor me fez assinar um contrato de dez anos.
 @27 Cento e trinta mil fãs. Uma música minha tocou na novela.
 @30 Um milhão de fãs. Primeiro estádio lotado.
 & palco 8 | eu x=50 s=1.05 | hud: IDADE 30 ; ♥ 1.048.576 FÃS | card: ESTÁDIO ; cantou de olhos fechados
 % Dobrar é muito | Se um número dobra 30 vezes, ele passa de 1 bilhão. Por isso coisas que dobram parecem lentas no começo e assustadoras depois.
-@33 Oito milhões de fãs. Turnê em 20 países.
+# O CONTRATO
+@31 Dois milhões de fãs. E nenhum dinheiro na conta.
+!! Golpe | Descobri que o produtor ficava com quase todo o dinheiro dos shows. Pelo contrato, eu era dona de 3% das minhas próprias músicas.
+& escritorio 8 | produtor x=70 diz="Está tudo no contrato." | eu x=32 expr=bravo | hud: IDADE 31 ; ♥ 2.097.152 FÃS ; 💸 3% DAS MÚSICAS | card: O CONTRATO ; dez anos, letras miúdas
+? O que fazer? | Continuar calada até o contrato acabar | *Contratar uma advogada e lutar pelas minhas músicas | Parar de cantar para sempre
+@32 A Nana descobriu que outros cinco artistas tinham o mesmo problema com o mesmo produtor. Fomos juntos à Justiça.
+@33 Oito milhões de fãs. Ganhamos o processo. As músicas voltaram a ser minhas e da Nana.
++ Dona da própria voz | A primeira coisa que fiz com o dinheiro foi comprar uma casa para a minha mãe, com uma cozinha enorme.
 @36 Sessenta e sete milhões de fãs. Meu rosto estava em ônibus, outdoors e caixas de cereal.
 @37 Não conseguia mais ir à padaria. Uma multidão me seguia até no dentista.
+!! Solidão | Estava cercada de gente o tempo todo e nunca me senti tão sozinha. Parei de dormir direito.
 $ Status aos 37 anos | 40 66 74 94
+? O que fazer com a solidão? | Fazer mais shows para não pensar | *Parar um ano e voltar para perto da família | Mudar para uma ilha deserta
+@38 Cancelei a turnê e passei um ano em Salvador. Cozinhei com a minha mãe. Cantei na escada do prédio com a Nana.
+@39 Um menino de 9 anos me reconheceu na feira. Em vez de pedir foto, pediu para cantarmos juntos ali mesmo. Cantei. Sem vergonha.
+& rua 19 | menino x=34 diz="Canta comigo?" | eu x=66 expr=feliz | hud: IDADE 39 ; ♥ 536.870.912 FÃS | card: A FEIRA ; o show mais importante do ano
 # O PLANETA INTEIRO
 @40 Um bilhão de fãs. Uma em cada oito pessoas do mundo.
 @42 Quatro bilhões de fãs.
@@ -68,7 +94,10 @@ $ Status aos 37 anos | 40 66 74 94
 ? O que fazer travada no palco? | Sair correndo | *Procurar uma pessoa só na plateia | Pedir para cortarem a transmissão
 @43 Procurei minha mãe na primeira fila. Cantei olhando só para ela. Igual na porta do banheiro, 33 anos antes.
 + O show do planeta | Foi a transmissão mais assistida da história. E a única pessoa para quem eu cantei foi a minha primeira fã.
+@43 No fim do show, a Nana subiu no palco com o violão. Cantamos a primeira música que escrevemos na escada do prédio.
 ~ Os anos passam
+@46 Casei com o Davi, um professor de música que nunca tinha ouvido falar de mim. Isso era impossível, mas ele jurava.
 @50 Comprei uma casa com um banheiro enorme. Com uma acústica perfeita.
+& quarto 13 | mae_idosa x=68 diz="Canta mais uma, filha." | eu_idoso x=32 expr=feliz | hud: IDADE 60 ; ♥ TODO MUNDO | card: A PRIMEIRA FÃ ; ainda na primeira fila
 @90 Morri cantando no quintal, para a minha neta. Uma fã só. Do jeito que começou.
-= A Lia chegou a 8 bilhões de fãs, mas o medo de palco nunca sumiu. Ela venceu o medo cantando para uma pessoa só. E você? Quando tudo parece grande demais, em quem você se concentra?
+= A Lia chegou a 8 bilhões de fãs, mas o medo de palco nunca sumiu. Ela venceu o medo cantando para uma pessoa só. E a fama quase tirou dela as próprias músicas e os amigos de verdade. E você? Quando tudo parece grande demais, em quem você se concentra?

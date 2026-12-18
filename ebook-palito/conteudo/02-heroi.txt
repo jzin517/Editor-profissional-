@@ -19,8 +19,12 @@ eu_jovem: roupa=moletom camisa=#0ea5e9 cor2=#fff calca=#334155
 eu_idoso: roupa=moletom camisa=#16a34a cor2=#f97316 calca=#334155 acessorio=bengala
 elenco_mae: pele=morena cabelo=crespo cor_cabelo=preto camisa=#a855f7 calca=#334155 expr=surpreso
 elenco_bia: pele=clara cabelo=rabo cor_cabelo=ruivo roupa=moletom camisa=#ef4444 cor2=#fff calca=#1f2937 expr=feliz
+elenco_bia_crianca: pele=clara cabelo=rabo cor_cabelo=ruivo fase=crianca roupa=moletom camisa=#ef4444 cor2=#fff calca=#1f2937 expr=serio
 elenco_vilao: pele=clara cabelo=moicano cor_cabelo=azul roupa=jaleco camisa=#1f2937 calca=#111827 olhos=oculos expr=bravo bracos=aponta
+elenco_falso: pele=clara cabelo=curto cor_cabelo=castanho roupa=heroi camisa=#16a34a cor2=#f97316 calca=#16a34a capa=#ef4444 olhos=mascara mask=#ef4444 expr=feliz bracos=cintura
+elenco_bombeira: pele=escura cabelo=trancas cor_cabelo=preto roupa=bombeiro camisa=#1f2937 calca=#1f2937 chapeu=capacete_bombeiro expr=serio
 elenco_reporter: pele=media cabelo=longo cor_cabelo=castanho roupa=terno camisa=#0ea5e9 cor2=#fff calca=#1e3a8a acessorio=microfone expr=surpreso
+elenco_filho: pele=morena cabelo=espetado cor_cabelo=preto fase=crianca roupa=moletom camisa=#f97316 cor2=#fff calca=#16a34a expr=feliz
 stats_fim: 95 66 80 78
 morte: 88
 causa: Velhice, cercado pelo bairro inteiro
@@ -33,10 +37,16 @@ resultado: parcial
 # INFÂNCIA
 Esse é o Tiago. Ele vai ganhar superpoderes aos 15 anos. Mas o maior poder dele, desde pequeno, é outro: ele não consegue guardar um segredo nem por cinco minutos.
 @0 Nasci em Fortaleza, no Ceará. Sou um menino chamado Tiago.
-@6 Minha mãe me contou que a festa do meu pai seria surpresa. Contei para o meu pai no mesmo dia.
+@0 Minha mãe é costureira. Meu pai vende água de coco na praia de Iracema.
+@6 Minha mãe me contou que a festa do meu pai seria surpresa. Contei para o meu pai no mesmo dia. Ele fingiu surpresa por mim.
+@7 Meu primo me contou que ia pedir a namorada em casamento. Contei para a namorada antes dele.
 @8 Li todas as revistinhas de super-herói da banca da esquina. Fiz uma capa com uma toalha laranja.
 & rua 4 | eu_crianca x=40 bracos=vitoria diz="Um dia eu vou voar!" | mae x=74 | hud: IDADE 8 ; 🦸 0 RESGATES | card: A CAPA ; uma toalha laranja
 @10 Conheci a Bia na escola. Ela é a única pessoa que guarda segredo melhor do que eu conto.
+& escola 6 | bia_crianca x=66 diz="Eu não conto nada pra ninguém." | eu_crianca x=32 expr=surpreso | hud: IDADE 10 ; 🦸 0 RESGATES | card: BIA ; um cofre em forma de gente
+- Bia: Me conta um segredo seu.
+- Tiago: Eu não tenho segredos. Eu conto tudo antes de virar segredo.
+@12 Quebrei o braço pulando do muro com a capa de toalha. A toalha não funcionou.
 # O RAIO
 @15 Fui jogar bola na praia num fim de tarde. Começou uma tempestade.
 !! Atingido por um raio | Um raio caiu a três passos de mim. Acordei no hospital dois dias depois.
@@ -44,16 +54,34 @@ Esse é o Tiago. Ele vai ganhar superpoderes aos 15 anos. Mas o maior poder dele
 @15 No hospital, apertei a mão do médico para agradecer. Ele gritou. Depois, sem querer, entortei a cama de ferro.
 & hospital 6 | eu_jovem x=36 expr=surpreso diz="Ops…" | mae x=72 expr=surpreso | hud: IDADE 15 ; ⚡ FORÇA x50 | card: E SE…? ; um raio te desse superpoderes
 O Tiago agora levanta um carro com uma mão e corre mais rápido que uma moto. E continua sem conseguir guardar um segredo.
+@15 Testei tudo no quintal: pulei por cima da casa, levantei a geladeira com um dedo e corri da praia até o centro em um minuto.
 ? Com superpoderes, o que fazer? | Ficar famoso na internet | *Proteger a cidade em segredo | Esconder os poderes para sempre
 @15 Prometi para a Bia: "Ninguém vai saber que sou eu."
 @15 Contei para a minha mãe no jantar. Para o meu primo no domingo. Para o dono da padaria na segunda.
+- Bia: Tiago. Você já contou para quantas pessoas?
+- Tiago: Só para as importantes.
+- Bia: Quantas?
+- Tiago: Umas quarenta.
 # O HERÓI
-@16 Costurei um uniforme verde e laranja, com uma máscara. O nome eu tirei da fruta que tinha na mão: **Super Caju**.
+@16 Minha mãe costurou um uniforme verde e laranja, com uma máscara. O nome eu tirei da fruta que tinha na mão: **Super Caju**.
 @16 Primeiro resgate: um gato preso no alto de um poste. O gato me arranhou. Ganhei 400 seguidores.
 & telhado 2 | eu x=52 s=1.1 bracos=cintura | hud: IDADE 16 ; 🦸 1 RESGATE | card: SUPER CAJU ; força, velocidade e zero segredo
+@17 Peguei uma senhora que escorregou numa escada rolante. Segurei uma árvore que ia cair num carro. Devolvi uma bolsa roubada em 8 segundos.
 @18 Segurei um ônibus sem freio numa ladeira. Os 42 passageiros saíram aplaudindo.
+!! O resgate que deu errado | Um prédio pegou fogo. Entrei sozinho, rápido demais, e derrubei uma parede que estava segurando o teto. Ninguém se feriu, mas os bombeiros quase não conseguiram sair.
+@18 A comandante dos bombeiros, a Sargento Lúcia, veio falar comigo.
+& rua 9 | bombeira x=68 diz="Força sem plano é perigo." | eu x=32 expr=triste | hud: IDADE 18 ; 🦸 211 RESGATES | card: SARGENTO LÚCIA ; bombeira há 20 anos
+? Como reagir à bronca? | Ignorar, eu sou o herói | *Pedir para treinar com os bombeiros | Desistir de ser herói
+@18 Treinei um ano inteiro com os bombeiros, de madrugada. Aprendi que salvar gente é trabalho de equipe, até para quem levanta ônibus.
 @19 Já tinha feito 300 resgates. Metade do bairro sabia quem eu era. A outra metade desconfiava.
 $ Status aos 20 anos | 90 99 74 80
+# O FALSO SUPER CAJU
+@20 Começou a aparecer um "Super Caju" diferente: capa vermelha, mais alto e cobrando dinheiro para "proteger" as lojas.
+& rua 12 | falso x=66 diz="Pague e fique protegido!" | eu x=30 bracos=cintura expr=bravo | hud: IDADE 20 ; 🦸 340 RESGATES | card: O IMPOSTOR ; capa vermelha, coração vazio
+@20 Os comerciantes começaram a desconfiar de mim. Alguns pararam de me cumprimentar.
+? Como desmascarar o impostor? | Brigar com ele em público | *Provar quem é o verdadeiro sem usar força | Deixar pra lá
+@20 Marquei um "teste" na praça: levantar um ônibus com uma mão. O impostor apareceu. Levantou… um carrinho de picolé. Eu levantei o ônibus.
++ Impostor desmascarado | O falso Super Caju era um vendedor de seguros. Ele devolveu todo o dinheiro e foi trabalhar na padaria, como castigo inventado pela própria vizinhança.
 # O VILÃO
 @22 A cidade começou a ter apagões misteriosos todas as noites.
 @22 Descobri o culpado: um engenheiro que se chamava de **Doutor Apagão**. Ele queria vender geradores caríssimos para a cidade inteira.
@@ -61,6 +89,8 @@ $ Status aos 20 anos | 90 99 74 80
 ? Como derrotar o Doutor Apagão? | Destruir a máquina dele com um soco | *Religar a energia e chamar a polícia com provas | Fazer um acordo com ele
 @22 Religuei a usina em 9 minutos e entreguei as provas à polícia. Ninguém se machucou. Nem o vilão.
 + Cidade salva | O Doutor Apagão foi preso. Fortaleza passou a noite inteira com as luzes acesas, e o povo fez uma festa na praia.
+- Doutor Apagão: Isso não acabou, Super Caju. Um dia eu apago o país inteiro.
+Repara nessa ameaça. Ela vai voltar.
 # O SEGREDO
 @24 Numa entrevista ao vivo para a TV, a repórter perguntou: "Super Caju, quem é você de verdade?"
 - Super Caju: Não posso dizer! Mas manda um beijo para a minha mãe, a dona Cida, da rua das Flores, 112!
@@ -68,10 +98,25 @@ $ Status aos 20 anos | 90 99 74 80
 O Brasil inteiro descobriu a identidade secreta do Super Caju em 4 segundos.
 @24 No dia seguinte, aconteceu uma coisa estranha: o bairro inteiro fingiu que não tinha visto. A padaria pendurou uma placa: "Aqui ninguém sabe quem é o Super Caju."
 + O pacto do bairro | Os vizinhos decidiram proteger o meu segredo, já que eu não conseguia.
+@24 Quando jornalistas de fora vinham perguntar, todo mundo respondia a mesma coisa: "Tiago? Aquele que vende coco? Nunca saiu da praia."
 @27 Casei com a Bia. Na festa, 300 convidados juraram não saber quem era o noivo.
 @30 Nasceu meu primeiro filho. Ele contou para a escola inteira na primeira semana. Puxou ao pai.
+# O GRANDE APAGÃO
+@38 O Doutor Apagão saiu da prisão. Três meses depois, cumpriu a promessa.
+!! Apagão nacional | Às 20h de uma sexta-feira, o Brasil inteiro ficou sem energia. Hospitais funcionando só com geradores. Aviões pousando no escuro.
+@38 Descobri onde ele estava: numa estação de controle da rede elétrica, no meio do sertão.
+& cidade_noite 21 | vilao x=70 diz="Agora é o país inteiro!" | eu x=30 bracos=cintura | hud: IDADE 38 ; ⚡ BRASIL SEM LUZ ; 🦸 3.900 RESGATES | card: O GRANDE APAGÃO ; 200 milhões no escuro
+? Como agir? | Ir sozinho, rápido | *Chamar os bombeiros e técnicos e ir com um plano | Esperar o governo resolver
+@38 Lembrei da Sargento Lúcia: força sem plano é perigo. Levei uma equipe de técnicos nas costas, literalmente, e corri 600 quilômetros em 20 minutos.
+@38 Enquanto os técnicos religavam as linhas, eu segurei as torres que o Doutor Apagão tentava derrubar.
++ O Brasil acendeu | Às 23h, as luzes voltaram, cidade por cidade. O Doutor Apagão foi preso de novo. Desta vez, sem ameaças.
+@38 Voltei para casa de madrugada. A Bia estava acordada.
+- Bia: Você contou para alguém onde ia?
+- Tiago: Para todo mundo. Foi assim que os técnicos foram comigo.
 ~ Os anos passam
 @55 Meus poderes começaram a enfraquecer. Já não levantava ônibus. Só carros pequenos.
 @60 Pendurei a capa. Entrei para o corpo de bombeiros voluntários e treinei 2 mil jovens.
+& rua 15 | filho x=30 bracos=vitoria diz="Vovô, conta de novo!" | eu_idoso x=66 expr=feliz | hud: IDADE 70 ; 🦸 4.812 RESGATES | card: O VOVÔ ; que todo mundo "não sabe" quem é
+@70 Meus netos pediam toda noite a história do Super Caju. Eu contava. Óbvio.
 @88 Morri em casa. No velório, o bairro inteiro apareceu de capa laranja.
-= O Tiago nunca conseguiu guardar o próprio segredo. Quem guardou foi o bairro inteiro, porque ele passou a vida ajudando cada um deles. E você, contaria o seu segredo para quem?
+= O Tiago nunca conseguiu guardar o próprio segredo. Quem guardou foi o bairro inteiro, porque ele passou a vida ajudando cada um deles. E ele só venceu o maior vilão quando aprendeu a não fazer tudo sozinho. E você, contaria o seu segredo para quem?

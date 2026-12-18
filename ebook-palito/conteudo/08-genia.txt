@@ -18,37 +18,47 @@ eu_crianca: roupa=moletom camisa=#f472b6 cor2=#fff calca=#334155
 eu_jovem: roupa=moletom camisa=#8b5cf6 cor2=#fff calca=#1f2937
 eu_idoso: roupa=moletom camisa=#0ea5e9 cor2=#fff calca=#334155 acessorio=bengala
 elenco_pai: pele=clara cabelo=careca roupa=moletom camisa=#64748b cor2=#fff calca=#334155 olhos=oculos expr=bravo
+elenco_mae: pele=clara cabelo=longo cor_cabelo=preto camisa=#fb7185 calca=#334155 expr=feliz
+elenco_mae_idosa: pele=clara cabelo=longo cor_cabelo=branco fase=idoso camisa=#fb7185 calca=#334155 expr=triste
+elenco_porteiro: pele=escura cabelo=careca fase=idoso roupa=policia camisa=#475569 calca=#334155 chapeu=quepe cor_chapeu=#334155 expr=feliz
 elenco_socio: pele=escura cabelo=espetado cor_cabelo=preto roupa=moletom camisa=#f59e0b cor2=#fff calca=#1f2937 expr=feliz
 elenco_investidor: pele=media cabelo=lateral cor_cabelo=cinza roupa=terno camisa=#1e293b cor2=#0ea5e9 calca=#1e293b acessorio=pasta expr=serio
+elenco_bigtech: pele=clara cabelo=lateral cor_cabelo=loiro roupa=terno camisa=#111827 cor2=#ef4444 calca=#111827 olhos=escuros expr=serio bracos=cruza
 stats_fim: 84 62 99 70
 morte: 86
 causa: Velhice (e ela lembrou de tudo até o fim)
 profissao: Fundadora da LembraAí
 patrimonio: R$ 380 bilhões
-familia: Casada, 2 filhos
+familia: Casada com a Sora, 2 filhos
 titulo_final: Bilionária da memória
 resultado: ok
 ---
 # INFÂNCIA
 Essa é a Nina. Ela vai criar um aplicativo usado por 2 bilhões de pessoas. Mas ela não lembra onde deixou a mochila. Nem a lancheira. Nem o próprio aniversário.
 @0 Nasci em Campinas, São Paulo. Sou uma menina chamada Nina.
-@8 Esqueci a mochila na escola 41 vezes no ano. O porteiro guardava um cantinho só para as minhas coisas.
+@0 Meu pai é técnico de eletrônica. Minha mãe é professora de piano.
+@7 Esqueci o meu próprio aniversário. Cheguei em casa e achei que a festa era de outra pessoa.
+@8 Esqueci a mochila na escola 41 vezes no ano. O seu Jorge, porteiro, guardava um cantinho só para as minhas coisas.
+& escola 14 | porteiro x=68 diz="Esqueceu de novo, Nina?" | eu_crianca x=32 expr=surpreso | hud: IDADE 8 ; 💰 R$ 0 ; 🎒 41 MOCHILAS ESQUECIDAS | card: SEU JORGE ; o porteiro mais paciente do Brasil
 @10 Desmontei o rádio do meu pai para ver como funcionava. Montei de novo. Sobraram 3 parafusos.
 & quarto 8 | eu_crianca x=34 expr=feliz diz="Só sobrou um pouco…" | pai x=72 | hud: IDADE 10 ; 💰 R$ 0 | card: O RÁDIO ; 3 parafusos sobrando
-@12 Aprendi programação sozinha num computador de lan house.
+@10 O rádio funcionou melhor do que antes. Meu pai nunca descobriu para que serviam os 3 parafusos.
+@12 Aprendi programação sozinha num computador de lan house. Esqueci de ir embora. Minha mãe foi me buscar às 23h.
 # ADOLESCÊNCIA
 @14 Em 2004 todo mundo entrou numa rede social nova, cheia de "comunidades". Eu esqueci minha senha 12 vezes.
 % 2004 na internet | Foi em 2004 que nasceram algumas das redes sociais mais famosas da história, e o Brasil virou um dos países que mais usavam a internet social no mundo.
 @15 Criei um programinha que mandava lembretes para o meu e-mail: "Nina, a mochila." Funcionou.
+@16 Esqueci a prova de recuperação de física. A professora me deixou fazer outro dia, porque eu tinha tirado 10 em todas as outras.
 @17 Passei em Engenharia de Computação. Esqueci o dia da matrícula. Me matriculei no último minuto.
 $ Status aos 18 anos | 78 82 96 66
+@18 Na faculdade, conheci o Caio, que lembrava de tudo: aniversários, senhas, até o que eu tinha almoçado na terça. Viramos sócios antes de virarmos amigos.
 # O APLICATIVO
 @19 Em 2008, os celulares ganharam lojas de aplicativos. Tive uma ideia na hora.
 @19 Um aplicativo que lembra de tudo por você: remédios, contas, aniversários, a mochila. Nome: **LembraAí**.
 & escritorio 2 | eu_jovem x=36 acessorio=notebook | socio x=72 diz="E se ele lembrasse sozinho?" | hud: IDADE 19 ; 💰 R$ 800 ; 📱 3 USUÁRIOS | card: LEMBRAAÍ ; o app de quem esquece tudo
-@20 Os três primeiros usuários: eu, minha mãe e o porteiro da escola.
-@21 Meu sócio, o Caio, teve a ideia que mudou tudo: o app aprenderia sozinho o que cada pessoa costuma esquecer.
-@22 Um milhão de usuários.
+@20 Os três primeiros usuários: eu, minha mãe e o seu Jorge, o porteiro da escola.
+@21 O Caio teve a ideia que mudou tudo: o app aprenderia sozinho o que cada pessoa costuma esquecer.
+@22 Um milhão de usuários. Montamos o primeiro escritório numa sala em cima de uma pastelaria.
 ! Proposta de compra | Uma empresa gigante ofereceu R$ 2 bilhões pela LembraAí.
 ? Vender a empresa? | *Recusar e continuar crescendo | Vender tudo e me aposentar aos 22 | Vender metade
 !! Esqueci a reunião | Esqueci a reunião mais importante da história da empresa: a dos investidores. O meu próprio aplicativo me avisou… e eu ignorei a notificação.
@@ -57,13 +67,32 @@ $ Status aos 18 anos | 78 82 96 66
 - Nina: Por isso ele é tão necessário.
 @23 Eles riram. E investiram o dobro.
 & escritorio 9 | investidor x=72 expr=bravo diz="Você ESQUECEU?" | eu x=34 expr=surpreso | hud: IDADE 23 ; 💰 R$ 2 BILHÕES | card: REUNIÃO ; a mais importante da vida
+# A CÓPIA
+@25 A mesma empresa gigante que quis nos comprar lançou um aplicativo igualzinho ao nosso. Até a cor do ícone era parecida.
+& escritorio 13 | bigtech x=70 diz="Agora somos concorrentes." | eu x=32 expr=bravo | hud: IDADE 25 ; 💰 R$ 4 BILHÕES ; 📉 -30% USUÁRIOS | card: A CÓPIA ; mesmo app, mais dinheiro
+!! Perdendo usuários | Em seis meses, perdemos um terço dos usuários para a cópia.
+? Como reagir à cópia? | Copiar de volta o que eles têm | Vender a empresa enquanto ainda vale algo | *Ouvir os usuários e criar o que só nós sabemos fazer
+@25 Liguei para cem usuários, um por um. Uma senhora de 80 anos me contou que usava o app para lembrar dos remédios, mas tinha dificuldade de ler as letras.
+@26 Criamos o modo "família": filhos e netos podiam ajudar a configurar os lembretes dos pais e avós. Letras grandes, voz alta, botões enormes.
++ Virada | Em um ano, recuperamos todos os usuários e conquistamos outros 50 milhões. A cópia foi desligada.
 # O TOPO
-@26 Cem milhões de usuários.
+@28 Cem milhões de usuários.
+!! Os dados | Uma empresa de publicidade ofereceu bilhões para comprar as informações sobre o que nossos usuários esqueciam: remédios, contas, consultas.
+? Vender os dados dos usuários? | Vender, todo mundo faz | Vender só alguns | *Recusar e escrever no app que nunca venderemos dados
+@28 Recusei. Escrevi na tela inicial do app: "O que você esquece é problema seu. E segredo nosso."
 @30 A LembraAí passou a avisar idosos sobre remédios e a lembrar crianças das vacinas. Hospitais começaram a usar.
 @33 Casei com a Sora, médica que usava o app no hospital. No casamento, quem lembrou das alianças foi o aplicativo.
 @36 Dois bilhões de usuários. Virei a pessoa mais rica do Brasil.
 + Bilionária | A menina que esquecia a mochila virou dona do aplicativo que lembra o mundo inteiro.
+# A MEMÓRIA DA MÃE
+@40 Minha mãe começou a esquecer as coisas também. Mas, com ela, era diferente: esquecia nomes, caminhos, músicas que tocou a vida inteira.
+& sala 15 | mae_idosa x=66 diz="Quem é você, querida?" | eu x=32 expr=triste acessorio=none | hud: IDADE 40 ; 💰 R$ 200 BILHÕES | card: DONA EMI ; professora de piano
+@40 Passei a visitar minha mãe todos os dias. Pela primeira vez na vida, eu lembrava de tudo, e ela, de quase nada.
+@41 Criei com a equipe um recurso novo: o "Álbum da Memória", com fotos, vozes e músicas da família para ajudar pessoas com perda de memória a se reconectarem com quem amam.
+@41 No álbum da minha mãe, coloquei uma gravação dela tocando piano, de quando eu tinha 7 anos. Ela ouviu e começou a tocar junto, de memória.
++ O recurso mais usado | O Álbum da Memória virou o recurso mais usado da história da LembraAí, por milhões de famílias no mundo inteiro.
 ~ Os anos passam
-@50 Doei metade da fortuna para escolas de programação em cidades pequenas.
+@50 Doei metade da fortuna para escolas de programação em cidades pequenas. A primeira foi batizada com o nome do seu Jorge, o porteiro.
+& escola 19 | porteiro x=68 diz="Escola Seu Jorge?!" | eu_idoso x=32 expr=feliz | hud: IDADE 50 ; 💰 R$ 380 BILHÕES | card: A ESCOLA ; onde as mochilas ficam guardadas
 @86 Morri tranquila. No meu celular, a última notificação dizia: "Nina, você fez tudo o que queria."
-= A Nina transformou o pior defeito dela no produto mais útil do mundo. O problema que te atrapalha todo dia pode ser exatamente a ideia que falta para alguém. Qual é o seu?
+= A Nina transformou o pior defeito dela no produto mais útil do mundo. E, quando a cópia apareceu, ela venceu ouvindo as pessoas, não brigando. O problema que te atrapalha todo dia pode ser exatamente a ideia que falta para alguém. Qual é o seu?

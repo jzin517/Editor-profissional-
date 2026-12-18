@@ -11,7 +11,7 @@
 
 @page {
   size: 148mm 210mm; margin: 14mm 12mm 15mm; background: #fbf7f0;
-  @top-left { content: "E SE EU FOSSE…?"; font: 800 6pt "Mono"; color: #b6ad98; letter-spacing: .16em; vertical-align: bottom; padding-bottom: 3mm; }
+  @top-left { content: "TENTANDO TER VIDAS IMPOSSÍVEIS"; font: 800 6pt "Mono"; color: #b6ad98; letter-spacing: .16em; vertical-align: bottom; padding-bottom: 3mm; }
   @bottom-center { content: counter(page); font: 800 7.4pt "Mono"; color: #fff; background: #22223a; border-radius: 3mm; vertical-align: top; margin-top: 3mm; width: 9mm; height: 5mm; text-align: center; }
 }
 @page full { margin: 0; @top-left { content: none; } @bottom-center { content: none; } }
@@ -121,11 +121,12 @@ h2 + *, h3 + * { break-before: avoid; }
 .cover .bg { position: absolute; inset: 0; width: 100%; height: 100%; }
 .cover .glow { position: absolute; inset: 0; background: radial-gradient(circle at 50% 40%, rgba(255,90,54,.35), transparent 55%), linear-gradient(180deg, rgba(11,16,38,.15), rgba(11,16,38,.55)); }
 .cover .tag { position: absolute; top: 12mm; left: 0; right: 0; text-align: center; font: 800 6.4pt "Mono"; letter-spacing: .28em; color: #fde68a; }
-.cover .t1 { position: absolute; top: 20mm; left: 0; right: 0; text-align: center; font: 900 30pt/1 "Display"; color: #fff; letter-spacing: .04em; }
-.cover .t2 { position: absolute; top: 31mm; left: 0; right: 0; text-align: center; font: 900 58pt/1 "Display"; color: #fcd34d; letter-spacing: .01em;
+.cover .t1 { position: absolute; top: 19mm; left: 0; right: 0; text-align: center; font: 900 21pt/1 "Display"; color: #fff; letter-spacing: .08em; }
+.cover .t2 { position: absolute; top: 27mm; left: 0; right: 0; text-align: center; font: 900 50pt/1 "Display"; color: #fcd34d; letter-spacing: .01em;
   text-shadow: 0 2mm 0 #be123c, 0 0 10mm rgba(252,211,77,.4); }
-.cover .sub { position: absolute; top: 60mm; left: 14mm; right: 14mm; text-align: center; font: 700 9pt/1.35 "Inter"; color: #fff; }
-.cover .lineup { position: absolute; left: 4mm; right: 4mm; top: 72mm; height: 100mm; }
+.cover .t3 { position: absolute; top: 45mm; left: 0; right: 0; text-align: center; font: 900 33pt/1 "Display"; color: #fff; letter-spacing: .02em; text-shadow: 0 1.6mm 0 #be123c; }
+.cover .sub { position: absolute; top: 61mm; left: 14mm; right: 14mm; text-align: center; font: 700 9pt/1.35 "Inter"; color: #fff; }
+.cover .lineup { position: absolute; left: 4mm; right: 4mm; top: 76mm; height: 100mm; }
 .cover .lineup div { position: absolute; width: 27mm; }
 .cover .lineup svg { width: 100%; height: auto; filter: drop-shadow(0 1.4mm 0 rgba(0,0,0,.35)); }
 .cover .lineup div { width: 26mm; }
