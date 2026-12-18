@@ -1,0 +1,69 @@
+numero: 08
+titulo: A gênia da tecnologia
+rotulo: GÊNIA
+nome: Nina Okada
+nascimento: 1990
+cidade: Campinas, SP
+ponto_fraco: Esquece absolutamente tudo
+contador: 💰 Patrimônio
+contador_final: R$ 380 bilhões
+dificuldade: ★★★★☆
+objetivo: Criar um aplicativo que todo mundo use e virar a pessoa mais rica do país.
+cor1: #0ea5e9
+cor2: #1e1b4b
+cena_capa: escritorio 4
+pose_capa: acena
+eu: pele=clara cabelo=franja cor_cabelo=preto roupa=moletom camisa=#0ea5e9 cor2=#ffffff calca=#1f2937 olhos=oculos acessorio=notebook expr=feliz
+eu_crianca: roupa=moletom camisa=#f472b6 cor2=#fff calca=#334155
+eu_jovem: roupa=moletom camisa=#8b5cf6 cor2=#fff calca=#1f2937
+eu_idoso: roupa=moletom camisa=#0ea5e9 cor2=#fff calca=#334155 acessorio=bengala
+elenco_pai: pele=clara cabelo=careca roupa=moletom camisa=#64748b cor2=#fff calca=#334155 olhos=oculos expr=bravo
+elenco_socio: pele=escura cabelo=espetado cor_cabelo=preto roupa=moletom camisa=#f59e0b cor2=#fff calca=#1f2937 expr=feliz
+elenco_investidor: pele=media cabelo=lateral cor_cabelo=cinza roupa=terno camisa=#1e293b cor2=#0ea5e9 calca=#1e293b acessorio=pasta expr=serio
+stats_fim: 84 62 99 70
+morte: 86
+causa: Velhice (e ela lembrou de tudo até o fim)
+profissao: Fundadora da LembraAí
+patrimonio: R$ 380 bilhões
+familia: Casada, 2 filhos
+titulo_final: Bilionária da memória
+resultado: ok
+---
+# INFÂNCIA
+Essa é a Nina. Ela vai criar um aplicativo usado por 2 bilhões de pessoas. Mas ela não lembra onde deixou a mochila. Nem a lancheira. Nem o próprio aniversário.
+@0 Nasci em Campinas, São Paulo. Sou uma menina chamada Nina.
+@8 Esqueci a mochila na escola 41 vezes no ano. O porteiro guardava um cantinho só para as minhas coisas.
+@10 Desmontei o rádio do meu pai para ver como funcionava. Montei de novo. Sobraram 3 parafusos.
+& quarto 8 | eu_crianca x=34 expr=feliz diz="Só sobrou um pouco…" | pai x=72 | hud: IDADE 10 ; 💰 R$ 0 | card: O RÁDIO ; 3 parafusos sobrando
+@12 Aprendi programação sozinha num computador de lan house.
+# ADOLESCÊNCIA
+@14 Em 2004 todo mundo entrou numa rede social nova, cheia de "comunidades". Eu esqueci minha senha 12 vezes.
+% 2004 na internet | Foi em 2004 que nasceram algumas das redes sociais mais famosas da história, e o Brasil virou um dos países que mais usavam a internet social no mundo.
+@15 Criei um programinha que mandava lembretes para o meu e-mail: "Nina, a mochila." Funcionou.
+@17 Passei em Engenharia de Computação. Esqueci o dia da matrícula. Me matriculei no último minuto.
+$ Status aos 18 anos | 78 82 96 66
+# O APLICATIVO
+@19 Em 2008, os celulares ganharam lojas de aplicativos. Tive uma ideia na hora.
+@19 Um aplicativo que lembra de tudo por você: remédios, contas, aniversários, a mochila. Nome: **LembraAí**.
+& escritorio 2 | eu_jovem x=36 acessorio=notebook | socio x=72 diz="E se ele lembrasse sozinho?" | hud: IDADE 19 ; 💰 R$ 800 ; 📱 3 USUÁRIOS | card: LEMBRAAÍ ; o app de quem esquece tudo
+@20 Os três primeiros usuários: eu, minha mãe e o porteiro da escola.
+@21 Meu sócio, o Caio, teve a ideia que mudou tudo: o app aprenderia sozinho o que cada pessoa costuma esquecer.
+@22 Um milhão de usuários.
+! Proposta de compra | Uma empresa gigante ofereceu R$ 2 bilhões pela LembraAí.
+? Vender a empresa? | *Recusar e continuar crescendo | Vender tudo e me aposentar aos 22 | Vender metade
+!! Esqueci a reunião | Esqueci a reunião mais importante da história da empresa: a dos investidores. O meu próprio aplicativo me avisou… e eu ignorei a notificação.
+@23 Os investidores ficaram furiosos. Quase perdi a empresa.
+- Investidor: Você esqueceu a reunião sobre o aplicativo que impede as pessoas de esquecerem reuniões?
+- Nina: Por isso ele é tão necessário.
+@23 Eles riram. E investiram o dobro.
+& escritorio 9 | investidor x=72 expr=bravo diz="Você ESQUECEU?" | eu x=34 expr=surpreso | hud: IDADE 23 ; 💰 R$ 2 BILHÕES | card: REUNIÃO ; a mais importante da vida
+# O TOPO
+@26 Cem milhões de usuários.
+@30 A LembraAí passou a avisar idosos sobre remédios e a lembrar crianças das vacinas. Hospitais começaram a usar.
+@33 Casei com a Sora, médica que usava o app no hospital. No casamento, quem lembrou das alianças foi o aplicativo.
+@36 Dois bilhões de usuários. Virei a pessoa mais rica do Brasil.
++ Bilionária | A menina que esquecia a mochila virou dona do aplicativo que lembra o mundo inteiro.
+~ Os anos passam
+@50 Doei metade da fortuna para escolas de programação em cidades pequenas.
+@86 Morri tranquila. No meu celular, a última notificação dizia: "Nina, você fez tudo o que queria."
+= A Nina transformou o pior defeito dela no produto mais útil do mundo. O problema que te atrapalha todo dia pode ser exatamente a ideia que falta para alguém. Qual é o seu?

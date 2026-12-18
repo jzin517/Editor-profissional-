@@ -1,0 +1,77 @@
+numero: 02
+titulo: Um super-herói de verdade
+rotulo: SUPER-HERÓI
+nome: Tiago Brandão, o "Super Caju"
+nascimento: 2001
+cidade: Fortaleza, CE
+ponto_fraco: Não consegue guardar segredo
+contador: 🦸 Resgates
+contador_final: 4.812 resgates
+dificuldade: ★★★★☆
+objetivo: Ganhar superpoderes e proteger a cidade sem ninguém descobrir quem eu sou.
+cor1: #f97316
+cor2: #15803d
+cena_capa: telhado 11
+pose_capa: cintura
+eu: pele=morena cabelo=espetado cor_cabelo=preto roupa=heroi camisa=#16a34a cor2=#f97316 calca=#16a34a capa=#f97316 olhos=mascara mask=#f97316 luvas=#f97316 sapato=#f97316 expr=feliz bracos=cintura
+eu_crianca: roupa=moletom camisa=#facc15 cor2=#fff calca=#2563eb
+eu_jovem: roupa=moletom camisa=#0ea5e9 cor2=#fff calca=#334155
+eu_idoso: roupa=moletom camisa=#16a34a cor2=#f97316 calca=#334155 acessorio=bengala
+elenco_mae: pele=morena cabelo=crespo cor_cabelo=preto camisa=#a855f7 calca=#334155 expr=surpreso
+elenco_bia: pele=clara cabelo=rabo cor_cabelo=ruivo roupa=moletom camisa=#ef4444 cor2=#fff calca=#1f2937 expr=feliz
+elenco_vilao: pele=clara cabelo=moicano cor_cabelo=azul roupa=jaleco camisa=#1f2937 calca=#111827 olhos=oculos expr=bravo bracos=aponta
+elenco_reporter: pele=media cabelo=longo cor_cabelo=castanho roupa=terno camisa=#0ea5e9 cor2=#fff calca=#1e3a8a acessorio=microfone expr=surpreso
+stats_fim: 95 66 80 78
+morte: 88
+causa: Velhice, cercado pelo bairro inteiro
+profissao: Bombeiro voluntário (e herói aposentado)
+patrimonio: R$ 400 mil e 200 camisetas do Super Caju
+familia: Casado com a Bia, 3 filhos
+titulo_final: Super Caju
+resultado: parcial
+---
+# INFÂNCIA
+Esse é o Tiago. Ele vai ganhar superpoderes aos 15 anos. Mas o maior poder dele, desde pequeno, é outro: ele não consegue guardar um segredo nem por cinco minutos.
+@0 Nasci em Fortaleza, no Ceará. Sou um menino chamado Tiago.
+@6 Minha mãe me contou que a festa do meu pai seria surpresa. Contei para o meu pai no mesmo dia.
+@8 Li todas as revistinhas de super-herói da banca da esquina. Fiz uma capa com uma toalha laranja.
+& rua 4 | eu_crianca x=40 bracos=vitoria diz="Um dia eu vou voar!" | mae x=74 | hud: IDADE 8 ; 🦸 0 RESGATES | card: A CAPA ; uma toalha laranja
+@10 Conheci a Bia na escola. Ela é a única pessoa que guarda segredo melhor do que eu conto.
+# O RAIO
+@15 Fui jogar bola na praia num fim de tarde. Começou uma tempestade.
+!! Atingido por um raio | Um raio caiu a três passos de mim. Acordei no hospital dois dias depois.
+% País dos raios | O Brasil é um dos países com mais raios do mundo: dezenas de milhões caem por ano. Ser atingido é raro, e perigoso. Na vida real, ninguém ganha poderes com isso.
+@15 No hospital, apertei a mão do médico para agradecer. Ele gritou. Depois, sem querer, entortei a cama de ferro.
+& hospital 6 | eu_jovem x=36 expr=surpreso diz="Ops…" | mae x=72 expr=surpreso | hud: IDADE 15 ; ⚡ FORÇA x50 | card: E SE…? ; um raio te desse superpoderes
+O Tiago agora levanta um carro com uma mão e corre mais rápido que uma moto. E continua sem conseguir guardar um segredo.
+? Com superpoderes, o que fazer? | Ficar famoso na internet | *Proteger a cidade em segredo | Esconder os poderes para sempre
+@15 Prometi para a Bia: "Ninguém vai saber que sou eu."
+@15 Contei para a minha mãe no jantar. Para o meu primo no domingo. Para o dono da padaria na segunda.
+# O HERÓI
+@16 Costurei um uniforme verde e laranja, com uma máscara. O nome eu tirei da fruta que tinha na mão: **Super Caju**.
+@16 Primeiro resgate: um gato preso no alto de um poste. O gato me arranhou. Ganhei 400 seguidores.
+& telhado 2 | eu x=52 s=1.1 bracos=cintura | hud: IDADE 16 ; 🦸 1 RESGATE | card: SUPER CAJU ; força, velocidade e zero segredo
+@18 Segurei um ônibus sem freio numa ladeira. Os 42 passageiros saíram aplaudindo.
+@19 Já tinha feito 300 resgates. Metade do bairro sabia quem eu era. A outra metade desconfiava.
+$ Status aos 20 anos | 90 99 74 80
+# O VILÃO
+@22 A cidade começou a ter apagões misteriosos todas as noites.
+@22 Descobri o culpado: um engenheiro que se chamava de **Doutor Apagão**. Ele queria vender geradores caríssimos para a cidade inteira.
+& cidade_noite 9 | vilao x=68 diz="Sem luz, todos vão comprar!" | eu x=30 bracos=cintura | hud: IDADE 22 ; 🦸 512 RESGATES | card: DOUTOR APAGÃO ; vende escuridão
+? Como derrotar o Doutor Apagão? | Destruir a máquina dele com um soco | *Religar a energia e chamar a polícia com provas | Fazer um acordo com ele
+@22 Religuei a usina em 9 minutos e entreguei as provas à polícia. Ninguém se machucou. Nem o vilão.
++ Cidade salva | O Doutor Apagão foi preso. Fortaleza passou a noite inteira com as luzes acesas, e o povo fez uma festa na praia.
+# O SEGREDO
+@24 Numa entrevista ao vivo para a TV, a repórter perguntou: "Super Caju, quem é você de verdade?"
+- Super Caju: Não posso dizer! Mas manda um beijo para a minha mãe, a dona Cida, da rua das Flores, 112!
+& rua 8 | reporter x=30 diz="Ao vivo!" | eu x=66 expr=surpreso | hud: IDADE 24 ; 📺 30 MILHÕES ASSISTINDO
+O Brasil inteiro descobriu a identidade secreta do Super Caju em 4 segundos.
+@24 No dia seguinte, aconteceu uma coisa estranha: o bairro inteiro fingiu que não tinha visto. A padaria pendurou uma placa: "Aqui ninguém sabe quem é o Super Caju."
++ O pacto do bairro | Os vizinhos decidiram proteger o meu segredo, já que eu não conseguia.
+@27 Casei com a Bia. Na festa, 300 convidados juraram não saber quem era o noivo.
+@30 Nasceu meu primeiro filho. Ele contou para a escola inteira na primeira semana. Puxou ao pai.
+~ Os anos passam
+@55 Meus poderes começaram a enfraquecer. Já não levantava ônibus. Só carros pequenos.
+@60 Pendurei a capa. Entrei para o corpo de bombeiros voluntários e treinei 2 mil jovens.
+@88 Morri em casa. No velório, o bairro inteiro apareceu de capa laranja.
+= O Tiago nunca conseguiu guardar o próprio segredo. Quem guardou foi o bairro inteiro, porque ele passou a vida ajudando cada um deles. E você, contaria o seu segredo para quem?

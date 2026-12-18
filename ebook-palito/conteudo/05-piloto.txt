@@ -1,0 +1,70 @@
+numero: 05
+titulo: O campeão de Fórmula 1
+rotulo: PILOTO
+nome: Enzo Lacerda
+nascimento: 2003
+cidade: São Paulo, SP
+ponto_fraco: Enjoa andando de carro
+contador: 🏁 Vitórias
+contador_final: 58 vitórias · 4 títulos
+dificuldade: ★★★★★
+objetivo: Ser campeão mundial de Fórmula 1.
+cor1: #dc2626
+cor2: #111827
+cena_capa: autodromo 5
+pose_capa: acena
+eu: pele=clara cabelo=curto cor_cabelo=castanho roupa=piloto camisa=#dc2626 cor2=#ffffff calca=#dc2626 chapeu=capacete_piloto cor_chapeu=#dc2626 cor_chapeu2=#facc15 bracos=acena
+eu_crianca: roupa=macacao camisa=#facc15 cor2=#2563eb calca=#2563eb expr=feliz
+eu_jovem: roupa=piloto camisa=#2563eb cor2=#facc15 calca=#2563eb expr=feliz
+eu_idoso: roupa=terno camisa=#1f2937 cor2=#dc2626 calca=#1f2937 acessorio=trofeu
+elenco_pai: pele=clara cabelo=careca roupa=moletom camisa=#64748b cor2=#fff calca=#1e293b olhos=oculos expr=feliz
+elenco_rival: pele=media cabelo=lateral cor_cabelo=loiro roupa=piloto camisa=#16a34a cor2=#fff calca=#16a34a expr=bravo bracos=cruza
+elenco_mecanica: pele=escura cabelo=rabo cor_cabelo=preto roupa=macacao camisa=#dc2626 cor2=#111827 calca=#111827 chapeu=bone cor_chapeu=#111827 expr=feliz
+stats_fim: 90 72 86 76
+morte: 84
+causa: Velhice, ouvindo uma corrida pelo rádio
+profissao: Dono de equipe de Fórmula 1
+patrimonio: R$ 900 milhões
+familia: Casado, 3 filhos
+titulo_final: Tetracampeão
+resultado: ok
+---
+# INFÂNCIA
+Esse é o Enzo. Um dia ele vai passar dos 300 km/h numa reta. Hoje, com 5 anos, ele está vomitando no banco de trás do carro do pai, a 40 km/h.
+@0 Nasci em São Paulo. Sou um menino chamado Enzo.
+@5 Toda viagem de carro terminava igual: o carro parado no acostamento e eu passando mal.
+@7 Meu pai me levou numa pista de kart. Entrei no carrinho com medo de enjoar.
+& autodromo 9 | eu_crianca x=36 bracos=vitoria diz="Não enjoei!" | pai x=72 expr=surpreso | hud: IDADE 7 ; 🏁 0 VITÓRIAS | card: KART ; a primeira volta
+@7 Não passei mal. Descobri que eu só enjoo quando **outra pessoa** está dirigindo. Guarda essa informação.
+@8 Ganhei a primeira corrida de kart. Meu pai vendeu a moto dele para comprar um kart usado.
+# ADOLESCÊNCIA
+@12 Campeão brasileiro de kart.
+@15 Fui correr na Europa, numa categoria de base. Morava sozinho e estudava pela internet.
+? Sem dinheiro para a próxima temporada. O que fazer? | Desistir e voltar para o Brasil | *Procurar patrocinadores, um por um | Pedir para o meu pai vender a casa
+@16 Mandei 340 e-mails. Recebi 3 respostas. Uma disse sim: uma fábrica de pão de queijo de Minas Gerais.
+@17 Corri o ano inteiro com um pão de queijo gigante pintado no carro. Fui campeão.
+& autodromo 3 | eu_jovem x=34 bracos=vitoria | mecanica x=70 diz="Campeão do pão de queijo!" | hud: IDADE 17 ; 🏁 11 VITÓRIAS | card: PATROCÍNIO ; pão de queijo mineiro
+$ Status aos 18 anos | 88 90 82 70
+# FÓRMULA 1
+@19 Fui contratado por uma equipe pequena da Fórmula 1. O carro era lento. Muito lento.
+@20 Primeiro pódio da carreira, numa corrida com chuva, largando em 17º.
+% Os recordes | O piloto mais jovem a vencer uma corrida de Fórmula 1 tinha 18 anos. O Brasil tem três campeões mundiais da categoria, e Ayrton Senna ganhou três títulos.
+@22 Uma equipe grande me contratou. Meu companheiro de equipe era o atual campeão, o Kurt, que não falava comigo.
+!! Batida na largada | Na terceira corrida, o Kurt me fechou na primeira curva. Abandonei a prova. Fiquei 3 corridas sem pontuar.
+? Como responder ao rival? | Bater nele de propósito | *Ficar quieto e ser mais rápido | Trocar de equipe
+@23 Venci 7 corridas na temporada. O Kurt venceu 6.
++ Campeão mundial | Fui campeão mundial de Fórmula 1 na última volta da última corrida, em Interlagos, com meu pai na arquibancada.
+& autodromo 12 | eu x=40 bracos=vitoria acessorio=trofeu | rival x=76 expr=triste | hud: IDADE 23 ; 🏁 21 VITÓRIAS ; 🏆 1 TÍTULO | card: INTERLAGOS ; a última volta
+# A CARONA
+@24 Depois da festa, o Kurt me ofereceu uma carona até o hotel. Aceitei, para fazer as pazes.
+@24 Vomitei no carro novo dele em 6 minutos. Ele riu pela primeira vez na vida. Viramos amigos.
+- Kurt: Você passa de 300 km/h sem piscar e não aguenta uma carona?
+- Enzo: Eu só enjoo quando não sou eu que estou dirigindo.
+@27 Bicampeão.
+@29 Casei com a Duda, engenheira de aerodinâmica da equipe.
+@31 Tricampeão. Igualei o número de títulos do meu ídolo.
+@34 Tetracampeão.
+~ Os anos passam
+@40 Me aposentei e comprei a equipe pequena onde estreei. Contratei uma piloto de 17 anos que apareceu com um patrocínio de tapioca.
+@84 Morri ouvindo uma corrida pelo rádio. Do banco do passageiro? Nunca.
+= O Enzo passava mal em qualquer carro, menos quando estava no controle. Às vezes, o que parece um defeito é só um sinal de onde você funciona melhor. Onde você "não enjoa"?

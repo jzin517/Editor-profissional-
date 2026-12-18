@@ -1,0 +1,72 @@
+numero: 07
+titulo: O rei de um país
+rotulo: REI
+nome: João Pedro "JP" Ferraz
+nascimento: 1998
+cidade: São Luís, MA
+ponto_fraco: Não sabe usar talheres
+contador: 👑 Lugar na fila do trono
+contador_final: 1º (rei)
+dificuldade: ★★★★★
+objetivo: Sair de uma vida comum e virar rei de verdade.
+cor1: #7c3aed
+cor2: #b45309
+cena_capa: palacio 2
+pose_capa: acena
+eu: pele=morena cabelo=crespo cor_cabelo=preto roupa=real camisa=#1d4ed8 calca=#1e3a8a chapeu=coroa acessorio=medalha bracos=acena expr=feliz
+eu_crianca: roupa=moletom camisa=#22c55e cor2=#fff calca=#334155
+eu_jovem: roupa=chef camisa=#ffffff cor2=#ef4444 calca=#334155 chapeu=chef
+eu_idoso: roupa=real camisa=#4c1d95 calca=#1e3a8a chapeu=coroa acessorio=bengala
+elenco_avo: pele=clara cabelo=coque cor_cabelo=branco fase=idoso camisa=#fda4af calca=#475569 olhos=oculos expr=feliz
+elenco_rainha: pele=clara cabelo=longo cor_cabelo=cinza fase=idoso roupa=real camisa=#be123c calca=#7f1d1d chapeu=coroa expr=serio
+elenco_mordomo: pele=clara cabelo=lateral cor_cabelo=castanho roupa=terno camisa=#111827 cor2=#fff calca=#111827 acessorio=gravata_borboleta expr=surpreso
+elenco_princesa: pele=media cabelo=longo cor_cabelo=loiro roupa=moletom camisa=#38bdf8 cor2=#fff calca=#1e3a8a chapeu=bone cor_chapeu=#0ea5e9 expr=feliz
+stats_fim: 90 70 82 84
+morte: 89
+causa: Velhice, no jardim do palácio
+profissao: Rei de Valmira
+patrimonio: Um palácio (que é do país)
+familia: Casado, 2 filhos
+titulo_final: Rei JP I
+resultado: ok
+---
+# INFÂNCIA
+Esse é o JP. Ele vai ser coroado rei de um país europeu. Hoje ele tem 8 anos e está comendo macarrão com a mão.
+@0 Nasci em São Luís, no Maranhão. Sou um menino chamado João Pedro, mas todo mundo me chama de JP.
+@8 Minha avó tentou me ensinar a usar garfo e faca. Desisti no primeiro bife.
+@12 Minha avó contava que a família dela tinha "sangue azul". Eu achava que era doença.
+& sala 4 | eu_crianca x=34 expr=surpreso diz="Sangue azul?!" | avo x=70 | hud: IDADE 12 ; 👑 FORA DA FILA | card: VOVÓ CÉLIA ; jura que é nobre
+% Reis no Brasil | O Brasil já teve imperadores. A monarquia acabou em 1889, quando foi proclamada a República.
+# JUVENTUDE
+@18 Comecei a trabalhar como cozinheiro num restaurante de frutos do mar. Na cozinha, ninguém liga para talher.
+@23 Fiz um teste de DNA de brincadeira, desses de internet.
+! Resultado do DNA | O teste dizia que eu era parente distante da família real de Valmira, um pequeno reino na Europa. Fila do trono: 34º lugar.
+@23 Ri por uma semana. Trigésimo quarto. Mais fácil ganhar na loteria duas vezes.
+& escritorio 7 | eu_jovem x=40 expr=surpreso diz="34º na fila do trono?!" | hud: IDADE 23 ; 👑 34º NA FILA | card: VALMIRA ; reino pequeno, castelo grande
+# A FILA ANDA
+Agora, repara no que aconteceu com os 33 primeiros da fila.
+@24 O 1º da fila, um primo, renunciou ao trono para virar surfista profissional na Austrália.
+@25 Do 2º ao 9º: oito parentes renunciaram juntos para abrir uma rede de pizzarias.
+@26 O 10º se casou e decidiu morar num barco. O 11º virou youtuber de viagem e também saiu da fila.
+@27 Outros vinte desistiram porque não queriam usar coroa em público. Achavam brega.
+@28 Recebi uma carta com o selo real. Eu era o 2º da fila. A rainha Isolda, de 91 anos, queria me conhecer.
+? Ir até Valmira conhecer a rainha? | Ignorar a carta | *Ir, mesmo sem saber nada de etiqueta | Mandar um vídeo no lugar
+# O BANQUETE
+@28 Cheguei ao palácio de tênis. No jantar de boas-vindas havia 11 talheres ao lado do meu prato.
+& palacio 6 | rainha x=74 expr=serio | eu_jovem x=40 expr=surpreso roupa=terno camisa=#111827 cor2=#facc15 chapeu=none | mordomo x=12 s=.85 | hud: IDADE 28 ; 👑 2º NA FILA ; 🍴 11 TALHERES | card: RAINHA ISOLDA ; 91 anos, zero sorrisos
+@28 Não sabia qual garfo usar. Então fiz o que sempre fiz: comi a lagosta com a mão.
+@28 Silêncio total no salão. Até que a rainha largou os talheres… e comeu com a mão também.
+- Rainha Isolda: Faz 70 anos que eu quero fazer isso.
++ A rainha riu | Pela primeira vez em décadas, a rainha riu em público. Os jornais de Valmira só falaram disso.
+@29 A rainha me pediu para ficar e aprender sobre o país. Estudei a história, a língua e as leis de Valmira por dois anos.
+@31 Casei com a Clara, guia de turismo do palácio, que me ensinou a língua local.
+$ Status aos 31 anos | 86 80 78 82
+# REI
+@33 A rainha Isolda morreu aos 96 anos, em paz. O 1º da fila, a princesa Mila, também renunciou: queria ser veterinária.
+@33 Fui coroado rei de Valmira.
+& palacio 11 | princesa x=20 s=.85 | eu x=52 s=1.05 bracos=acena | mordomo x=84 s=.85 virar=1 | hud: IDADE 33 ; 👑 1º · REI | card: COROAÇÃO ; Rei JP I
+@34 Primeira lei: os banquetes oficiais passaram a ter comida típica do Maranhão uma vez por mês. Arroz de cuxá virou prato nacional.
+@40 Abri o palácio para visitas gratuitas aos domingos.
+~ Os anos passam
+@89 Morri no jardim do palácio. Até o fim, nunca aprendi para que servia o 11º talher.
+= O JP virou rei por uma sequência absurda de sorte. Mas foi o jeito simples dele, comendo com a mão no banquete, que conquistou a rainha e o país. Às vezes, ser você mesmo é a melhor etiqueta.

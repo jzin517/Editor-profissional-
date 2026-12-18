@@ -1,0 +1,66 @@
+numero: 10
+titulo: O homem mais rápido do mundo
+rotulo: VELOCISTA
+nome: Kauê Ribeiro
+nascimento: 2004
+cidade: Campo Grande, MS
+ponto_fraco: Está sempre atrasado
+contador: 🥇 Medalhas
+contador_final: 9 medalhas olímpicas
+dificuldade: ★★★★★
+objetivo: Ganhar o ouro olímpico nos 100 metros rasos.
+cor1: #16a34a
+cor2: #ca8a04
+cena_capa: pista 4
+pose_capa: vitoria
+eu: pele=escura cabelo=trancas cor_cabelo=preto roupa=atleta camisa=#facc15 cor2=#16a34a numero=7 calca=#16a34a sapato=#ef4444 acessorio=medalha bracos=vitoria expr=feliz
+eu_crianca: roupa=moletom camisa=#38bdf8 cor2=#fff calca=#1e3a8a cabelo=curto
+eu_jovem: roupa=atleta camisa=#ffffff cor2=#2563eb numero=12 calca=#2563eb
+eu_idoso: roupa=moletom camisa=#16a34a cor2=#facc15 calca=#334155 cor_cabelo=branco acessorio=medalha
+elenco_mae: pele=escura cabelo=crespo cor_cabelo=preto camisa=#f472b6 calca=#334155 expr=bravo bracos=cintura
+elenco_tecnico: pele=clara cabelo=careca roupa=moletom camisa=#ef4444 cor2=#fff calca=#1f2937 chapeu=bone cor_chapeu=#ef4444 olhos=escuros expr=serio
+elenco_rival: pele=media cabelo=moicano cor_cabelo=ruivo roupa=atleta camisa=#ef4444 cor2=#fff numero=3 calca=#ef4444 expr=bravo
+stats_fim: 92 74 72 82
+morte: 90
+causa: Velhice, cochilando (pela primeira vez, no horário certo)
+profissao: Técnico de atletismo
+patrimonio: R$ 60 milhões
+familia: Casado, 4 filhos
+titulo_final: Raio do Pantanal
+resultado: ok
+---
+# INFÂNCIA
+Esse é o Kauê. Ele vai correr 100 metros mais rápido que qualquer pessoa da história. Mas hoje, com 8 anos, ele está correndo atrás do ônibus da escola. De novo.
+@0 Nasci em Campo Grande, Mato Grosso do Sul. Sou um menino chamado Kauê.
+@8 Perdi o ônibus da escola 112 vezes no ano. Corria atrás dele até o próximo ponto. Às vezes chegava antes.
+& rua 14 | eu_crianca x=30 bracos=vitoria diz="Espera!" | mae x=78 bracos=cintura expr=bravo | hud: IDADE 8 ; ⏰ 112 ATRASOS | card: O ÔNIBUS ; perdeu, correu, alcançou
+@10 Um professor de educação física cronometrou minha corrida até o ônibus. Ficou olhando o cronômetro por um tempo.
+@12 Entrei para a equipe de atletismo da escola. Cheguei atrasado na primeira competição. Larguei de último. Cheguei em primeiro.
+# ADOLESCÊNCIA
+@15 Campeão brasileiro sub-16 nos 100 metros.
+@16 O técnico Ramires, da seleção de base, me chamou para treinar.
+- Técnico Ramires: Você é o garoto mais rápido que eu já vi. E o mais atrasado.
+!! Desclassificado | Numa competição sul-americana, cheguei 2 minutos depois da chamada para a largada. Fui desclassificado sem correr.
+? Como resolver os atrasos? | Culpar o despertador | *Colocar todos os relógios 15 minutos adiantados | Desistir do atletismo
+@17 Adiantei todos os relógios de casa em 15 minutos. Minha mãe chegou cedo ao trabalho pela primeira vez em 20 anos.
+& pista 8 | tecnico x=72 diz="Chegou cedo?!" | eu_jovem x=34 bracos=vitoria | hud: IDADE 17 ; 🥇 0 MEDALHAS ; ⏰ 0 ATRASOS | card: TÉCNICO RAMIRES ; não tolera atraso
+$ Status aos 18 anos | 82 96 66 74
+# O MUNDO
+@20 Fui para o meu primeiro Mundial de atletismo. Fiquei em quinto.
+% O recorde | O recorde mundial dos 100 metros rasos é de 9,58 segundos, desde 2009. Isso dá uma média de quase 38 km/h durante a corrida inteira.
+@22 Medalha de bronze no Mundial.
+@24 Jogos Olímpicos de Los Angeles. Final dos 100 metros.
+@24 Na largada, o juiz demorou para dar o tiro. Todos os outros corredores ficaram tensos, querendo sair antes da hora.
+@24 Eu não. A vida inteira eu larguei depois de todo mundo. Esperar nunca foi problema. Correr atrás, muito menos.
+& pista 13 | rival x=74 expr=bravo | eu x=36 bracos=vitoria | hud: IDADE 24 ; ⏱️ 9,61 s ; 🥇 OURO | card: LOS ANGELES ; final dos 100 m
++ Ouro olímpico | Ganhei a final dos 100 metros. O primeiro ouro do Brasil na prova mais rápida do atletismo.
+@24 Na entrevista, me perguntaram o segredo.
+- Kauê: Passei a infância inteira correndo atrás do ônibus.
+@26 Bati o recorde mundial: 9,55 segundos.
+@28 Ouro de novo nos Jogos de Brisbane, nos 100 e nos 200 metros.
+@29 Casei com a Bruna, saltadora da seleção. Cheguei 10 minutos adiantado ao meu próprio casamento.
+~ Os anos passam
+@34 Me aposentei com 9 medalhas olímpicas.
+@40 Virei técnico. Regra número 1 da minha equipe: relógios adiantados 15 minutos.
+@90 Morri cochilando no sofá. Pela primeira vez na vida, no horário certo.
+= O Kauê vivia atrasado e passou a infância correndo atrás de tudo. Foi isso que fez dele o mais rápido do mundo. Mas ele só chegou ao ouro quando aprendeu a chegar na hora. Talento abre a porta. Hábito te faz entrar.

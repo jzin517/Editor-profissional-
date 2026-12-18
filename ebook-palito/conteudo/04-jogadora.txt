@@ -1,0 +1,74 @@
+numero: 04
+titulo: A melhor jogadora do mundo
+rotulo: JOGADORA
+nome: Ayla "Canhota" Nascimento
+nascimento: 2005
+cidade: Belém, PA
+ponto_fraco: Só sabe chutar com a perna direita
+contador: ⚽ Gols
+contador_final: 801 gols
+dificuldade: ★★★★☆
+objetivo: Sair do campinho de terra e ser eleita a melhor jogadora do planeta.
+cor1: #7c3aed
+cor2: #facc15
+cena_capa: estadio 21
+pose_capa: vitoria
+eu: pele=morena cabelo=rabo cor_cabelo=preto roupa=time camisa=#7c3aed cor2=#facc15 numero=10 calca=#ffffff sapato=#facc15 expr=feliz bracos=vitoria acessorio=bola
+eu_crianca: roupa=time camisa=#ef4444 cor2=#ffffff numero=7 calca=#1e3a8a
+eu_jovem: roupa=time camisa=#16a34a cor2=#ffffff numero=9 calca=#ffffff
+eu_idoso: roupa=moletom camisa=#7c3aed cor2=#facc15 calca=#334155 acessorio=trofeu
+elenco_avo: pele=morena cabelo=coque cor_cabelo=branco fase=idoso camisa=#f472b6 calca=#475569 expr=feliz
+elenco_menino: pele=clara cabelo=franja cor_cabelo=loiro fase=crianca roupa=time camisa=#2563eb cor2=#fff numero=5 calca=#1e3a8a expr=bravo
+elenco_tecnica: pele=escura cabelo=trancas cor_cabelo=preto roupa=moletom camisa=#0f766e cor2=#fff calca=#1f2937 chapeu=bone cor_chapeu=#0f766e expr=serio bracos=aponta
+elenco_goleira: pele=clara cabelo=coque cor_cabelo=loiro roupa=time camisa=#f97316 cor2=#111827 numero=1 calca=#111827 luvas=#22c55e expr=surpreso bracos=vitoria
+stats_fim: 96 70 78 80
+morte: 87
+causa: Velhice, assistindo a um jogo da neta
+profissao: Técnica da seleção (aposentada)
+patrimonio: R$ 85 milhões
+familia: Casada, 1 filho, 2 netas
+titulo_final: Rainha do futebol
+resultado: ok
+---
+# INFÂNCIA
+Essa é a Ayla. Ela vai fazer o gol mais famoso da história do futebol feminino. Com a perna esquerda. A perna que, por 20 anos, ela não sabia usar.
+@0 Nasci em Belém, no Pará. Sou uma menina chamada Ayla.
+@0 Moro com a minha avó, que vende açaí na feira do Ver-o-Peso.
+@5 Comecei a jogar bola com os meninos da rua. Eles não queriam me deixar jogar. Depois do primeiro jogo, brigavam para ficar no meu time.
+@7 Detalhe importante: eu chutava muito forte com a direita. Com a esquerda, a bola ia para trás. Guarda essa informação.
+& campinho 6 | eu_crianca x=34 bracos=vitoria diz="Golaço!" | menino x=72 | hud: IDADE 7 ; ⚽ 214 GOLS NA RUA | card: CAMPINHO ; dois chinelos de trave
+@9 Os meninos me apelidaram de "Canhota". Era piada, porque eu era a pessoa mais destra do bairro.
+# ADOLESCÊNCIA
+@13 Uma técnica de um clube grande viu um vídeo meu jogando na rua e mandou uma mensagem para a minha avó.
+? Fazer o teste num clube em outra cidade? | Ficar em Belém com a minha avó | *Ir, com a bênção da minha avó | Esperar mais alguns anos
+@14 Passei no teste. Fui morar num alojamento do clube, a 3 mil quilômetros de casa.
+@14 Ligava para a minha avó todo dia, às 20h, depois do treino.
+- Técnica Joana: Sua direita é a melhor que eu já vi. Sua esquerda é a pior.
+@16 Fui artilheira do campeonato sub-17. Todos os gols de pé direito.
+& estadio 4 | tecnica x=28 diz="Treina a esquerda!" | eu_jovem x=66 expr=triste | hud: IDADE 16 ; ⚽ 38 GOLS ; 🦶 0 DE ESQUERDA | card: TÉCNICA JOANA ; não desiste de ninguém
+$ Status aos 17 anos | 86 92 70 74
+# PROFISSIONAL
+@18 Estreei no time principal. Fiz dois gols. De direita, claro.
+@20 Convocada para a seleção brasileira.
+@21 Fui jogar num clube grande da Europa.
+!! A defesa descobriu | Os técnicos adversários perceberam: era só marcar a minha perna direita. Passei 11 jogos sem marcar.
+@22 Os jornais disseram que eu era "uma jogadora de uma perna só".
+? Como reagir? | Mudar de posição | *Treinar a perna esquerda todos os dias, depois do treino | Voltar para o Brasil
+@22 Passei um ano inteiro chutando com a esquerda numa parede, uma hora por dia, depois de todo treino. Errei uns 20 mil chutes.
+% A rainha de verdade | Na vida real, a brasileira Marta foi eleita a melhor jogadora do mundo seis vezes e é a maior artilheira da história das Copas do Mundo, contando homens e mulheres.
+# A FINAL
+@24 Final da Copa do Mundo. Placar empatado. Último minuto.
+@24 A bola sobrou para mim na entrada da área. Pela esquerda. A goleira já tinha se jogado para o lado do meu pé direito.
+& estadio 9 | goleira x=70 expr=surpreso | eu x=32 bracos=vitoria | hud: IDADE 24 ; ⏱️ 90+3 ; ⚽ 1 x 1 | card: FINAL DA COPA ; a bola caiu na esquerda
++ Campeã do mundo | Chutei de esquerda. Ângulo. A goleira nem se mexeu. O Brasil foi campeão do mundo.
+@24 Nos vestiários, liguei para a minha avó às 20h, como sempre. Ela só conseguia chorar.
+@25 Fui eleita a melhor jogadora do mundo.
+& palco 6 | eu x=50 acessorio=trofeu bracos=acena | hud: IDADE 25 ; ⚽ 312 GOLS ; 🏆 MELHOR DO MUNDO | card: PRÊMIO ; melhor jogadora do planeta
+@27 Ganhei o prêmio de novo. E de novo aos 29.
+@30 Casei com o Rafael, um fisioterapeuta da seleção.
+@36 Me aposentei com 801 gols. 214 de perna esquerda.
+~ Os anos passam
+@45 Virei técnica da seleção.
+@60 Abri uma escolinha de futebol para meninas em Belém, do lado da feira da minha avó.
+@87 Morri assistindo a um jogo da minha neta. Ela é canhota. De verdade.
+= A Ayla era a melhor do mundo com a perna direita e mesmo assim quase parou de fazer gols. O que mudou tudo foi treinar justamente o que ela fazia pior. Qual é a sua "perna esquerda"?

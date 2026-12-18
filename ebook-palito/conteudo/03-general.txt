@@ -1,0 +1,77 @@
+numero: 03
+titulo: O general do Exército
+rotulo: MILITAR
+nome: Diego Monteiro
+nascimento: 1990
+cidade: Resende, RJ
+ponto_fraco: Não consegue acordar cedo
+contador: 🎖️ Patente
+contador_final: General de Exército
+dificuldade: ★★★★☆
+objetivo: Sair de recruta e chegar ao posto mais alto do Exército.
+cor1: #4d7c0f
+cor2: #1c1917
+cena_capa: quartel 3
+pose_capa: cintura
+eu: pele=media cabelo=curto cor_cabelo=castanho roupa=militar camisa=#6b7c45 cor2=general calca=#5b6b3a sapato=#3f3a24 chapeu=capacete_militar expr=serio bracos=cintura
+eu_crianca: roupa=moletom camisa=#22c55e cor2=#fff calca=#334155 expr=feliz
+eu_jovem: roupa=militar camisa=#6b7c45 cor2=#ffffff calca=#5b6b3a sapato=#3f3a24 cabelo=careca expr=neutro
+eu_idoso: roupa=terno camisa=#3f6212 cor2=#facc15 calca=#365314 acessorio=medalha
+elenco_pai: pele=media cabelo=curto cor_cabelo=cinza roupa=macacao camisa=#64748b cor2=#1d4ed8 calca=#1d4ed8 expr=feliz
+elenco_sargento: pele=escura cabelo=careca roupa=militar camisa=#6b7c45 calca=#5b6b3a sapato=#3f3a24 chapeu=boina cor_chapeu=#14532d expr=bravo bracos=aponta
+elenco_soldado: pele=clara cabelo=curto cor_cabelo=loiro roupa=militar camisa=#6b7c45 calca=#5b6b3a sapato=#3f3a24 chapeu=capacete_militar expr=surpreso
+elenco_morador: pele=morena cabelo=longo cor_cabelo=preto camisa=#f472b6 calca=#334155 expr=triste
+stats_fim: 86 72 90 68
+morte: 92
+causa: Velhice, às 5h da manhã, acordado
+profissao: General de Exército (reformado)
+patrimonio: R$ 2,4 milhões
+familia: Casado, 2 filhas
+titulo_final: General
+resultado: ok
+---
+# INFÂNCIA
+Esse é o Diego. Ele vai comandar milhares de soldados. Mas agora, com 7 anos, ele não consegue sair da cama nem com três despertadores.
+@0 Nasci em Resende, no Rio de Janeiro. Sou um menino chamado Diego.
+@0 Meu pai é mecânico de caminhão. Minha mãe é professora.
+@7 Perdi a excursão da escola porque não acordei. O ônibus buzinou na porta. Dormi mesmo assim.
+@10 Da janela de casa, eu via os cadetes marchando. Decidi que ia ser um deles.
+& quartel 5 | eu_crianca x=34 bracos=vitoria diz="Vou ser general!" | pai x=70 | hud: IDADE 10 ; 🎖️ NENHUMA | card: RESENDE ; cidade de cadetes
+% A academia | Em Resende fica a AMAN, a Academia Militar das Agulhas Negras, onde são formados os oficiais combatentes do Exército Brasileiro.
+@12 Comprei um despertador de quartel, com sirene. Acordei o prédio inteiro. Eu continuei dormindo.
+# ADOLESCÊNCIA
+@15 Estudei todas as noites para a prova da escola preparatória de cadetes.
+@17 Passei! Fui para a escola preparatória.
+!! Primeira semana | Perdi a formação das 5h da manhã duas vezes. O sargento quase me mandou de volta para casa.
+& quartel 8 | sargento x=64 diz="Monteiro! São 5h!" | eu_jovem x=30 expr=surpreso | hud: IDADE 17 ; 🎖️ ALUNO ; ⏰ 2 ATRASOS
+? Como resolver o problema do sono? | Desistir do Exército | *Dormir às 21h todos os dias, sem celular | Pedir para um colega me acordar
+@17 Nunca mais me atrasei. Descobri que eu não era preguiçoso: só dormia tarde demais.
+@18 Entrei na Academia Militar. Quatro anos de estudo, treino e marcha.
+$ Status aos 20 anos | 78 94 84 64
+# OFICIAL
+@22 Me formei aspirante a oficial. Meu pai veio de macacão de mecânico e chorou na arquibancada.
+@24 Virei tenente.
+@27 Promovido a capitão. Comandei uma companhia com 120 soldados.
+@30 Casei com a Renata, uma médica do hospital militar.
+! Enchente | Uma enchente gigante cobriu cidades inteiras no Sul. Minha unidade foi chamada para os resgates.
+@32 Passei 3 dias sem dormir resgatando famílias de barco. O menino que não acordava virou o oficial que não dormia.
+& rua 3 | eu x=36 bracos=acena | morador x=70 diz="Obrigada!" | hud: IDADE 32 ; 🎖️ CAPITÃO ; 🚤 300 RESGATES | card: ENCHENTE ; missão de resgate
++ Medalha de mérito | Recebi uma medalha pelos resgates. Quem entregou foi o mesmo sargento que gritava comigo às 5h da manhã.
+# A SUBIDA
+@36 Promovido a major.
+@41 Tenente-coronel.
+@46 Coronel. Voltei para Resende como comandante na academia onde estudei.
+@47 No primeiro dia, um cadete se atrasou para a formação. Chamei ele na minha sala.
+- Coronel Diego: Você dorme a que horas?
+- Cadete: Umas duas da manhã, coronel…
+- Coronel Diego: Eu também dormia. Hoje, às 21h, celular desligado. É uma ordem.
+% As patentes | No Exército Brasileiro, os oficiais sobem de aspirante a tenente, capitão, major, tenente-coronel e coronel. Acima vêm os generais: de brigada, de divisão e de Exército.
+@52 Promovido a general de brigada.
+@56 General de divisão.
+@59 General de Exército, o posto mais alto em tempo de paz.
+& quartel 12 | soldado x=22 s=.85 | eu x=52 s=1.05 bracos=cintura | soldado x=82 s=.85 virar=1 | hud: IDADE 59 ; 🎖️ GENERAL ★★★★ | card: COMANDANTE ; milhares de soldados
++ Topo da carreira | O menino que dormia com três despertadores comandava agora milhares de militares.
+~ Os anos passam
+@66 Fui para a reserva. Voltei a ajudar meu pai na oficina.
+@92 Morri às 5h da manhã, acordado, olhando o nascer do sol pela janela.
+= O maior inimigo do Diego nunca foi um adversário: foi o próprio sono. Quando ele mudou um hábito pequeno (dormir cedo), a vida inteira mudou. Qual hábito pequeno mudaria a sua?

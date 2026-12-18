@@ -1,0 +1,74 @@
+numero: 06
+titulo: A pessoa mais famosa do mundo
+rotulo: FAMOSA
+nome: Lia Moraes
+nascimento: 2008
+cidade: Salvador, BA
+ponto_fraco: Morre de vergonha de cantar em público
+contador: ♥ Fãs
+contador_final: 8.589.934.592 fãs
+dificuldade: ★★★★★
+objetivo: Ser tão famosa que todas as pessoas do planeta saibam o meu nome.
+cor1: #db2777
+cor2: #4c1d95
+cena_capa: palco 3
+pose_capa: acena
+eu: pele=escura cabelo=crespo cor_cabelo=rosa roupa=rock camisa=#111827 cor2=#facc15 calca=#1f2937 sapato=#f472b6 acessorio=microfone bracos=acena expr=feliz
+eu_crianca: roupa=moletom camisa=#facc15 cor2=#fff calca=#7c3aed cor_cabelo=preto
+eu_jovem: roupa=moletom camisa=#ec4899 cor2=#fff calca=#1f2937 cor_cabelo=rosa
+eu_idoso: roupa=rock camisa=#4c1d95 cor2=#facc15 calca=#1f2937 cor_cabelo=branco
+elenco_mae: pele=escura cabelo=lateral cor_cabelo=preto camisa=#f59e0b calca=#334155 expr=feliz
+elenco_fa: pele=clara cabelo=franja cor_cabelo=azul roupa=moletom camisa=#22c55e cor2=#fff calca=#1f2937 expr=surpreso bracos=vitoria
+elenco_produtor: pele=media cabelo=careca roupa=terno camisa=#111827 cor2=#db2777 calca=#111827 olhos=escuros expr=serio
+stats_fim: 88 64 76 92
+morte: 90
+causa: Velhice, cantando no quintal
+profissao: Cantora
+patrimonio: R$ 2 bilhões
+familia: Casada, 1 filha
+titulo_final: A mais famosa do planeta
+resultado: ok
+---
+# INFÂNCIA
+Essa é a Lia. A voz dela vai ser ouvida por todas as pessoas da Terra. Mas, aos 10 anos, ela só canta trancada no banheiro, com o chuveiro ligado para ninguém ouvir.
+@0 Nasci em Salvador, na Bahia. Sou uma menina chamada Lia.
+@10 Minha mãe me ouviu cantando no banheiro e ficou parada atrás da porta, chorando. Ela foi minha primeira fã.
+& quarto 5 | eu_crianca x=36 expr=surpreso diz="Mãe?! Você ouviu?" | mae x=72 | hud: IDADE 10 ; ♥ 1 FÃ | card: E SE…? ; a sua fama dobrasse todo ano
+Agora imagina se o número de fãs da Lia dobrasse todo ano. Um vira dois. Dois viram quatro. Parece pouco. Não é.
+@11 Dois fãs: minha mãe e minha tia.
+@14 Dezesseis fãs. Postei um vídeo cantando de costas para a câmera. De costas, a vergonha é menor.
+# ADOLESCÊNCIA
+@16 Sessenta e quatro fãs. Uma menina da escola cantou minha música no recreio.
+@18 Duzentos e cinquenta e seis fãs. Me chamaram para cantar num aniversário.
+!! Vergonha | Subi no palquinho da festa, olhei para as 40 pessoas e a voz não saiu. Desci correndo.
+@20 Mil e vinte e quatro fãs. Gravei um disco inteiro no meu quarto. Sem mostrar o rosto.
+$ Status aos 20 anos | 70 88 72 80
+# A FAMA
+@23 Oito mil fãs. Um produtor me ligou.
+- Produtor: Sua voz é incrível. Mas fã quer ver rosto. Quer ver show.
+? Aceitar fazer o primeiro show de verdade? | Recusar e continuar escondida | *Aceitar, mesmo morrendo de medo | Mandar outra pessoa dublar no meu lugar
+@24 Dezesseis mil fãs. Primeiro show, num bar pequeno. Cantei de olhos fechados do começo ao fim.
+@27 Cento e trinta mil fãs. Uma música minha tocou na novela.
+@30 Um milhão de fãs. Primeiro estádio lotado.
+& palco 8 | eu x=50 s=1.05 | hud: IDADE 30 ; ♥ 1.048.576 FÃS | card: ESTÁDIO ; cantou de olhos fechados
+% Dobrar é muito | Se um número dobra 30 vezes, ele passa de 1 bilhão. Por isso coisas que dobram parecem lentas no começo e assustadoras depois.
+@33 Oito milhões de fãs. Turnê em 20 países.
+@36 Sessenta e sete milhões de fãs. Meu rosto estava em ônibus, outdoors e caixas de cereal.
+@37 Não conseguia mais ir à padaria. Uma multidão me seguia até no dentista.
+$ Status aos 37 anos | 40 66 74 94
+# O PLANETA INTEIRO
+@40 Um bilhão de fãs. Uma em cada oito pessoas do mundo.
+@42 Quatro bilhões de fãs.
+@43 Oito bilhões e meio de fãs. Mais do que pessoas vivas na Terra.
+% População mundial | Hoje vivem cerca de 8,2 bilhões de pessoas no planeta. Na vida da Lia, a fama dela passou desse número.
+& palco 14 | fa x=20 s=.8 | eu x=50 | fa x=80 s=.8 virar=1 | hud: IDADE 43 ; ♥ 8.589.934.592 FÃS | card: OBJETIVO ; todas as pessoas da Terra
++ A mais famosa do planeta | Não existia mais ninguém no mundo que não soubesse o meu nome. Literalmente.
+@43 Fui convidada para fazer um show transmitido para o planeta inteiro. Bilhões de pessoas assistindo ao vivo.
+!! A vergonha voltou | Subi no palco e congelei. Oito bilhões de pessoas olhando. Igual à festa dos 18 anos. A voz não saía.
+? O que fazer travada no palco? | Sair correndo | *Procurar uma pessoa só na plateia | Pedir para cortarem a transmissão
+@43 Procurei minha mãe na primeira fila. Cantei olhando só para ela. Igual na porta do banheiro, 33 anos antes.
++ O show do planeta | Foi a transmissão mais assistida da história. E a única pessoa para quem eu cantei foi a minha primeira fã.
+~ Os anos passam
+@50 Comprei uma casa com um banheiro enorme. Com uma acústica perfeita.
+@90 Morri cantando no quintal, para a minha neta. Uma fã só. Do jeito que começou.
+= A Lia chegou a 8 bilhões de fãs, mas o medo de palco nunca sumiu. Ela venceu o medo cantando para uma pessoa só. E você? Quando tudo parece grande demais, em quem você se concentra?

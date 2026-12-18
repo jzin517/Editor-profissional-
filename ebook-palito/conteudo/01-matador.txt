@@ -1,0 +1,91 @@
+numero: 01
+titulo: O maior matador de aluguel
+rotulo: MATADOR
+nome: Rui "Silêncio" Valente
+nascimento: 1994
+cidade: Porto Alegre, RS
+ponto_fraco: Desmaia quando vê sangue
+contador: 🎯 Contratos
+contador_final: 12 contratos · 0 vítimas
+dificuldade: ★★★★★
+objetivo: Virar o matador de aluguel mais temido do mundo.
+cor1: #b91c1c
+cor2: #111827
+cena_capa: cidade_noite 7
+pose_capa: cruza
+eu: pele=clara cabelo=lateral cor_cabelo=preto roupa=preto camisa=#111827 calca=#111827 olhos=escuros chapeu=fedora cor_chapeu=#1f2937 cor_chapeu2=#7f1d1d expr=serio bracos=cruza
+eu_crianca: roupa=moletom camisa=#60a5fa cor2=#fff calca=#334155 expr=feliz
+eu_jovem: roupa=moletom camisa=#475569 cor2=#fff calca=#1f2937 expr=neutro
+eu_idoso: roupa=terno camisa=#334155 cor2=#7f1d1d calca=#334155 acessorio=bengala
+elenco_mae: pele=clara cabelo=longo cor_cabelo=castanho camisa=#f472b6 calca=#334155 expr=surpreso
+elenco_chefe: pele=media cabelo=careca roupa=terno camisa=#4c1d95 cor2=#facc15 calca=#2e1065 chapeu=fedora cor_chapeu=#2e1065 cor_chapeu2=#facc15 expr=serio bracos=cintura
+elenco_padeiro: pele=morena cabelo=careca roupa=chef camisa=#ffffff cor2=#ef4444 calca=#94a3b8 chapeu=chef expr=surpreso
+elenco_delegada: pele=escura cabelo=rabo cor_cabelo=preto roupa=policia camisa=#1e40af calca=#1e3a8a chapeu=quepe cor_chapeu=#1e3a8a expr=serio
+elenco_diretora: pele=clara cabelo=espetado cor_cabelo=ruivo roupa=moletom camisa=#f59e0b cor2=#ffffff chapeu=bone cor_chapeu=#111827 expr=feliz
+stats_fim: 82 70 88 74
+morte: 81
+causa: Velhice, rindo de um filme de terror
+profissao: Maquiador de cinema e consultor da polícia
+patrimonio: R$ 3 milhões
+familia: Casado, 2 filhos
+titulo_final: O matador que nunca matou
+resultado: parcial
+---
+# INFÂNCIA
+Esse é o Rui. Daqui a 30 anos, ele vai ser o matador de aluguel mais temido do planeta. Agora ele tem 6 anos e está chorando numa fila de vacina.
+@0 Nasci em Porto Alegre. Sou um menino chamado Rui.
+@6 Fui tomar vacina. Vi uma gotinha de sangue no algodão. Desmaiei.
+& hospital 3 | eu_crianca x=38 expr=surpreso diz="Isso é… sangue?" | mae x=70 | hud: IDADE 6 ; 🎯 0 CONTRATOS | card: VACINA ; uma gotinha de sangue
+Detalhe importante: o Rui desmaia quando vê sangue. Qualquer quantidade. Guarda essa informação.
+@9 Assisti a todos os filmes de espião da locadora. Decorei as falas.
+@12 Fiz o papel de vilão na peça da escola. Pintei uma cicatriz falsa no rosto com a maquiagem da minha mãe. A professora achou que era de verdade.
+# ADOLESCÊNCIA
+@15 Descobri que eu era muito bom com maquiagem de efeitos especiais. Sangue falso não me faz desmaiar. Só o de verdade.
+@17 Ganhei um campeonato de xadrez sem falar uma palavra. Os colegas me deram o apelido de **Silêncio**.
+$ Status aos 18 anos | 70 88 82 66
+@20 Comecei a trabalhar como maquiador num estúdio que faz filmes de terror.
+& escritorio 2 | eu_jovem x=34 expr=feliz | diretora x=70 diz="Esse ferimento parece de verdade!" | hud: IDADE 20 ; 🎯 0 CONTRATOS | card: ESTÚDIO ; filmes de terror
+@23 O estúdio faliu. Fiquei desempregado, com o aluguel atrasado e a geladeira vazia.
+# O CONVITE
+@24 Num bar da cidade, um homem de terno roxo sentou na minha mesa. Ele já sabia o meu nome.
+& cidade_noite 3 | eu_jovem x=32 expr=surpreso | chefe x=68 diz="Tenho um trabalho pra você." | hud: IDADE 24 ; 🎯 0 CONTRATOS | card: DOM LAURO ; chefe da máfia da cidade
+- Dom Lauro: Um padeiro me deve dinheiro. Quero que ele desapareça. Pago 50 mil.
+O Rui precisava de 50 mil. O Rui também desmaia quando vê sangue. Faz a conta.
+? O que fazer com a proposta? | Recusar e chamar a polícia | Aceitar de verdade | *Aceitar… com um plano secreto
+@24 Fui até a padaria. O padeiro, seu Abel, estava fazendo pão de queijo e tirando selfie com a fornada.
+& rua 5 | eu x=30 expr=serio | padeiro x=70 diz="Vai levar quantos?" | hud: IDADE 24 ; 🎯 CONTRATO 1 | card: SEU ABEL ; adora tirar selfie
+@24 Contei tudo para ele. Ele quase desmaiou. Eu também.
+@24 Então fiz o que sei fazer de melhor: uma maquiagem perfeita de "fim trágico", com sangue falso e tudo. Tirei uma foto. Seu Abel mudou de estado com um nome novo.
++ Contrato concluído | Dom Lauro olhou a foto, sorriu e me pagou. Ninguém nunca mais viu o seu Abel por aqui.
+> No simulador, cada contrato aumenta a reputação. O Rui descobriu um jeito de subir a reputação sem fazer mal a ninguém. Arriscado? Muito.
+# A LENDA
+@25 Três contratos novos. Três maquiagens. Três pessoas recomeçando a vida em outras cidades.
+@27 Na máfia, começou a correr uma história: "O Silêncio nunca erra. E nunca deixa rastro."
+@29 Doze contratos. Zero vítimas. A fama chegou a outros países.
+& telhado 4 | eu x=50 s=1.15 bracos=cruza | hud: IDADE 29 ; 🎯 12 CONTRATOS ; ☠️ 0 VÍTIMAS | card: LISTA DA INTERPOL ; "O Silêncio"
+!! Lista dos mais procurados | Meu apelido entrou na lista dos mais procurados do mundo. Por crimes que eu nunca cometi.
+@30 Não podia mais ver minha mãe. Ligava de orelhões diferentes toda semana.
+$ Status aos 30 anos | 28 74 90 70
+# A SELFIE
+@33 O seu Abel abriu uma padaria nova, em outro estado. E fez o que sempre fez: tirou uma selfie com a fornada e postou.
+@33 Alguém da máfia viu. O "padeiro desaparecido" estava vivo, sorrindo, com pão de queijo na mão.
+- Dom Lauro: Silêncio… você vai ter que me explicar uma coisa.
+? O plano foi descoberto. E agora? | Fugir do país | Enfrentar a máfia sozinho | *Procurar a polícia e contar tudo
+@33 Entrei numa delegacia de cabeça baixa e pedi para falar com a delegada.
+& delegacia 2 | eu x=34 expr=triste | delegada x=70 diz="Você é o Silêncio?!" | hud: IDADE 33 ; 🎯 12 CONTRATOS ; ☠️ 0 VÍTIMAS
+% Proteção a testemunhas | No Brasil existe um programa de proteção para testemunhas que ajudam a Justiça e correm risco por isso. Ele está previsto em lei desde 1999.
+@34 Virei testemunha. Contei cada contrato, cada nome e cada endereço.
+# O JULGAMENTO
+@35 No dia do julgamento, Dom Lauro jurou que o Silêncio tinha eliminado 12 pessoas.
+@35 Então o juiz chamou as 12 pessoas. Todas entraram, uma por uma. Vivas. O seu Abel trouxe pão de queijo.
+& tribunal 2 | padeiro x=22 s=.8 expr=feliz bracos=acena | eu x=50 s=.9 expr=feliz | chefe x=80 s=.9 expr=bravo | hud: IDADE 35 ; ☠️ 0 VÍTIMAS
++ Máfia condenada | Dom Lauro e mais 30 pessoas da organização foram condenados.
+@35 Eu também fui condenado, por fraude e por enganar a Justiça. A pena foi reduzida porque colaborei.
+@38 Saí da prisão. Minha mãe me esperava com um bolo.
+# A SEGUNDA VIDA
+@40 Voltei a fazer maquiagem para o cinema. Um filme de terror com meus efeitos virou sucesso mundial.
+@45 A polícia me contratou para ensinar agentes a reconhecer disfarces.
+@50 Casei com a Lena, uma figurinista do estúdio.
+~ Os anos passam
+@81 Morri rindo de um filme de terror. Desmaiei uma única vez na vida adulta: quando o meu filho nasceu.
+= O Rui virou o matador mais temido do mundo sem nunca ter feito mal a ninguém. Mas a mentira cobrou caro: anos longe da mãe, a vida em perigo e uma condenação. Se você estivesse no lugar dele, teria aceitado o primeiro contrato?

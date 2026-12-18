@@ -1,0 +1,67 @@
+numero: 09
+titulo: O policial mais famoso do Brasil
+rotulo: POLICIAL
+nome: Josué "Faro" Lima
+nascimento: 1985
+cidade: Recife, PE
+ponto_fraco: Se perde em qualquer lugar
+contador: 🚔 Casos resolvidos
+contador_final: 1.204 casos
+dificuldade: ★★★★☆
+objetivo: Entrar para a polícia e resolver o maior caso do país.
+cor1: #1e40af
+cor2: #0f172a
+cena_capa: delegacia 6
+pose_capa: cintura
+eu: pele=escura cabelo=curto cor_cabelo=preto roupa=policia camisa=#1e40af calca=#1e3a8a chapeu=quepe cor_chapeu=#1e3a8a bracos=cintura expr=serio
+eu_crianca: roupa=moletom camisa=#f97316 cor2=#fff calca=#1e3a8a expr=feliz
+eu_jovem: roupa=moletom camisa=#475569 cor2=#fff calca=#1f2937 expr=neutro
+eu_idoso: roupa=terno camisa=#1e3a8a cor2=#facc15 calca=#1e3a8a acessorio=medalha
+elenco_mae: pele=escura cabelo=lateral cor_cabelo=preto camisa=#22c55e calca=#334155 expr=bravo
+elenco_parceira: pele=clara cabelo=rabo cor_cabelo=loiro roupa=policia camisa=#1e40af calca=#1e3a8a expr=feliz
+elenco_ladrao: pele=media cabelo=careca roupa=preto camisa=#111827 calca=#111827 olhos=escuros chapeu=bone cor_chapeu=#111827 expr=surpreso
+elenco_chefe: pele=clara cabelo=curto cor_cabelo=cinza roupa=terno camisa=#334155 cor2=#1e40af calca=#334155 expr=serio bracos=cruza
+stats_fim: 88 68 84 66
+morte: 85
+causa: Velhice, em casa (sem se perder no caminho)
+profissao: Delegado aposentado
+patrimonio: R$ 1,6 milhão
+familia: Casado com a Carla, 2 filhos
+titulo_final: O Faro
+resultado: ok
+---
+# INFÂNCIA
+Esse é o Josué. Daqui a 30 anos, ele vai achar o esconderijo que a polícia procurou por uma década. Hoje, aos 9 anos, ele se perdeu dentro de um supermercado.
+@0 Nasci em Recife, Pernambuco. Sou um menino chamado Josué.
+@9 Me perdi no supermercado. Me perdi no shopping. Me perdi na casa nova do meu tio, que tinha só 4 cômodos.
+& rua 11 | eu_crianca x=40 expr=surpreso diz="Onde eu tô?" | mae x=76 expr=bravo | hud: IDADE 9 ; 🧭 PERDIDO PELA 34ª VEZ | card: RECIFE ; ruas que parecem iguais
+@11 Mas eu tinha uma coisa rara: percebia detalhes que ninguém percebia. Cheiro de tinta fresca, um sapato sujo de barro, uma conta que não fechava. Meu avô me chamava de **Faro**.
+# JUVENTUDE
+@19 Passei no concurso da Polícia Militar.
+% As polícias | No Brasil, a Polícia Militar faz o patrulhamento nas ruas, e a Polícia Civil investiga os crimes. São carreiras diferentes, com concursos diferentes.
+@20 Primeira semana patrulhando. Me perdi três vezes com a viatura. A minha parceira, a Carla, ficou responsável pelo mapa.
+@23 Mesmo perdido, resolvia casos. Achei um carro roubado porque reparei que a placa tinha sido pintada com tinta de parede.
+$ Status aos 24 anos | 80 86 84 66
+@26 Estudei Direito à noite e passei no concurso de delegado da Polícia Civil.
+& delegacia 4 | eu x=38 | parceira x=72 diz="Delegado Faro!" | hud: IDADE 26 ; 🚔 214 CASOS | card: PROMOÇÃO ; agora investiga
+# O FANTASMA DOS MUSEUS
+@30 O maior caso do país chegou à minha mesa: o "Fantasma dos Museus", um ladrão que tinha levado 40 obras de arte em 10 anos sem ser pego.
+@30 Ninguém sabia onde ficava o esconderijo dele.
+? Por onde começar a investigação? | Esperar o próximo roubo | *Estudar todos os 40 roubos, um por um | Pedir ajuda a um vidente
+@31 Passei um ano inteiro estudando os 40 casos. Nada.
+!! Perdido de novo | Indo para uma reunião, peguei a rua errada. E depois outra. Fui parar num bairro de galpões abandonados do outro lado da cidade.
+@32 Parei para pedir informação. Senti um cheiro conhecido: o cheiro de verniz de quadro antigo. O mesmo que eu tinha sentido em todos os 40 museus.
+& cidade_noite 15 | eu x=34 expr=surpreso diz="Esse cheiro…" | hud: IDADE 32 ; 🚔 701 CASOS ; 🧭 TOTALMENTE PERDIDO | card: GALPÃO 17 ; cheiro de verniz
+@32 Chamei reforço (a Carla, que achou o lugar pelo GPS do meu celular). Entramos no galpão 17.
++ Caso do século | Lá dentro estavam as 40 obras de arte. E o Fantasma, de pijama, assistindo novela.
+& delegacia 13 | ladrao x=70 expr=surpreso | eu x=32 bracos=aponta | hud: IDADE 32 ; 🚔 702 CASOS ; 🖼️ 40 OBRAS DE VOLTA | card: O FANTASMA ; preso de pijama
+- Fantasma: Como vocês me acharam? Ninguém vem para este lado da cidade!
+- Delegado Faro: Eu também não queria vir. Me perdi.
+# O RESTO DA VIDA
+@33 As 40 obras voltaram para os museus. Virei notícia no país inteiro.
+@34 Casei com a Carla. Na lua de mel, ela dirigiu o tempo todo.
+@40 Virei chefe da divisão de investigações. Passei a ensinar os novatos a "se perder com atenção": andar por lugares novos, observando tudo.
+~ Os anos passam
+@62 Me aposentei com 1.204 casos resolvidos.
+@85 Morri em casa. A Carla diz que foi a única vez na vida que eu cheguei a algum lugar sem me perder.
+= O Faro passou a vida se perdendo, e foi justamente se perdendo que ele resolveu o maior caso do país. Às vezes o caminho errado leva exatamente aonde ninguém mais tinha olhado.
