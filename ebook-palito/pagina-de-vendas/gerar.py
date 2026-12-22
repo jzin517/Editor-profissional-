@@ -18,7 +18,7 @@ import bonecos  # noqa: E402
 import build  # noqa: E402
 import cenas  # noqa: E402
 
-CHECKOUT = sys.argv[1] if len(sys.argv) > 1 else "https://pay.hotmart.com/SEU-LINK-AQUI"
+CHECKOUT = sys.argv[1] if len(sys.argv) > 1 else "https://pay.hotmart.com/Q108444276V"
 PDF = os.path.join(BOOK, "dist", "Tentando-Ter-Vidas-Impossiveis.pdf")
 NOSIZE = ' width="100" height="150"'
 
