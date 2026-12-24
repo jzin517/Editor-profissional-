@@ -33,11 +33,12 @@ def marker(mid):
 def parte(n, titulo, sub, tipo, cor):
     PARTES.append((n, titulo, sub))
     return f"""
-<section class="full opener">{marker('P' + n)}
- <svg class="marks" viewBox="0 0 400 600" preserveAspectRatio="none">{arte.asfalto_svg()}</svg>
+<section class="full opener" style="background-image:url('IMG/parte{int(n)}.jpg')">{marker('P' + n)}
+ <div class="speed"></div>
  <div class="stripe"></div>
  <div class="pn">PARTE<b>{n}</b></div>
- <div class="om">{arte.moto(tipo, cor, 470, grau=14)}</div>
+ <div class="om">{arte.moto(tipo, cor, 500, grau=14)}</div>
+ <div class="bign">{n}</div>
  <h1>{titulo}</h1>
  <p class="os">{sub}</p>
  <div class="foot"><span>GRANA NO GRAU</span><span>GUIA NÃO OFICIAL</span></div>
@@ -46,8 +47,7 @@ def parte(n, titulo, sub, tipo, cor):
 
 def capa():
     return f"""
-<section class="full cover">
- <svg class="marks" viewBox="0 0 400 600" preserveAspectRatio="none">{arte.asfalto_svg()}</svg>
+<section class="full cover" style="background-image:url('IMG/capa.jpg')">
  <div class="glow"></div>
  <div class="tag">GUIA NÃO OFICIAL · PROJETO GRAU 2</div>
  <div class="t1">GRANA</div>
@@ -70,6 +70,7 @@ def expand(s, pages):
     s = re.sub(r"\{\{moto:(\w+):(#[0-9a-fA-F]+):(\d+)(?::(\d+))?\}\}", lambda m: arte.moto(m[1], m[2], int(m[3]), grau=int(m[4] or 0)), s)
     s = re.sub(r"\{\{ic:(\w+):(\d+)\}\}", lambda m: arte.ic(m[1], int(m[2])), s)
     s = s.replace("{{mapa}}", arte.mapa(520))
+    s = re.sub(r"\{\{hero:(\d+):(\w+):(#[0-9a-fA-F]+):([^}]+)\}\}", lambda m: f'<div class="hero-img" style="background-image:url(\'IMG/parte{m[1]}.jpg\')">{arte.moto(m[2], m[3], 300, grau=10)}<span class="cap">{m[4]}</span></div>', s)
     s = re.sub(r"\{\{mark:([\w-]+)\}\}", lambda m: marker(m[1]), s)
     return s
 
@@ -80,7 +81,8 @@ def assemble(pages):
     chunks = [open(os.path.join(CONT, f), encoding="utf-8").read() for f in sorted(os.listdir(CONT)) if f.endswith(".html")]
     expanded = [expand(c, pages) for c in chunks]
     body += [e.replace("{{toc}}", toc(pages)) for e in expanded]
-    css = open(os.path.join(HERE, "style.css"), encoding="utf-8").read().replace("FONTS/", "file://" + os.path.join(HERE, "fonts") + "/")
+    body = [b.replace("IMG/", "file://" + os.path.join(HERE, "img") + "/") for b in body]
+    css = open(os.path.join(HERE, "style.css"), encoding="utf-8").read().replace("FONTS/", "file://" + os.path.join(HERE, "fonts") + "/").replace("IMG/", "file://" + os.path.join(HERE, "img") + "/")
     return f'<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>Grana no Grau</title><style>{css}</style></head><body>{"".join(body)}</body></html>'
 
 
@@ -105,6 +107,9 @@ def pages_of():
 
 def main():
     os.makedirs(DIST, exist_ok=True)
+    if not os.path.exists(os.path.join(HERE, "img", "capa.jpg")):
+        import texturas
+        texturas.main()
     render(assemble({}))
     p, _ = pages_of()
     render(assemble(p))
