@@ -157,3 +157,36 @@ def asfalto_svg():
     rnd = random.Random(3)
     marks = "".join(f'<path d="M{rnd.randint(-50, 400)} {rnd.randint(0, 600)} q{rnd.randint(40, 120)} {rnd.randint(-40, 40)} {rnd.randint(120, 260)} {rnd.randint(-60, 60)}" stroke="#000" stroke-opacity=".35" stroke-width="{rnd.choice([6, 9, 12])}" fill="none" stroke-linecap="round"/>' for _ in range(10))
     return marks
+
+
+def cidade(seed=1, cor='#ff7a00'):
+    """Silhueta vetorial de prédios com janelas acesas (leve, sem imagem)."""
+    import random
+    r = random.Random(seed)
+    out = ['<svg class="city" viewBox="0 0 400 160" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">']
+    for camada, (base, alt, tom, jan) in enumerate([(160, (40, 95), '#191c24', .10), (160, (25, 70), '#14171e', .22)]):
+        x = -5
+        while x < 400:
+            w = r.randint(18, 42); h = r.randint(*alt)
+            out.append(f'<rect x="{x}" y="{base-h}" width="{w}" height="{h}" fill="{tom}"/>')
+            for yy in range(base - h + 6, base - 4, 7):
+                for xx in range(x + 4, x + w - 4, 6):
+                    if r.random() < jan:
+                        c = cor if r.random() < .35 else '#ffd27a'
+                        out.append(f'<rect x="{xx}" y="{yy}" width="2.6" height="3.2" fill="{c}" opacity="{r.uniform(.35,.9):.2f}"/>')
+            x += w + r.randint(0, 3)
+    out.append('</svg>')
+    return ''.join(out)
+
+
+def velocidade(seed=1, cor='#ff7a00'):
+    """Linhas de velocidade vetoriais."""
+    import random
+    r = random.Random(seed)
+    out = ['<svg class="spd" viewBox="0 0 400 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">']
+    for _ in range(16):
+        y = r.uniform(5, 115); x = r.uniform(-60, 260); w = r.uniform(60, 200)
+        c = cor if r.random() < .6 else '#ffffff'
+        out.append(f'<rect x="{x:.0f}" y="{y:.1f}" width="{w:.0f}" height="{r.uniform(.6,2.2):.1f}" rx="1" fill="{c}" opacity="{r.uniform(.15,.55):.2f}"/>')
+    out.append('</svg>')
+    return ''.join(out)

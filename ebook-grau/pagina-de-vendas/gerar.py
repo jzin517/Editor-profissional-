@@ -54,7 +54,8 @@ def main():
         ("LEGENDA", "O mapa explicado"),
         ("TITANIC 2025", "Todas as motos e preços"),
         ("Tomar moto: o corre completo", "Passo a passo do corre"),
-        ("O modo online vai chegar", "Teorias do futuro"), ("LINHA DO TEMPO DAS ATUALIZAÇÕES", "Linha do tempo"),
+        ("Como funcionam as missões", "Missões em ordem"),
+        ("O modo online vai chegar", "Teorias do futuro"),
     ]]
     previas_h = "".join(f'<figure><img src="{page_img(n)}" alt="{l}" loading="lazy"><figcaption>{l}</figcaption></figure>' for n, l in previas)
 
@@ -62,7 +63,7 @@ def main():
         ("01", "Primeiros passos", "Seus primeiros 30 minutos e cada app do celular explicado."),
         ("02", "O mapa explicado", "O que cada símbolo quer dizer e onde fica cada lugar importante."),
         ("03", "Missões em ordem", "Quanto cada uma paga e quais te dão moto de graça."),
-        ("04", "As motos", "Todas as motos, preços e o ranking das mais rápidas."),
+        ("04", "As motos", "Todas as motos, preços conferidos e quais saem de graça por missão."),
         ("05", "Oficina e ajustes", "Dinamômetro, Molejo e o ajuste do Gás e Freio que muda o grau."),
         ("06", "Manobras e grau", "Como segurar o grau, zerinho, cruzar a perna e desafios pra treinar."),
         ("07", "Grana no grau", "O ranking das formas mais fáceis de fazer dinheiro, com passo a passo."),
@@ -70,8 +71,7 @@ def main():
         ("09", "Parceiro e estilo", "Garupa, roupas, modo foto e drone."),
         ("10", "Segredos", "As 5 chaves escondidas, a loja do MotocaLoko e curiosidades."),
         ("11", "Extras", "Golpes pra evitar, tabela rápida e checklist 100% do Grau."),
-        ("12", "Arquivo do grau", "Linha do tempo das atualizações, glossário, calculadora da lavagem, quiz e fichas."),
-        ("13", "Teorias do futuro", "Modo online, novas profissões, suborno e mais. Tudo marcado como palpite."),
+        ("12", "Teorias do futuro", "Modo online, novas profissões, suborno e mais. Tudo marcado como palpite."),
     ]
     partes_h = "".join(f'<div class="pt"><span class="n">{n}</span><div><h3>{t}</h3><p>{d}</p></div></div>' for n, t, d in partes)
 
@@ -82,7 +82,7 @@ def main():
 
     icones = "".join(f'<span title="{n}">{arte.ic(n, 38)}</span>' for n in ["casa", "posto", "oficina", "desmanche", "mercado", "autoescola", "policia", "caixa", "entrega", "eletricista", "missao", "grau"])
     motos_h = "".join(f'<div class="mcard">{arte.moto(t, c, 230)}<b>{n}</b><span>{p}</span></div>' for t, c, n, p in [
-        ("pop", "#dc2626", "PP110", "grátis"), ("trail", "#64748b", "IX450", "missão"), ("naked", "#374151", "NT-07", "R$ 14.000"),
+        ("pop", "#dc2626", "PP110", "R$ 3.500"), ("trail", "#64748b", "IX450", "missão"), ("naked", "#374151", "NT-07", "R$ 14.000"),
         ("esportiva", "#dc2626", "TG660", "R$ 15.000"), ("bigtrail", "#b91c1c", "BM1250", "R$ 25.000"), ("esportiva", "#ff7a00", "MS-V4", "R$ 30.000")])
 
     faq = [
@@ -171,7 +171,7 @@ footer{{border-top:1px solid var(--line);padding:30px 0 90px;font-size:13px;colo
   <h1>Grana<span>no grau</span></h1>
   <p class="lead">Para de rodar perdido. <b>Dinheiro, mapa, missões, motos, polícia, segredos e teorias</b>: tudo o que eu queria que alguém tivesse me falado quando eu comecei a jogar.</p>
   {cta("Quero meu guia")}
-  <div class="safe"><span>📱 PDF pra ler no celular</span><span>📄 73 páginas</span><span>🔒 Pagamento seguro Hotmart</span></div>
+  <div class="safe"><span>📱 PDF pra ler no celular</span><span>📄 60 páginas</span><span>🔒 Pagamento seguro Hotmart</span></div>
  </div>
  <div class="cover"><img src="{capa}" alt="Capa do e-book Grana no Grau"><div class="sticker">Ranking<b>da grana</b></div></div>
 </div></header>
@@ -205,7 +205,7 @@ footer{{border-top:1px solid var(--line);padding:30px 0 90px;font-size:13px;colo
 <section style="padding-top:10px"><div class="wrap center">
  <div class="k">◆ Garagem</div>
  <h2>Todas as motos, <em>preço e ranking</em></h2>
- <p class="lead">Quais você pega de graça por missão, quanto custam as da loja e quais são as mais rápidas.</p>
+ <p class="lead">Quais você pega de graça por missão, quanto custam as da loja e como testar qual é a mais rápida.</p>
  <div class="motos">{motos_h}</div>
 </div></section>
 
@@ -215,7 +215,7 @@ footer{{border-top:1px solid var(--line);padding:30px 0 90px;font-size:13px;colo
 </div></section>
 
 <section style="padding-top:10px"><div class="wrap">
- <div class="center"><div class="k">◆ 13 partes</div><h2>Tudo que <em>tem aqui dentro</em></h2></div>
+ <div class="center"><div class="k">◆ 12 partes</div><h2>Tudo que <em>tem aqui dentro</em></h2></div>
  <div class="parts">{partes_h}</div>
  <div class="center" style="margin-top:36px">{cta("Quero o guia completo")}</div>
 </div></section>
@@ -231,7 +231,7 @@ footer{{border-top:1px solid var(--line);padding:30px 0 90px;font-size:13px;colo
   <div class="k" style="color:var(--y)">◆ Acesso completo</div>
   <h2 style="font-size:46px;margin-bottom:6px">Grana no Grau</h2>
   <ul>
-   <li>E-book completo em PDF com 73 páginas</li>
+   <li>E-book completo em PDF com 60 páginas</li>
    <li>Ranking das 6 formas de fazer grana, com passo a passo</li>
    <li>Mapa e símbolos explicados</li>
    <li>Missões em ordem e todas as motos com preço</li>

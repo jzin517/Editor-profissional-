@@ -14,12 +14,12 @@
 :root { --bg: #111318; --p: #1a1d24; --p2: #22262f; --line: #2e333e; --t: #d9dde6; --dim: #9aa1b0;
   --or: #ff7a00; --y: #ffc400; --tl: #18c5b0; --pu: #9b3cff; --r: #ff3b3b; --g: #22c55e; }
 
-@page { size: 148mm 210mm; margin: 14mm 11mm 15mm; background: #111318 url("IMG/pagina.jpg") center / cover no-repeat;
+@page { size: 148mm 210mm; margin: 14mm 11mm 15mm; background: #111318;
   @top-left { content: "GRANA NO GRAU"; font: 600 9pt "Teko"; color: #5b6372; letter-spacing: .12em; vertical-align: bottom; padding-bottom: 2.5mm; }
   @top-right { content: "GUIA NÃO OFICIAL"; font: 600 9pt "Teko"; color: #5b6372; letter-spacing: .12em; vertical-align: bottom; padding-bottom: 2.5mm; }
   @bottom-center { content: counter(page); font: 700 11pt "Teko"; color: #111318; background: #ff7a00; width: 10mm; height: 5mm; vertical-align: top; margin-top: 3mm; text-align: center; transform: skewX(-12deg); }
 }
-@page full { margin: 0; background: #111318; @top-left { content: none; } @top-right { content: none; } @bottom-center { content: none; } }
+@page full { margin: 0; @top-left { content: none; } @top-right { content: none; } @bottom-center { content: none; } }
 
 * { box-sizing: border-box; }
 html { background: var(--bg); }
@@ -154,64 +154,14 @@ ol.steps li::before { content: counter(s); position: absolute; left: 0; top: -1p
 .cover:after { content: ""; position: absolute; left: -10mm; right: -10mm; top: 150mm; height: 11mm; background: repeating-linear-gradient(-45deg, #ffc400 0 6mm, #111318 6mm 12mm); transform: rotate(-3deg); opacity: .85; z-index: 0; }
 .cover .cm { z-index: 2; } .cover .badges { z-index: 3; }
 
-/* ===== v2: fundos raster e acabamento ===== */
-.full { background-size: cover; background-position: center; }
-.cover .glow, .cover .marks { display: none; }
-.cover .t1 { text-shadow: 0 2mm 0 #000, 0 0 12mm rgba(255,122,0,.35); }
-.cover .t2 { text-shadow: 0 1.6mm 0 #000, 0 0 10mm rgba(255,122,0,.55); }
-.cover .sub { text-shadow: 0 .6mm 2mm #000; }
-.cover:before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,11,14,.75) 0%, rgba(10,11,14,0) 38%, rgba(10,11,14,0) 70%, rgba(10,11,14,.85) 100%); }
-.cover > * { z-index: 2; }
-.opener:before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,11,14,.35) 0%, rgba(10,11,14,0) 40%, rgba(10,11,14,.55) 62%, rgba(10,11,14,.92) 100%); }
-.opener > * { z-index: 2; }
-.opener .bign { position: absolute; right: -6mm; bottom: 26mm; font: 700 190pt/0.8 "Teko"; color: transparent; -webkit-text-stroke: 1.2px rgba(255,255,255,.16); z-index: 1; }
-.opener .om { filter: drop-shadow(0 6mm 5mm rgba(0,0,0,.7)); }
-.opener .speed { position: absolute; left: 0; right: 0; top: 70mm; height: 40mm; background: repeating-linear-gradient(180deg, transparent 0 2.6mm, rgba(255,255,255,.07) 2.6mm 3mm); -webkit-mask: linear-gradient(90deg, #000, transparent 75%); z-index: 1; }
-.opener h1 { text-shadow: 0 1.2mm 0 #000; }
-
-h2 { text-shadow: 0 .5mm 0 rgba(0,0,0,.6); }
-.box, .rk, .item, .mc, .app, .lg, .ms, .teo, td { box-shadow: 0 1.2mm 3mm rgba(0,0,0,.35); }
-.box, .item, .mc, .app, .lg, .ms { background-color: rgba(26,29,36,.94); }
-
-/* resumo da parte */
-.resumo { margin: 10pt 0 4pt; border: 1.5px solid var(--or); border-radius: 6px; padding: 8pt 10pt; background: linear-gradient(135deg, rgba(255,122,0,.16), rgba(255,122,0,.02)); break-inside: avoid; }
-.resumo .tg { display: inline-block; font: 800 8pt "Barlow"; letter-spacing: .16em; color: #111318; background: var(--or); padding: 1pt 7pt; transform: skewX(-12deg); margin-bottom: 4pt; }
-.resumo ul { margin: 0; } .resumo li { font-size: 8.4pt; }
-
-/* linha do tempo */
-.tl { position: relative; margin: 8pt 0 6pt 6pt; padding-left: 14pt; border-left: 2px solid var(--line); }
-.tl .ev { position: relative; margin-bottom: 7pt; break-inside: avoid; }
-.tl .ev:before { content: ""; position: absolute; left: -19.5pt; top: 2pt; width: 9pt; height: 9pt; background: var(--or); transform: rotate(45deg); box-shadow: 0 0 0 2.5px #111318; }
-.tl .v { font: 700 14pt/1 "Teko"; color: var(--y); }
-.tl .ev p { margin: 1pt 0 0; font-size: 8.3pt; line-height: 1.4; }
-
-/* glossário */
-.glos { columns: 2; column-gap: 10pt; }
-.glos .g { break-inside: avoid; margin-bottom: 5pt; font-size: 8.2pt; line-height: 1.38; }
-.glos .g b { display: block; font: 700 12.5pt/1 "Teko"; color: var(--y); text-transform: uppercase; }
-
-/* quiz */
-.quiz { counter-reset: q; }
-.q { counter-increment: q; background: rgba(26,29,36,.94); border: 1px solid var(--line); border-radius: 6px; padding: 6pt 9pt; margin-bottom: 6pt; break-inside: avoid; }
-.q > b:before { content: counter(q) ". "; color: var(--or); }
-.q > b { font-size: 9pt; }
-.q .op { display: grid; grid-template-columns: 1fr 1fr; gap: 2pt 8pt; margin-top: 3pt; font-size: 8.2pt; color: var(--dim); }
-.gab { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4pt; margin: 6pt 0; }
-.gab span { background: rgba(26,29,36,.94); border: 1px solid var(--line); border-radius: 4px; padding: 3pt; text-align: center; font: 700 12pt "Teko"; }
-.gab span b { color: var(--or); margin-right: 3pt; }
-
-/* fichas para preencher */
-.ficha { border: 1.5px dashed #3a404c; border-radius: 6px; padding: 8pt 10pt; margin-bottom: 8pt; break-inside: avoid; background: rgba(17,19,24,.6); }
-.ficha .ln { border-bottom: 1px solid #3a404c; height: 15pt; }
-.ficha table td { background: transparent; height: 16pt; box-shadow: none; }
-
-/* calculadora */
-.calc td:nth-child(2), .calc td:nth-child(3) { font: 700 12pt "Teko"; }
-.calc td:nth-child(3) { color: var(--g); }
-.calc td:nth-child(2) { color: #f59e0b; }
-
-/* ilustração de destaque */
-.hero-img { margin: 6pt -11mm 8pt; height: 52mm; background-size: cover; background-position: center; position: relative; break-inside: avoid; display: flex; align-items: center; justify-content: center; overflow: hidden; }
-.hero-img:after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,11,14,.55), transparent 30%, transparent 70%, rgba(10,11,14,.55)); }
-.hero-img svg { position: relative; z-index: 2; filter: drop-shadow(0 4mm 4mm rgba(0,0,0,.7)); }
-.hero-img .cap { position: absolute; left: 11mm; bottom: 4mm; z-index: 3; font: 700 15pt/1 "Teko"; color: #fff; text-transform: uppercase; text-shadow: 0 .6mm 0 #000; }
+/* ---- v1.1: visual extra só com vetor (leve) ---- */
+.opener .glowp { position: absolute; inset: 0; }
+.full .city { position: absolute; left: 0; width: 100%; height: 62mm; top: 56mm; }
+.cover .city { top: 50mm; height: 58mm; opacity: .95; }
+.full .spd { position: absolute; left: 0; width: 100%; top: 98mm; height: 40mm; }
+.cover .spd { top: 112mm; }
+.opener .bign { position: absolute; right: 6mm; top: 136mm; font: 700 150pt/0.8 "Teko"; color: transparent; -webkit-text-stroke: .5mm rgba(255,255,255,.10); }
+.opener .om, .cover .cm { z-index: 2; }
+.opener h1, .opener .os, .opener .pn { z-index: 3; text-shadow: 0 1mm 0 #000; }
+.box, .mc, .rk, table { border-bottom: .6mm solid rgba(0,0,0,.5); }
+h2 .k { background: linear-gradient(90deg, var(--or), var(--y)); -webkit-background-clip: text; color: transparent; }
