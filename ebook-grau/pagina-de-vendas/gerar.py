@@ -18,7 +18,7 @@ sys.path.insert(0, BOOK)
 import arte  # noqa: E402
 
 CHECKOUT = sys.argv[1] if len(sys.argv) > 1 else "https://pay.hotmart.com/SEU-LINK-AQUI"
-PRECO = sys.argv[2] if len(sys.argv) > 2 else "14,99"
+PRECO = sys.argv[2] if len(sys.argv) > 2 else "11,99"
 PDF = os.path.join(BOOK, "dist", "Grana-no-Grau.pdf")
 
 
