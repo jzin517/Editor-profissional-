@@ -62,14 +62,14 @@ def main():
     partes = [
         ("01", "Primeiros passos", "Seus primeiros 30 minutos e cada app do celular explicado."),
         ("02", "O mapa explicado", "O que cada símbolo quer dizer e onde fica cada lugar importante."),
-        ("03", "Missões em ordem", "Quanto cada uma paga e quais te dão moto de graça."),
-        ("04", "As motos", "Todas as motos, preços conferidos e quais saem de graça por missão."),
+        ("03", "Missões em ordem", "Quanto cada uma paga, o que dá de graça e o que só libera pra comprar."),
+        ("04", "As motos", "Todas as motos com preço conferido na garagem."),
         ("05", "Oficina e ajustes", "Dinamômetro, Molejo e o ajuste do Gás e Freio que muda o grau."),
         ("06", "Manobras e grau", "Como segurar o grau, zerinho, cruzar a perna e desafios pra treinar."),
         ("07", "Grana no grau", "O ranking das formas mais fáceis de fazer dinheiro, com passo a passo."),
         ("08", "Polícia e multas", "Estrelas, ROCAM, blitz, radar e como fugir de verdade."),
         ("09", "Parceiro e estilo", "Garupa, roupas, modo foto e drone."),
-        ("10", "Segredos", "As 5 chaves escondidas, a loja do MotocaLoko e curiosidades."),
+        ("10", "Segredos", "A loja secreta do MotocaLoko, easter eggs e curiosidades."),
         ("11", "Extras", "Golpes pra evitar, tabela rápida e checklist 100% do Grau."),
         ("12", "Teorias do futuro", "Modo online, novas profissões, suborno e mais. Tudo marcado como palpite."),
     ]
@@ -82,7 +82,7 @@ def main():
 
     icones = "".join(f'<span title="{n}">{arte.ic(n, 38)}</span>' for n in ["casa", "posto", "oficina", "desmanche", "mercado", "autoescola", "policia", "caixa", "entrega", "eletricista", "missao", "grau"])
     motos_h = "".join(f'<div class="mcard">{arte.moto(t, c, 230)}<b>{n}</b><span>{p}</span></div>' for t, c, n, p in [
-        ("pop", "#dc2626", "PP110", "R$ 3.500"), ("trail", "#64748b", "IX450", "missão"), ("naked", "#374151", "NT-07", "R$ 14.000"),
+        ("pop", "#dc2626", "PP110", "R$ 3.500"), ("trail", "#64748b", "IX450", "grátis"), ("naked", "#374151", "NT-07", "R$ 14.000"),
         ("esportiva", "#dc2626", "TG660", "R$ 15.000"), ("bigtrail", "#b91c1c", "BM1250", "R$ 25.000"), ("esportiva", "#ff7a00", "MS-V4", "R$ 30.000")])
 
     faq = [
@@ -205,7 +205,7 @@ footer{{border-top:1px solid var(--line);padding:30px 0 90px;font-size:13px;colo
 <section style="padding-top:10px"><div class="wrap center">
  <div class="k">◆ Garagem</div>
  <h2>Todas as motos, <em>preço e ranking</em></h2>
- <p class="lead">Quais você pega de graça por missão, quanto custam as da loja e como testar qual é a mais rápida.</p>
+ <p class="lead">Quais saem de graça, quais a missão só libera pra comprar, quanto custam as da loja e como testar qual é a mais rápida.</p>
  <div class="motos">{motos_h}</div>
 </div></section>
 
